@@ -67,6 +67,7 @@
 ***
 
 #### [Koi Insan Bhi Mukammal BE-NIYAAZ Nahi Hosakta | Irfan-ul-Haq](https://www.youtube.com/watch?v=iVEVxq5vnhY)
+* Allah SWT apni taman-quwatoon mayn yakta-hai.
 * Aap say nahi
 * Aap ki taraf say...be-nayanz  hai.
 * He has not ask for price for REWARDS (نعميتين)
