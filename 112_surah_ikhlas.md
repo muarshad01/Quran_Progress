@@ -1,13 +1,15 @@
 ## Surah Tahueed
 
 #### [Surah Ikhlas Miracle](https://www.youtube.com/shorts/AkAI5abTmAc)
-* Total letters = 47 = 23 + 1 + 23
-* Yalid (يَلِدْ) - birth = 46 chromoses
-   * Laam (ل) is the central letter 
-   * Right side = Left side = 7 letters
-   * Zabar = Paysh = 10 letters
-   * Zayar = 1 letter
-   * Hafoor-e-Abjad weight = Left side (198) = Right side (198)
+* Total letters = 47
+* Yalid (يَلِدْ) is centrl word - give birth
+* Laam (ل) is the central letter
+* Under Laam (لِ) is Zayr = 1 letter
+* Right side = Left side = 7 words
+* Right side = Left side = 23 letters
+* Right side = Left side = Zabar = 10 letters
+* Right side = Left side = Paysh = 6 letters
+* Right side = Left side = Hafoor-e-Abjad weight (198)
 
 ***
 
