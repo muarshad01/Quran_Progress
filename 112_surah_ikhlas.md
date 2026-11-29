@@ -36,8 +36,7 @@
 1. Rizq-ki-kami doar-hoti-hai
 2. Insaan ko, Rooz-marah-ki zindagi-mayn joo dushwariyan-atti-hayn, uss mayn aaani anay-lagti-hai.
 3. Who completes **Doar-e-Kabeer**...gets the highest quality ILM.
-4. Greated reward: **Qurab-e-Ilahi**.
-5. Jisay qurab-e-ilahi mil gaya, kul-kaainat uss ki-hai.
+4. Greated reward: **Qurab-e-Ilahi**. Jisay qurab-e-ilahi mil gaya, kul-kaainat uss ki-hai.
 * Read only for sake of Allah SWT, keeping in mind this is His **qalam-e-ilahi**.
   * Raab-ka-qurab hasil-hota-hai
 
