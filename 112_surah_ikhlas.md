@@ -25,7 +25,7 @@
 5. Jisay qurab-e-ilahi mil gaya, kul-kaainat uss ki-hai.
 ***
 
-#### [Secret Power of Surah Ikhlas | SSA Shah](https://www.youtube.com/watch?v=XkttxfPa5cI)
+~~#### [Secret Power of Surah Ikhlas | SSA Shah](https://www.youtube.com/watch?v=XkttxfPa5cI) - duplicate~~
 
 ***
 
