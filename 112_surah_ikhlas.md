@@ -105,9 +105,10 @@
 ## Allama Talib Jauhari
 
 #### [Wahid aur Ahad Mein Farq | Allama Talib Jauhari](https://www.youtube.com/watch?v=RrdkMwr-AVw)
-* **Wahid (وَٰحِدٌ - Aik)** and Ahad (Akala, Tanha)
-* Ya-Wahid (Number "1")
-* Ya-Ahad (Meaning of "Yakta, Akala"; Rabb apni-zaat-main yakta-hai; bay misal-hai; lasani-hai)
+* **Wahid (وَٰحِدٌ - Aik)**
+  * Ya-Wahid (Number "1")
+**Ahad (Akala, Tanha)**
+  * Ya-Ahad (Meaning of "Yakta, Akala"; Rabb apni-zaat-main yakta-hai; bay misal-hai; lasani-hai)
 * __Sura Al-Baqarah 2/163__: [وَإِلَـٰهُكُمْ إِلَـٰهٌ وَٰحِدٌ ۖ لَّآ إِلَـٰهَ إِلَّا هُوَ ٱلرَّحْمَـٰنُ ٱلرَّحِيمُ](https://quran.com/al-baqarah/163)
 * __Surah Ghafir 40/16__: [يَوْمَ هُم بَـٰرِزُونَ ۖ لَا يَخْفَىٰ عَلَى ٱللَّهِ مِنْهُمْ شَىْءٌ ۚ لِّمَنِ ٱلْمُلْكُ ٱلْيَوْمَ ۖ لِلَّهِ ٱلْوَٰحِدِ ٱلْقَهَّارِ](https://quran.com/40/16)
 
