@@ -155,6 +155,18 @@ $$
 *** 
 
 ```
-• Singular (la-ayah — "a sign"): Often followed by phrases like wa ma kana aktharuhum mu'minin ("yet most of them were not believers"), such as in Surah Ash-Shu'ara (e.g., 26:8, 26:67, 26:121), or lil-mu'minin ("for those who believe"), as in Surah Al-Hijr (15:77).
-• Plural (la-ayat — "signs"): Often paired with groups who reflect or discern, such as lil-mutawassimin ("for those who discern") in Surah Al-Hijr (15:75), li-qawmin yatafakkarun ("for a people who reflect") in Surah Ar-Rum (30:21), or lil-'alimin ("for those of knowledge") in Surah Ar-Rum (30:22).
+#### Singular (la-ayah — "a sign"): 
+* __Surah 26/8__:   [إِنَّ فِى ذَٰلِكَ لَـَٔايَةً ۖ وَمَا كَانَ أَكْثَرُهُم مُّؤْمِنِينَ]()
+* __Surah 26/67__:  [إِنَّ فِى ذَٰلِكَ لَـَٔايَةً ۖ وَمَا كَانَ أَكْثَرُهُم مُّؤْمِنِينَ]()
+* __Surah 26/121__: [إِنَّ فِى ذَٰلِكَ لَـَٔايَةً ۖ وَمَا كَانَ أَكْثَرُهُم مُّؤْمِنِينَ]()
+* __Surah 15/77__: [إِنَّ فِى ذَٰلِكَ لَـَٔايَةً لِّلْمُؤْمِنِينَ]()
+
+#### Plural (la-ayat — "signs"):
+* Often paired with groups who reflect or discern, such as
+  * __Surah 15/75__: [إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّلْمُتَوَسِّمِينَ]()
+  * __Surah 30/21 (إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّقَوْمٍ يَتَفَكَّرُونَ)__: [وَمِنْ ءَايَـٰتِهِۦٓ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَٰجًا لِّتَسْكُنُوٓا۟ إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ۚ إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّقَوْمٍ يَتَفَكَّرُونَ]()
+  * __Surah 30/22 (إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّلْعَـٰلِمِينَ)__: [وَمِنْ ءَايَـٰتِهِۦ خَلْقُ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ وَٱخْتِلَـٰفُ أَلْسِنَتِكُمْ وَأَلْوَٰنِكُمْ ۚ ...إِنَّ فِى ذَٰلِكَ لَـَٔايَـٰتٍ لِّلْعَـٰلِمِينَ]
+
 ```
+
+
