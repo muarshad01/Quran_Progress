@@ -57,6 +57,7 @@
 * We think that Na-Khuda (ناخدا) is Khuda (خدا).
     * We have caused corrpution in the Rabubiyat (also spelled rububiyyah or ruboobiyat, from Arabic/Urdu ربوبیت / ربوبية) means lordship, sovereignty, sustenance, or providence of Allah SWT.
 * __Surah Al-Araf 7/172 ( ...أَلَسْتُ بِرَبِّكُمْ ۖ قَالُوا۟ بَلَىٰ ۛ...)__: [وَإِذْ أَخَذَ رَبُّكَ مِنۢ بَنِىٓ ءَادَمَ مِن ظُهُورِهِمْ ذُرِّيَّتَهُمْ وَأَشْهَدَهُمْ عَلَىٰٓ أَنفُسِهِمْ ...أَلَسْتُ بِرَبِّكُمْ ۖ قَالُوا۟ بَلَىٰ ۛ... شَهِدْنَآ ۛ أَن تَقُولُوا۟ يَوْمَ ٱلْقِيَـٰمَةِ إِنَّا كُنَّا عَنْ هَـٰذَا غَـٰفِلِينَ](https://quran.com/al-araf/172)
+  * It means, Roohs were present directly.
 
 ***
 
