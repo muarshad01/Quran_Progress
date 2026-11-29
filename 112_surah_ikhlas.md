@@ -7,9 +7,10 @@
 * Under Laam (لِ) is Zayr = 1 letter
 * Right side = Left side = 7 words
 * Right side = Left side = 23 letters
-* Right side = Left side = Zabar = 10 letters
-* Right side = Left side = Paysh = 6 letters
-* Right side = Left side = Hafoor-e-Abjad weight (198)
+* Right side = Left side = Letters with (Zabar + Paysh) = 16 letters
+   * Right side = Left side = Zabar = 10 letters
+   * Right side = Left side = Paysh = 6 letters
+   * Right side = Left side = Hafoor-e-Abjad weight (198)
 
 ***
 
