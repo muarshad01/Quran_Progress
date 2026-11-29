@@ -37,7 +37,7 @@
 3. Who completes **Doar-e-Kabeer**...gets the highest quality ILM.
 4. Greated reward: **Qurab-e-Ilahi**.
 5. Jisay qurab-e-ilahi mil gaya, kul-kaainat uss ki-hai.
-* Read only for sake of Allah SWT, keeping in mind this is His qalam-e-ilahi
+* Read only for sake of Allah SWT, keeping in mind this is His **qalam-e-ilahi**.
   * Raab-ka-qurab hasil-hota-hai
 
 ***
@@ -90,7 +90,7 @@
 * Aap say nahi
 * Aap ki taraf say...be-nayanz  hai.
 * He has not ask for price for REWARDS (نعميتين)
-  * His SUN
+  * His SUNx
   * His Moon
 * __Surah Hud 11/51 ( لَآ أَسْـَٔلُكُمْ عَلَيْهِ أَجْرًا)__: [يَـٰقَوْمِ... لَآ أَسْـَٔلُكُمْ عَلَيْهِ أَجْرًا ۖ ...إِنْ أَجْرِىَ إِلَّا عَلَى ٱلَّذِى فَطَرَنِىٓ ۚ أَفَلَا تَعْقِلُونَ](https://quran.com/hud/51)
 
