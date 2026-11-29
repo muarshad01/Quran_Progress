@@ -50,6 +50,11 @@
 ***
 
 #### [Tawheed-e-Khalis | How to Understand It | Irfan-ul-Haq](https://www.youtube.com/watch?v=JXtFhA74PO0)
+* Insaan, Humans (احتياج):
+  * Eat / Drink
+  * Warm / Cold - Clothes
+  * Sleep
+  * Washroom
 
 ***
 
