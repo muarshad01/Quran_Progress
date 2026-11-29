@@ -108,6 +108,9 @@
 #### [Wahid aur Ahad Mein Farq | Allama Talib Jauhari](https://www.youtube.com/watch?v=RrdkMwr-AVw)
 * **Wahid (وَٰحِدٌ - Aik)**
   * Ya-Wahid (Number "1")
+  * Aristotle:
+   * ONE is half of TWO
+   * TWI is twice of ONE 
 * **Ahad (Akala, Tanha)**
   * Ya-Ahad (Meaning of "Yakta, Akala"; Rabb apni-zaat-main yakta-hai; bay misal-hai; lasani-hai)
   * ONE and In-DIVISIBLE
