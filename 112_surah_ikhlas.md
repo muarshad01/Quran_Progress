@@ -145,7 +145,7 @@ $$
 
 * **Samad (صمد)**:
   * In Arabic, that solid thing, nothing can enter into.
-
+  * Mushrakeen most fight it about **La ilaha (لَا إِلَٰهَ)**
 ***
 
 * __Surah Al-Kahf 18/04__: [وَيُنذِرَ ٱلَّذِينَ... قَالُوا۟ ٱتَّخَذَ ٱللَّهُ وَلَدًا](https://quran.com/al-kahf/4)
