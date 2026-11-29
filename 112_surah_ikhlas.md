@@ -96,6 +96,12 @@
 
 ***
 
+## Dr Israr Ahmad
+
+#### [Surah Ikhlas Ki Mukammal Tafseer | Dr Israr Ahmad](https://www.youtube.com/watch?v=EUwcHu4Bh4g)
+
+***
+
 ## Allama Talib Jauhari
 
 #### [Wahid aur Ahad Mein Farq | Allama Talib Jauhari](https://www.youtube.com/watch?v=RrdkMwr-AVw)
@@ -103,12 +109,6 @@
 ***
 
 #### [Tafseer Sura Ikhlaas | Allama Talib Johri](https://www.youtube.com/watch?v=JXtHhs7ypf0)
-
-***
-
-## Dr Israr Ahmad
-
-#### [Surah Ikhlas Ki Mukammal Tafseer | Dr Israr Ahmad](https://www.youtube.com/watch?v=EUwcHu4Bh4g)
 
 ***
 
