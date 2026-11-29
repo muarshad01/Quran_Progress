@@ -51,23 +51,36 @@
 1. Authorithy (Most shirk is done here)
 2. Personaly (Some shirk is done here)
 * This surah **ONLY mentions Tauheed**, so its also called surah Ikhlas (اخلاص). It doesn't mention Risalat, Akhirat, neither Anbiyaa and nor other holy books, neight historical events, etc.
-* We have confused/ the Rabubiyat (also spelled rububiyyah or ruboobiyat, from Arabic/Urdu ربوبیت / ربوبية) means lordship, sovereignty, sustenance, or providence of Allah SWT. We think there are other lords.
+* We think that Na-Khuda (ناخدا) is Khuda (خدا).
+    * We have caused corrpution in the Rabubiyat (also spelled rububiyyah or ruboobiyat, from Arabic/Urdu ربوبیت / ربوبية) means lordship, sovereignty, sustenance, or providence of Allah SWT.
 * __Surah Al-Araf 7/172 ( ...أَلَسْتُ بِرَبِّكُمْ ۖ قَالُوا۟ بَلَىٰ ۛ...)__: [وَإِذْ أَخَذَ رَبُّكَ مِنۢ بَنِىٓ ءَادَمَ مِن ظُهُورِهِمْ ذُرِّيَّتَهُمْ وَأَشْهَدَهُمْ عَلَىٰٓ أَنفُسِهِمْ ...أَلَسْتُ بِرَبِّكُمْ ۖ قَالُوا۟ بَلَىٰ ۛ... شَهِدْنَآ ۛ أَن تَقُولُوا۟ يَوْمَ ٱلْقِيَـٰمَةِ إِنَّا كُنَّا عَنْ هَـٰذَا غَـٰفِلِينَ](https://quran.com/al-araf/172)
 
 ***
 
 #### [Tawheed-e-Khalis | How to Understand It | Irfan-ul-Haq](https://www.youtube.com/watch?v=JXtFhA74PO0)
-* Insaan, Humans (احتياج):
-  * Oxygen
-  * Eat / Drink
-  * Warm / Cold - Clothes
-  * Sleep
-  * Washroom
+* We think that Na-Khuda (ناخدا) is Khuda (خدا).
+    * We have caused corrpution in the Rabubiyat (also spelled rububiyyah or ruboobiyat, from Arabic/Urdu ربوبیت / ربوبية) means lordship, sovereignty, sustenance, or providence of Allah SWT.
+
+#### The status of Prophet PBUH
+* Oh my Habiab, Qul (قل), You say, to All, that Allah SWT is one.
+* Only prophet PBUH has seen Allah SWT
+* In Alam-e-Arwah, we have seen Allah SWT:
+  * __Surah Al-Araf 7/172 ( ...أَلَسْتُ بِرَبِّكُمْ ۖ قَالُوا۟ بَلَىٰ ۛ...)__: [وَإِذْ أَخَذَ رَبُّكَ مِنۢ بَنِىٓ ءَادَمَ مِن ظُهُورِهِمْ ذُرِّيَّتَهُمْ وَأَشْهَدَهُمْ عَلَىٰٓ أَنفُسِهِمْ ...أَلَسْتُ بِرَبِّكُمْ ۖ قَالُوا۟ بَلَىٰ ۛ... شَهِدْنَآ ۛ أَن تَقُولُوا۟ يَوْمَ ٱلْقِيَـٰمَةِ إِنَّا كُنَّا عَنْ هَـٰذَا غَـٰفِلِينَ](https://quran.com/al-araf/172)
+
+* **Samad (صمد)**: Allah SWT apni taman-quwatoon mayn yakta-hai.
+  * Aap say nahi
+  * Aap ki taraf say...be-nayanz  hai.
+  * Insaan, Humans (احتياج):
+    * Oxygen
+    * Eat / Drink
+    * Warm / Cold - Clothes
+    * Sleep
+    * Washroom
 
 ***
 
 #### [Koi Insan Bhi Mukammal BE-NIYAAZ Nahi Hosakta | Irfan-ul-Haq](https://www.youtube.com/watch?v=iVEVxq5vnhY)
-* Allah SWT apni taman-quwatoon mayn yakta-hai.
+* **Samad (صمد)**: Allah SWT apni taman-quwatoon mayn yakta-hai.
 * Aap say nahi
 * Aap ki taraf say...be-nayanz  hai.
 * He has not ask for price for REWARDS (نعميتين)
