@@ -15,6 +15,8 @@
 
 ***
 
+## Prof. ARA
+
 #### [Yearning for God | Prof. ARA](https://www.youtube.com/shorts/VyaGXuP8azc)
 * Uss-Ikhlas-kay (اخلاص) mamooli-say-zaray-ko joo ibtada-e-hayat mayn merey-naseeb mayn-tha
 * Mayn-nay-sirf ushee-ko use-kya...usi-ko exploit-karta-raha
