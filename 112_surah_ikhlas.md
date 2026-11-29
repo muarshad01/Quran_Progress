@@ -141,7 +141,10 @@ $$
  * Tauheed will tell us ONENESS of GOD
 
 * __Surah An-Naml 27/14 (وَجَحَدُوا۟ بِهَا... وَٱسْتَيْقَنَتْهَآ أَنفُسُهُمْ)__: [وَجَحَدُوا۟ بِهَا وَٱسْتَيْقَنَتْهَآ أَنفُسُهُمْ... ظُلْمًا وَعُلُوًّا ۚ فَٱنظُرْ كَيْفَ كَانَ عَـٰقِبَةُ ٱلْمُفْسِدِينَ](https://www.youtube.com/watch?v=JXtHhs7ypf0)
- * Certainty, being completely sure, knowing without a shadow of a doubt, or firm conviction (وَٱسْتَيْقَنَتْهَآ)
+  * Certainty, being completely sure, knowing without a shadow of a doubt, or firm conviction (وَٱسْتَيْقَنَتْهَآ)
+
+* **Samad (صمد)**:
+  * In Arabic, that solid thing, nothing can enter into.
 
 ***
 
