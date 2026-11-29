@@ -112,7 +112,8 @@
   * Ya-Ahad (Meaning of "Yakta, Akala"; Rabb apni-zaat-main yakta-hai; bay misal-hai; lasani-hai)
   * ONE and In-DIVISIBLE
 * He (قُلْ هُوَ) is Allah (ٱللَّهُ)
-  * Cause and effect
+  * Cause and effect: Cause tells about the effect
+
 * __Sura Al-Baqarah 2/163__: [وَإِلَـٰهُكُمْ إِلَـٰهٌ وَٰحِدٌ ۖ... لَّآ إِلَـٰهَ إِلَّا هُوَ ٱلرَّحْمَـٰنُ ٱلرَّحِيمُ](https://quran.com/al-baqarah/163)
 * __Surah Ghafir 40/16__: [يَوْمَ هُم بَـٰرِزُونَ ۖ لَا يَخْفَىٰ عَلَى ٱللَّهِ مِنْهُمْ شَىْءٌ ۚ لِّمَنِ ٱلْمُلْكُ ٱلْيَوْمَ ۖ ...لِلَّهِ ٱلْوَٰحِدِ ٱلْقَهَّارِ](https://quran.com/40/16)
 
@@ -131,6 +132,10 @@ $$
 ***
 
 #### [Tafseer Sura Ikhlaas | Allama Talib Johri](https://www.youtube.com/watch?v=JXtHhs7ypf0)
+* He (قُلْ هُوَ) is Allah (ٱللَّهُ)
+  * Cause and effect: Cause tells about the effect
+ * Fitract has already told is there s GOD
+ * Tauheed will tell us ONENESS of GOD
 
 ***
 
