@@ -11,6 +11,7 @@
    * Right side = Left side = Zabar = 10 letters
    * Right side = Left side = Paysh = 6 letters
    * Right side = Left side = Hafoor-e-Abjad weight (198)
+* Total Hafoor-e-Abjad weight = 397 = 19 = 10 = 1
 
 ***
 
