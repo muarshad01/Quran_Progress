@@ -2,6 +2,10 @@
 
 ***
 
+#### [What Did Samiri See at Sinai That Nobody Else Could?](https://www.youtube.com/watch?v=FbFAZzjkgIQ)
+
+***
+
 #### [Bachiyon Ke Rishte Ki Bandish Ka Powerful Amal 🤲 | Dushman Se Hifazat Aur Jaaiz Rishton Ke Liye Dua](https://www.youtube.com/watch?v=sDG5culHUic)
 
 ***
