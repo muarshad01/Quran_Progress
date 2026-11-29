@@ -1,3 +1,5 @@
+## Surah Tahueed
+
 #### [Surah Ikhlas Miracle](https://www.youtube.com/shorts/AkAI5abTmAc)
 
 ***
@@ -17,8 +19,8 @@
 
 #### [Surah Ikhlaas Ki Tilawat Ke Duniyavi Fawaid | SSA Shah](https://www.youtube.com/watch?v=6i6dnyacEQ8)
 1. Rizq-ki-kami doar-hoti-hai
-2. Rooz-marah-ki zindagi-mayn joo-dushwariyan aati-hayn, uss mayn aasani aanay lagti-hai.
-3. Who completes **Door-e-Kabeer**...get highest quality ILM.
+2. Insaan ko, Rooz-marah-ki zindagi-mayn joo-dushwariyan aati-hayn, uss mayn aasani aanay lagti-hai.
+3. Who completes **Doar-e-Kabeer**...gets the highest quality ILM.
 4. Greated reward: **Qurab-e-Ilahi**.
 5. Jisay qurab-e-ilahi mil gaya, kul-kaainat uss ki-hai.
 ***
