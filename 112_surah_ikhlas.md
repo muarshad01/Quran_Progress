@@ -5,12 +5,13 @@
 * Yalid (يَلِدْ) is centrl word - give birth
 * Laam (ل) is the central letter
 * Under Laam (لِ) is Zayr = 1 letter
-* Right side = Left side = 7 words
-* Right side = Left side = 23 letters
-* Right side = Left side = Letters with (Zabar + Paysh) = 16 letters
-   * Right side = Left side = Zabar = 10 letters
-   * Right side = Left side = Paysh = 6 letters
-   * Right side = Left side = Hafoor-e-Abjad weight (198)
+* Both right-side and left-side or letter Laam (لِ)
+  * 7 words each
+  * 23 letters each
+  * Letters with (Zabar + Paysh) = 16 letters
+  * Letters with Zabar = 10 letters
+  * Letters with Paysh = 6 letters
+  * Letters with Hafoor-e-Abjad weight (198)
 * Total Hafoor-e-Abjad weight = 397 = 19 = 10 = 1
 
 ***
