@@ -105,17 +105,9 @@
 ## Allama Talib Jauhari
 
 #### [Wahid aur Ahad Mein Farq | Allama Talib Jauhari](https://www.youtube.com/watch?v=RrdkMwr-AVw)
-
-***
-
-#### [Tafseer Sura Ikhlaas | Allama Talib Johri](https://www.youtube.com/watch?v=JXtHhs7ypf0)
-
-***
-
-#### Walid (Aik) and Ahad (Akala, Tanha)
-* **Wahid (وَٰحِدٌ)**
+* **Wahid (وَٰحِدٌ - Aik)** and Ahad (Akala, Tanha)
 * Ya-Wahid (Number "1")
-* Ya-Ahad (Meaning of "Yakta, Akeela"; Rabb apni-zaat-main yakta-hai; bay misal-hai; lasani-hai)
+* Ya-Ahad (Meaning of "Yakta, Akala"; Rabb apni-zaat-main yakta-hai; bay misal-hai; lasani-hai)
 * __Sura Al-Baqarah 2/163__: [وَإِلَـٰهُكُمْ إِلَـٰهٌ وَٰحِدٌ ۖ لَّآ إِلَـٰهَ إِلَّا هُوَ ٱلرَّحْمَـٰنُ ٱلرَّحِيمُ](https://quran.com/al-baqarah/163)
 * __Surah Ghafir 40/16__: [يَوْمَ هُم بَـٰرِزُونَ ۖ لَا يَخْفَىٰ عَلَى ٱللَّهِ مِنْهُمْ شَىْءٌ ۚ لِّمَنِ ٱلْمُلْكُ ٱلْيَوْمَ ۖ لِلَّهِ ٱلْوَٰحِدِ ٱلْقَهَّارِ](https://quran.com/40/16)
 
@@ -127,7 +119,13 @@ $$
 \end{align}
 $$
 
-*** 
+***
+***
+
+#### [Tafseer Sura Ikhlaas | Allama Talib Johri](https://www.youtube.com/watch?v=JXtHhs7ypf0)
+
+***
+
 
 * __Surah Al-Kahf 18/04__: [وَيُنذِرَ ٱلَّذِينَ قَالُوا۟ ٱتَّخَذَ ٱللَّهُ وَلَدًا](https://quran.com/al-kahf/4)
 * __Surah Al-Jinn 72/3__: [وَأَنَّهُۥ تَعَـٰلَىٰ جَدُّ رَبِّنَا مَا ٱتَّخَذَ صَـٰحِبَةً وَلَا وَلَدًا ](https://quran.com/al-jinn/3)
