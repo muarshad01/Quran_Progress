@@ -56,6 +56,7 @@
 
 #### [Tawheed-e-Khalis | How to Understand It | Irfan-ul-Haq](https://www.youtube.com/watch?v=JXtFhA74PO0)
 * Insaan, Humans (احتياج):
+  * Oxygen
   * Eat / Drink
   * Warm / Cold - Clothes
   * Sleep
@@ -64,6 +65,12 @@
 ***
 
 #### [Koi Insan Bhi Mukammal BE-NIYAAZ Nahi Hosakta | Irfan-ul-Haq](https://www.youtube.com/watch?v=iVEVxq5vnhY)
+* Aap say nahi
+* Aap ki taraf say...be-nayanz  hai.
+* He has not ask for price for REWARDS (نعميتين)
+  * His SUN
+  * His Moon
+* __Surah Hud 11/51 ( لَآ أَسْـَٔلُكُمْ عَلَيْهِ أَجْرًا)__: [يَـٰقَوْمِ... لَآ أَسْـَٔلُكُمْ عَلَيْهِ أَجْرًا ۖ ...إِنْ أَجْرِىَ إِلَّا عَلَى ٱلَّذِى فَطَرَنِىٓ ۚ أَفَلَا تَعْقِلُونَ](https://quran.com/hud/51)
 
 ***
 
