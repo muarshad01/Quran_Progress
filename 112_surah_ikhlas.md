@@ -137,6 +137,9 @@ $$
  * Fitract has already told is there s GOD
  * Tauheed will tell us ONENESS of GOD
 
+* __Surah An-Naml 27/14 (وَجَحَدُوا۟ بِهَا... وَٱسْتَيْقَنَتْهَآ أَنفُسُهُمْ)__: [وَجَحَدُوا۟ بِهَا وَٱسْتَيْقَنَتْهَآ أَنفُسُهُمْ... ظُلْمًا وَعُلُوًّا ۚ فَٱنظُرْ كَيْفَ كَانَ عَـٰقِبَةُ ٱلْمُفْسِدِينَ](https://www.youtube.com/watch?v=JXtHhs7ypf0)
+ * Certainty, being completely sure, knowing without a shadow of a doubt, or firm conviction (وَٱسْتَيْقَنَتْهَآ)
+
 ***
 
 * __Surah Al-Kahf 18/04__: [وَيُنذِرَ ٱلَّذِينَ... قَالُوا۟ ٱتَّخَذَ ٱللَّهُ وَلَدًا](https://quran.com/al-kahf/4)
