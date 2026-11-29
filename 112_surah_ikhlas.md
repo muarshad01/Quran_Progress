@@ -31,11 +31,17 @@
 ## SSA Shah
 
 #### [Surah Ikhlaas Ki Tilawat Ke Duniyavi Fawaid | SSA Shah](https://www.youtube.com/watch?v=6i6dnyacEQ8)
+* **Benefits**:
 1. Rizq-ki-kami doar-hoti-hai
-2. Insaan ko, Rooz-marah-ki zindagi-mayn joo-dushwariyan aati-hayn, uss mayn aasani aanay lagti-hai.
+2. Insaan ko, Rooz-marah-ki zindagi-mayn joo dushwariyan-atti-hayn, uss mayn aaani anay-lagti-hai.
 3. Who completes **Doar-e-Kabeer**...gets the highest quality ILM.
 4. Greated reward: **Qurab-e-Ilahi**.
 5. Jisay qurab-e-ilahi mil gaya, kul-kaainat uss ki-hai.
+* Read only for sake of Allah SWT, keeping in mind this is His qalam-e-ilahi
+  * Raab-ka-qurab hasil-hota-hai
+
+***
+
 
 ***
 
@@ -106,20 +112,13 @@
 
 ***
 
-* Ya-Wahid (Number "1")
-* Ya-Ahad (Meaning of "Yakta"; Rabb apni-zaat-main yakta-hai; bay misal-hai; lasani-hai)
-* Benefits:
-    * Rizq-ki-qami doar-hoti-hai
-    * Roozmara ki zindagi-mein jo dushwarain-atti-hain, uss-mayn asani anay-lagthi-hai
-    * Door-e-Kabeer: Ilm bohot alaa-payay ka hasil-hota-hai (Allah Husamad)
-    * Read only for sake of Allah SWT, keeping in mind this is His qalam-e-ilahi
-        * Raab-ka-qurab hasil-hota-hai
-***
-
 #### Walid (Aik) and Ahad (Akala)
 * **Wahid (وَٰحِدٌ)**
+* Ya-Wahid (Number "1")
+* Ya-Ahad (Meaning of "Yakta"; Rabb apni-zaat-main yakta-hai; bay misal-hai; lasani-hai)
 * __Sura Al-Baqarah 2/163__: [وَإِلَـٰهُكُمْ إِلَـٰهٌ وَٰحِدٌ ۖ لَّآ إِلَـٰهَ إِلَّا هُوَ ٱلرَّحْمَـٰنُ ٱلرَّحِيمُ](https://quran.com/al-baqarah/163)
 * __Surah Ghafir 40/16__: [يَوْمَ هُم بَـٰرِزُونَ ۖ لَا يَخْفَىٰ عَلَى ٱللَّهِ مِنْهُمْ شَىْءٌ ۚ لِّمَنِ ٱلْمُلْكُ ٱلْيَوْمَ ۖ لِلَّهِ ٱلْوَٰحِدِ ٱلْقَهَّارِ](https://quran.com/40/16)
+
 
 $$
 \begin{align}
