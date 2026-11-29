@@ -49,11 +49,15 @@
 
 ## Irfan-ul-Haq
 
-#### [Tawheed-e-Khalis | How to Understand It | Irfan-ul-Haq](https://www.youtube.com/watch?v=JXtFhA74PO0)
+#### [Surah Ikhlas Mein Lafz IKHLAAS Nahi Hai? | Irfan-ul-Haq](https://www.youtube.com/watch?v=6a0DB8fM2_8)
+* Tauheed founcdation is on two things:
+1. Authorithy (Most shirk is done here)
+2. Personaly (Some shirk is done here)
+* This surah **ONLY mentions Tauheed**, so its also called surah Ikhlas (اخلاص). It doesn't mention Risalat, Akhirat, neither Anbiyaa and nor other holy books, neight historical events, etc.
 
 ***
 
-#### [Surah Ikhlas Mein Lafz IKHLAAS Nahi Hai? | Irfan-ul-Haq](https://www.youtube.com/watch?v=6a0DB8fM2_8)
+#### [Tawheed-e-Khalis | How to Understand It | Irfan-ul-Haq](https://www.youtube.com/watch?v=JXtFhA74PO0)
 
 ***
 
