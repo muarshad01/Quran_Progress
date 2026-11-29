@@ -16,7 +16,7 @@
 ***
 
 #### [Yearning for God | Prof. ARA](https://www.youtube.com/shorts/VyaGXuP8azc)
-* Uss-Ikhlas-kay mamooli-say-zaray-ko joo ibtada-e-hayat mayn merey-naseeb mayn-tha
+* Uss-Ikhlas-kay (اخلاص) mamooli-say-zaray-ko joo ibtada-e-hayat mayn merey-naseeb mayn-tha
 * Mayn-nay-sirf ushee-ko use-kya...usi-ko exploit-karta-raha
 * Allah SWT you know at-least I'm a-bit-sincere with you-:)
 * Tujhary zaib-nahi-deyta keh __MATAYAE-FAQEER__ zayaa-karay
