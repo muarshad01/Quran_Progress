@@ -152,3 +152,8 @@ $$
 * __Surah Al-Jinn 72/3__: [وَأَنَّهُۥ... تَعَـٰلَىٰ جَدُّ رَبِّنَا... مَا ٱتَّخَذَ صَـٰحِبَةً وَلَا وَلَدًا ](https://quran.com/al-jinn/3)
 
 *** 
+
+```
+• Singular (la-ayah — "a sign"): Often followed by phrases like wa ma kana aktharuhum mu'minin ("yet most of them were not believers"), such as in Surah Ash-Shu'ara (e.g., 26:8, 26:67, 26:121), or lil-mu'minin ("for those who believe"), as in Surah Al-Hijr (15:77).
+• Plural (la-ayat — "signs"): Often paired with groups who reflect or discern, such as lil-mutawassimin ("for those who discern") in Surah Al-Hijr (15:75), li-qawmin yatafakkarun ("for a people who reflect") in Surah Ar-Rum (30:21), or lil-'alimin ("for those of knowledge") in Surah Ar-Rum (30:22).
+```
