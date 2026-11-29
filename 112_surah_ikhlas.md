@@ -98,7 +98,7 @@
 
 ## Dr Israr Ahmad
 
-#### [Surah Ikhlas Ki Mukammal Tafseer | Dr Israr Ahmad](https://www.youtube.com/watch?v=EUwcHu4Bh4g)
+#### [112 Surah Ikhlas Dr Israr Ahmed Urdu](https://www.youtube.com/watch?v=FZsr1xtgj0k)
 
 ***
 
@@ -112,10 +112,10 @@
 
 ***
 
-#### Walid (Aik) and Ahad (Akala)
+#### Walid (Aik) and Ahad (Akala, Tanha)
 * **Wahid (وَٰحِدٌ)**
 * Ya-Wahid (Number "1")
-* Ya-Ahad (Meaning of "Yakta"; Rabb apni-zaat-main yakta-hai; bay misal-hai; lasani-hai)
+* Ya-Ahad (Meaning of "Yakta, Akeela"; Rabb apni-zaat-main yakta-hai; bay misal-hai; lasani-hai)
 * __Sura Al-Baqarah 2/163__: [وَإِلَـٰهُكُمْ إِلَـٰهٌ وَٰحِدٌ ۖ لَّآ إِلَـٰهَ إِلَّا هُوَ ٱلرَّحْمَـٰنُ ٱلرَّحِيمُ](https://quran.com/al-baqarah/163)
 * __Surah Ghafir 40/16__: [يَوْمَ هُم بَـٰرِزُونَ ۖ لَا يَخْفَىٰ عَلَى ٱللَّهِ مِنْهُمْ شَىْءٌ ۚ لِّمَنِ ٱلْمُلْكُ ٱلْيَوْمَ ۖ لِلَّهِ ٱلْوَٰحِدِ ٱلْقَهَّارِ](https://quran.com/40/16)
 
