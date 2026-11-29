@@ -39,6 +39,11 @@
 
 ## Irfan-ul-Haq
 
+#### [Quran Mein Lafz "SAMAD" Sirf aik Baar Aaya Hai | Irfan-ul-Haq](https://www.youtube.com/watch?v=34b-vbh-EtQ)
+* Samad (صمد)
+
+***
+
 #### [Surah Ikhlas Mein Lafz IKHLAAS Nahi Hai? | Irfan-ul-Haq](https://www.youtube.com/watch?v=6a0DB8fM2_8)
 * Tauheed founcdation is on two things:
 1. Authorithy (Most shirk is done here)
@@ -59,10 +64,6 @@
 ***
 
 #### [Koi Insan Bhi Mukammal BE-NIYAAZ Nahi Hosakta | Irfan-ul-Haq](https://www.youtube.com/watch?v=iVEVxq5vnhY)
-
-***
-
-#### [Quran Mein Lafz "SAMAD" Sirf aik Baar Aaya Hai | Irfan-ul-Haq](https://www.youtube.com/watch?v=34b-vbh-EtQ)
 
 ***
 
