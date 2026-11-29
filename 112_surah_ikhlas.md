@@ -42,9 +42,6 @@
 
 ***
 
-
-***
-
 ## Irfan-ul-Haq
 
 #### [Quran Mein Lafz "SAMAD" Sirf aik Baar Aaya Hai | Irfan-ul-Haq](https://www.youtube.com/watch?v=34b-vbh-EtQ)
