@@ -1,7 +1,7 @@
 ## Surah Tahueed
 
 #### [Surah Ikhlas Miracle](https://www.youtube.com/shorts/AkAI5abTmAc)
-* Total letters = 47
+* Total letters = 47 = 23 + 1 + 23
 * Yalid (يَلِدْ) is centrl word - give birth
 * Laam (ل) is the central letter
 * Under Laam (لِ) is Zayr = 1 letter
