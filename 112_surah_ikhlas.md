@@ -23,15 +23,6 @@
 3. Who completes **Doar-e-Kabeer**...gets the highest quality ILM.
 4. Greated reward: **Qurab-e-Ilahi**.
 5. Jisay qurab-e-ilahi mil gaya, kul-kaainat uss ki-hai.
-***
-
-~~#### [Secret Power of Surah Ikhlas | SSA Shah](https://www.youtube.com/watch?v=XkttxfPa5cI) - duplicate~~
-
-***
-
-#### [Surah Ar-Rahman: The Healing Miracle You Need! (Surah Ikhlas)| SSA Shah](https://www.youtube.com/watch?v=iyP8OLvybNw)
-* Surah Ikhlas: Rabb ka Jalal
-* Baad-Roohayn / Ghayr-maryai-quwateen bhaag-jaati-hayn
 
 ***
 
