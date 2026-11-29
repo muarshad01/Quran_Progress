@@ -37,16 +37,6 @@
 
 ***
 
-## Allama Talib Jauhari
-
-#### [Wahid aur Ahad Mein Farq | Allama Talib Jauhari](https://www.youtube.com/watch?v=RrdkMwr-AVw)
-
-***
-
-#### [Tafseer Sura Ikhlaas | Allama Talib Johri](https://www.youtube.com/watch?v=JXtHhs7ypf0)
-
-***
-
 ## Irfan-ul-Haq
 
 #### [Surah Ikhlas Mein Lafz IKHLAAS Nahi Hai? | Irfan-ul-Haq](https://www.youtube.com/watch?v=6a0DB8fM2_8)
@@ -54,6 +44,8 @@
 1. Authorithy (Most shirk is done here)
 2. Personaly (Some shirk is done here)
 * This surah **ONLY mentions Tauheed**, so its also called surah Ikhlas (اخلاص). It doesn't mention Risalat, Akhirat, neither Anbiyaa and nor other holy books, neight historical events, etc.
+* We have confused/ the Rabubiyat (also spelled rububiyyah or ruboobiyat, from Arabic/Urdu ربوبیت / ربوبية) means lordship, sovereignty, sustenance, or providence of Allah SWT. We think there are other lords.
+* __Surah Al-Araf 7/172 ( ...أَلَسْتُ بِرَبِّكُمْ ۖ قَالُوا۟ بَلَىٰ ۛ...)__: [وَإِذْ أَخَذَ رَبُّكَ مِنۢ بَنِىٓ ءَادَمَ مِن ظُهُورِهِمْ ذُرِّيَّتَهُمْ وَأَشْهَدَهُمْ عَلَىٰٓ أَنفُسِهِمْ ...أَلَسْتُ بِرَبِّكُمْ ۖ قَالُوا۟ بَلَىٰ ۛ... شَهِدْنَآ ۛ أَن تَقُولُوا۟ يَوْمَ ٱلْقِيَـٰمَةِ إِنَّا كُنَّا عَنْ هَـٰذَا غَـٰفِلِينَ](https://quran.com/al-araf/172)
 
 ***
 
@@ -66,6 +58,16 @@
 ***
 
 #### [Quran Mein Lafz "SAMAD" Sirf aik Baar Aaya Hai | Irfan-ul-Haq](https://www.youtube.com/watch?v=34b-vbh-EtQ)
+
+***
+
+## Allama Talib Jauhari
+
+#### [Wahid aur Ahad Mein Farq | Allama Talib Jauhari](https://www.youtube.com/watch?v=RrdkMwr-AVw)
+
+***
+
+#### [Tafseer Sura Ikhlaas | Allama Talib Johri](https://www.youtube.com/watch?v=JXtHhs7ypf0)
 
 ***
 
