@@ -24,8 +24,8 @@
 * Allah SWT you know at-least I'm a-bit-sincere with you-:)
 * Tujhary zaib-nahi-deyta keh __MATAYAE-FAQEER (متاُعِ فقير)__ zayaa-karay
 * Tujhary zaib-nahi-deyta keh mery-iss talab-ki-tauheen hoo
-* Mayn-terey-liye, tery-TAWAJAH ka TALIB-hoon ...aur mayn-tujhay-ZAROOR tujhay MATLOOB bana-kay chooron-gaa
-* __Khuda nay khabi kisi-talab ko zaya-nahi-kya__
+* Mayn-terey-liye, tery-TAWAJAH ka TALIB-hoon ...aur mayn-tujhay-ZAROOR ...tujhay MATLOOB bana-kay choaron-gaa
+* __Khuda nay khabi kisi-TABAL ko zaya-nahi-kya__
 
 ***
 
