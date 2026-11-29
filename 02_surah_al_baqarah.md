@@ -555,4 +555,8 @@ ulaika alladhina ish'tarawu al-dalalata bil-huda fama Rabihat tijaratuhum wama k
 
 ***
 
+#### [What Surah Al-Baqarah is Really Trying to Build Inside You - Surah Al Baqarah | Nouman Ali Khan](https://www.youtube.com/watch?v=8tA7nqzJNFg)
+
+***
+
 
