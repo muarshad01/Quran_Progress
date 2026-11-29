@@ -29,10 +29,6 @@
 
 ***
 
-#### [Why Is the Faqeer Tested? | SSA Shah](https://www.youtube.com/watch?v=-xV82vZBIgM)
-
-***
-
 #### [Surah Ar-Rahman: The Healing Miracle You Need! (Surah Ikhlas)| SSA Shah](https://www.youtube.com/watch?v=iyP8OLvybNw)
 * Surah Ikhlas: Rabb ka Jalal
 * Baad-Roohayn / Ghayr-maryai-quwateen bhaag-jaati-hayn
