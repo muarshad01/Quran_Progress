@@ -6,7 +6,9 @@
 #### [Tafseer Surah Kafiroon | Allama Talib Johri](https://www.youtube.com/watch?v=3S8SL7YBMFk)
 * Surah - 109 (6th from Last)
 * Ayats - 06
-* Shaan-e-Nazool - Start of Nawabah ...
+* **Shaan-e-Nazool**
+   * Start of Nawabah
+   * **Demand**: One year you workship our idols then the next year we'll workship your Lord.
 
 * __Surah Al-Qalam 68/08__: [فَلَا تُطِعِ ٱلْمُكَذِّبِينَ](https://quran.com/68/8)
 * __Surah Al-Qalam 68/09__: [وَدُّوا۟... لَوْ تُدْهِنُ فَيُدْهِنُونَ](https://quran.com/68/9)
@@ -16,10 +18,6 @@
 * __Surah Al-Qalam 68/12__: [مَّنَّاعٍ لِّلْخَيْرِ مُعْتَدٍ أَثِيمٍ](https://quran.com/68/12)
 * __Surah Al-Qalam 68/12__: [عُتُلٍّۭ بَعْدَ ذَٰلِكَ زَنِيمٍ](https://quran.com/68/12)
 
-* **Demand**:
-   * One year you workship our idols then the next year we'll workship your Lord.
-
-* ~~__Surah Al-Qasas 28/24__: [فَسَقَىٰ لَهُمَا... ثُمَّ تَوَلَّىٰٓ إِلَى ٱلظِّلِّ فَقَالَ رَبِّ إِنِّى لِمَآ أَنزَلْتَ إِلَىَّ مِنْ خَيْرٍ فَقِيرٌ](https://quran.com/al-qasas/24)~~
 * __Surah Al-Araf 7/21 (وَقَاسَمَهُمَآ)__: [وَقَاسَمَهُمَآ ...إِنِّى لَكُمَا لَمِنَ ٱلنَّـٰصِحِينَ](https://quran.com/al-araf/21)
 
 #### Repetitions
