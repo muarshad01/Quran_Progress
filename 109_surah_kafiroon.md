@@ -1,1 +1,14 @@
-### [Tafseer Surah Kafiroon | Allama Talib Johri](https://www.youtube.com/watch?v=3S8SL7YBMFk)
+#### [Tafseer Surah Kafiroon | Allama Talib Johri](https://www.youtube.com/watch?v=3S8SL7YBMFk)
+* Surah - 109 (6th from Last)
+* Ayats - 06
+* Shaan-e-Nazool - Start of Nawabah ...
+
+* __Surah Al-Qalam 68/08__: [فَلَا تُطِعِ ٱلْمُكَذِّبِينَ](https://quran.com/68/8)
+* __Surah Al-Qalam 68/09__: [وَدُّوا۟ لَوْ تُدْهِنُ فَيُدْهِنُونَ](https://quran.com/68/9)
+    * They wish you would compromise so they would yield ˹to you˺.
+* __Surah Al-Qalam 68/10__: [وَلَا تُطِعْ كُلَّ حَلَّافٍ مَّهِينٍ](https://quran.com/68/10)
+* __Surah Al-Qalam 68/11__: [هَمَّازٍ مَّشَّآءٍۭ بِنَمِيمٍ](https://quran.com/68/11)
+* __Surah Al-Qalam 68/12__: [مَّنَّاعٍ لِّلْخَيْرِ مُعْتَدٍ أَثِيمٍ](https://quran.com/68/12)
+* __Surah Al-Qalam 68/12__: [عُتُلٍّۭ بَعْدَ ذَٰلِكَ زَنِيمٍ](https://quran.com/68/12)
+
+***
