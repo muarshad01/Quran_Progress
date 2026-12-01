@@ -18,10 +18,20 @@
 * __Surah Al-Araf 7/21 (وَقَاسَمَهُمَآ)__: [وَقَاسَمَهُمَآ ...إِنِّى لَكُمَا لَمِنَ ٱلنَّـٰصِحِينَ](https://quran.com/al-araf/21)
 
 #### Repetitions
-* __Surah Ar-Rehman 55: []()
-* __Surah Ar-Rehman 94/5: [فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا]()
-* __Surah At-Takathur102/3: [كَلَّا سَوْفَ تَعْلَمُونَ]()
-* __Surah An-Naba 78: [كَلَّا سَيَعْلَمُونَ]()
+* __Surah Ar-Rehman 55__: []()
+* __Surah Ar-Rehman 94/5__: [فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا]()
+* __Surah At-Takathur102/3__: [كَلَّا سَوْفَ تَعْلَمُونَ]()
+* __Surah An-Naba 78__: [كَلَّا سَيَعْلَمُونَ]()
+
+#### Two words for Negation
+* Laa
+* Maa - [وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ](https://quran.com/ali-imran/144)
+
+|||
+| ---|---|
+| Aa-ba-da | He worshipped. Past Tense! |
+| Ya-bu-du | He worships and he will worship. Both Present and Future. |
+
 ***
 
 
