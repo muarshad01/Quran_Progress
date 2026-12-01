@@ -56,4 +56,10 @@
 
 ***
 
+#### [👉 Change Your Thoughts, Change Your Life | Surah Kafiroon Tafseer | Allama Talib Johari](https://www.youtube.com/watch?v=F_IgY8Y7I5w)
+
+***
+
+
+
 
