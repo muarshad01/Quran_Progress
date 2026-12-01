@@ -10,7 +10,7 @@
 
 * __Surah Al-Qalam 68/08__: [فَلَا تُطِعِ ٱلْمُكَذِّبِينَ](https://quran.com/68/8)
 * __Surah Al-Qalam 68/09__: [وَدُّوا۟... لَوْ تُدْهِنُ فَيُدْهِنُونَ](https://quran.com/68/9)
-    * They wish you would compromise so they would yield ˹to you˺.
+    * They WISH you would compromise so they would yield ˹to you˺.
 * __Surah Al-Qalam 68/10__: [وَلَا تُطِعْ كُلَّ حَلَّافٍ مَّهِينٍ](https://quran.com/68/10)
 * __Surah Al-Qalam 68/11__: [هَمَّازٍ مَّشَّآءٍۭ بِنَمِيمٍ](https://quran.com/68/11)
 * __Surah Al-Qalam 68/12__: [مَّنَّاعٍ لِّلْخَيْرِ مُعْتَدٍ أَثِيمٍ](https://quran.com/68/12)
