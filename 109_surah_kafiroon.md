@@ -20,20 +20,28 @@
 
 * __Surah Al-Araf 7/21 (وَقَاسَمَهُمَآ)__: [وَقَاسَمَهُمَآ ...إِنِّى لَكُمَا لَمِنَ ٱلنَّـٰصِحِينَ](https://quran.com/al-araf/21)
 
+* __Surah Al-Baqarah 2/256 (فَمَن يَكْفُرْ بِٱلطَّـٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ)__: [لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّـٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ](https://quran.com/al-baqarah/256)
+  * **Kafir**: The one who refuses 
+
 #### Repetitions
 * __Surah Ar-Rehman 55__: []()
 * __Surah Ar-Rehman 94/5__: [فَإِنَّ مَعَ ٱلْعُسْرِ يُسْرًا]()
 * __Surah At-Takathur102/3__: [كَلَّا سَوْفَ تَعْلَمُونَ]()
 * __Surah An-Naba 78__: [كَلَّا سَيَعْلَمُونَ]()
 
+* 15:00
+
 #### Two words for Negation
-* Laa
+* Laa - [لَا إِلَٰهَ إِلَّا ٱللَّٰهُ]
 * Maa - [وَمَا مُحَمَّدٌ إِلَّا رَسُولٌ](https://quran.com/ali-imran/144)
 
-|||
-| ---|---|
-| Aa-ba-da | He worshipped. Past Tense! |
-| Ya-bu-du | He worships and he will worship. Both Present and Future. |
+* Laa if present with Past Tense...give meaning of Future.
+* Maa if present with Past Tense...gives meanign of Present.
+
+||||
+| ---|---|---|
+| Aa-ba-da (عَبَدَ)  | He worshipped.                   | Past Tense! |
+| Ya-bu-du (يَعْبُدُ) | He worships and he will worship. | Both Present and Future. <br> - If Laa present, givens meaning of future. <br> - If Maa present, givesn menaing of present. |
 
 
 #### 3 Things
