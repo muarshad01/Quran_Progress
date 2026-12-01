@@ -1,3 +1,8 @@
+#### [Introduction of Surah al Kafiroon | Mufti Muneer Ahmad Akhoon](https://www.youtube.com/watch?v=HYOv7MVTBFA)
+* Abid-e-Azam
+
+***
+
 #### [Tafseer Surah Kafiroon | Allama Talib Johri](https://www.youtube.com/watch?v=3S8SL7YBMFk)
 * Surah - 109 (6th from Last)
 * Ayats - 06
