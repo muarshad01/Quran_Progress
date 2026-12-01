@@ -51,5 +51,9 @@
 
 ***
 
+* Two Ayahs are for Mabood (The wond who is worshipped)
+* Two Ayash are for way-of-Ibadah (Tareeqa-e-Ibadah).
+
+***
 
 
