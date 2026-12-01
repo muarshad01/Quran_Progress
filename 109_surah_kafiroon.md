@@ -10,6 +10,8 @@
    * Start of Nawabah
    * **Demand**: One year you workship our idols then the next year we'll workship your Lord.
 
+***
+
 * __Surah Al-Qalam 68/08__: [فَلَا تُطِعِ ٱلْمُكَذِّبِينَ](https://quran.com/68/8)
 * __Surah Al-Qalam 68/09__: [وَدُّوا۟... لَوْ تُدْهِنُ فَيُدْهِنُونَ](https://quran.com/68/9)
     * They WISH you would compromise so they would yield ˹to you˺.
@@ -18,10 +20,13 @@
 * __Surah Al-Qalam 68/12__: [مَّنَّاعٍ لِّلْخَيْرِ مُعْتَدٍ أَثِيمٍ](https://quran.com/68/12)
 * __Surah Al-Qalam 68/12__: [عُتُلٍّۭ بَعْدَ ذَٰلِكَ زَنِيمٍ](https://quran.com/68/12)
 
+***
+
 * __Surah Al-Araf 7/21 (وَقَاسَمَهُمَآ)__: [وَقَاسَمَهُمَآ ...إِنِّى لَكُمَا لَمِنَ ٱلنَّـٰصِحِينَ](https://quran.com/al-araf/21)
 
+#### Kaafir
 * __Surah Al-Baqarah 2/256 (فَمَن يَكْفُرْ بِٱلطَّـٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ)__: [لَآ إِكْرَاهَ فِى ٱلدِّينِ ۖ قَد تَّبَيَّنَ ٱلرُّشْدُ مِنَ ٱلْغَىِّ ۚ فَمَن يَكْفُرْ بِٱلطَّـٰغُوتِ وَيُؤْمِنۢ بِٱللَّهِ فَقَدِ ٱسْتَمْسَكَ بِٱلْعُرْوَةِ ٱلْوُثْقَىٰ لَا ٱنفِصَامَ لَهَا ۗ وَٱللَّهُ سَمِيعٌ عَلِيمٌ](https://quran.com/al-baqarah/256)
-  * **Kafir**: The one who refuses 
+    * The one who refuses 
 
 #### Repetitions
 * __Surah Ar-Rehman 55__: []()
