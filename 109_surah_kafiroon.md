@@ -32,6 +32,12 @@
 | Aa-ba-da | He worshipped. Past Tense! |
 | Ya-bu-du | He worships and he will worship. Both Present and Future. |
 
+
+#### 3 Things
+1. Kingship
+2. Wealth
+3. Beautiful woman
+
 ***
 
 
