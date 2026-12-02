@@ -22,6 +22,7 @@
     * Defamer (هَمَّازٍ)
     * Gossip-monger (مَّشَّآءٍۭ بِنَمِيمٍ)
 * __Surah Al-Qalam 68/12__: [مَّنَّاعٍ لِّلْخَيْرِ... مُعْتَدٍ ...أَثِيمٍ](https://quran.com/68/12)
+    * Transgressor (مُعْتَدٍ)
 * __Surah Al-Qalam 68/12__: [عُتُلٍّۭ ...بَعْدَ ذَٰلِكَ زَنِيمٍ](https://quran.com/68/12)
   * Cruel (عُتُلٍّۭ)
   * Illegitimate child (ذَٰلِكَ زَنِيمٍ)
