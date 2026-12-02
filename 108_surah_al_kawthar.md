@@ -1,4 +1,12 @@
-#### [Surah Kausar Tafsir | Allama Talib Johri](https://www.youtube.com/watch?v=QN_MbsU5Hok)
+#### [Lafz-e-Kauthar ki Tafseer | Allama Talib Johri](https://www.youtube.com/watch?v=8F4yLqWaSY4)
+* Number - 108
+* Ayats - 3
+* Words - 10 (3+3+4)
+* Letters - 
+
+* __Surah 108/1__: [إِنَّآ أَعْطَيْنَـٰكَ ...ٱلْكَوْثَرَ](https://quran.com/al-kawthar/1)
+* Every good thing in abundance (ٱلْكَوْثَرَ)
+* __Surah Ad-Duhaa 93/5__: [وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ](https://quran.com/ad-duhaa?startingVerse=4)
 
 ***
 
