@@ -5,8 +5,9 @@
 * Letters - 
 
 * __Surah 108/1__: [إِنَّآ أَعْطَيْنَـٰكَ ...ٱلْكَوْثَرَ](https://quran.com/al-kawthar/1)
-* Every good thing in abundance (ٱلْكَوْثَرَ)
+  * Every good thing in abundance (ٱلْكَوْثَرَ)
 * __Surah Ad-Duhaa 93/5__: [وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ](https://quran.com/ad-duhaa?startingVerse=4)
+* __Surah Al-Ahzab 33/56__: [إِنَّ ٱللَّهَ وَمَلَـٰٓئِكَتَهُۥ يُصَلُّونَ عَلَى ٱلنَّبِىِّ ۚ يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ صَلُّوا۟ عَلَيْهِ وَسَلِّمُوا۟ تَسْلِيمًا](https://quran.com/al-ahzab/56)
 
 ***
 
