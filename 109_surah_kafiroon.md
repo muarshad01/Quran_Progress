@@ -12,13 +12,19 @@
 
 ***
 
-* __Surah Al-Qalam 68/08__: [فَلَا تُطِعِ ٱلْمُكَذِّبِينَ](https://quran.com/68/8)
+* __Surah Al-Qalam 68/08__: [فَلَا تُطِعِ ..ٱلْمُكَذِّبِينَ](https://quran.com/68/8)
 * __Surah Al-Qalam 68/09__: [وَدُّوا۟... لَوْ تُدْهِنُ فَيُدْهِنُونَ](https://quran.com/68/9)
-    * They WISH you would compromise so they would yield ˹to you˺.
-* __Surah Al-Qalam 68/10__: [وَلَا تُطِعْ كُلَّ حَلَّافٍ مَّهِينٍ](https://quran.com/68/10)
-* __Surah Al-Qalam 68/11__: [هَمَّازٍ مَّشَّآءٍۭ بِنَمِيمٍ](https://quran.com/68/11)
-* __Surah Al-Qalam 68/12__: [مَّنَّاعٍ لِّلْخَيْرِ مُعْتَدٍ أَثِيمٍ](https://quran.com/68/12)
-* __Surah Al-Qalam 68/12__: [عُتُلٍّۭ بَعْدَ ذَٰلِكَ زَنِيمٍ](https://quran.com/68/12)
+    * They WISH you would COMPROMISE so they would yield ˹to you˺.
+* __Surah Al-Qalam 68/10__: [وَلَا تُطِعْ كُلَّ... حَلَّافٍ... مَّهِينٍ](https://quran.com/68/10)
+    * Habitual swearer (حَلَّافٍ), vain oath-taker
+    * Despicable (مَّهِينٍ)
+* __Surah Al-Qalam 68/11__: [هَمَّازٍ... مَّشَّآءٍۭ بِنَمِيمٍ](https://quran.com/68/11)
+    * Defamer (هَمَّازٍ)
+    * Gossip-monger (مَّشَّآءٍۭ بِنَمِيمٍ)
+* __Surah Al-Qalam 68/12__: [مَّنَّاعٍ لِّلْخَيْرِ... مُعْتَدٍ ...أَثِيمٍ](https://quran.com/68/12)
+* __Surah Al-Qalam 68/12__: [عُتُلٍّۭ ...بَعْدَ ذَٰلِكَ زَنِيمٍ](https://quran.com/68/12)
+  * Cruel (عُتُلٍّۭ)
+  * Illegitimate child (ذَٰلِكَ زَنِيمٍ)
 
 ***
 
