@@ -11,7 +11,8 @@
 
 ## Allama Talib Jauhari
 
-#### [Tafseer Surah Al-Asr | Allama Talib Jauhari](https://www.youtube.com/watch?v=FMqTQpcwj0o)
+#### [198 | Allama Talib Johri | Surah Wal Alasar
+](https://www.youtube.com/watch?v=DtuzL64fYmM)
 
 ***
 
