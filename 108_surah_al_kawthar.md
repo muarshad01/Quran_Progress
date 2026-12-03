@@ -12,6 +12,8 @@
 ***
 
 #### [Kausar aur Takasir mai Farq | Allama Talib Johri](https://www.youtube.com/watch?v=r5x1ZQum5Hs)
+* Kausar (ٱلْكَوْثَرَ) - If good abundance of something
+* Takasir (ٱلتَّكَاثُرُ) - If bad abundance of something
 
 ***
 
