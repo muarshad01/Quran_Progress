@@ -14,6 +14,6 @@
   * (is) surely ungrateful ( لَكَنُودٌ)
   * Root: ك - ن - د (k–n–d), meaning ingratitude or denying/forgetting favors.
   * Form كَنُودٌ (kanūdun): An intensive active participle (ṣīghat mubālaghah) on the faʿūl pattern, indicating someone who is habitually or intensely ungrateful
-
+ * In Arabic, the phrase الأَرْضُ الْكَنُودُ (al-arḍ al-kanūd) translates literally to "the barren land" or "the unyielding earth".
 ***
 
