@@ -1,10 +1,10 @@
 ## Sahil Adeem
 
-#### [Tafseer Of Surah Ul Asr | What is the real meaning of Truth? | Sahil Adeem](https://www.youtube.com/watch?v=xm4ht9b7cQU)
+#### [Tafseer Of Surah Al-Asar | What is the real meaning of Truth? | Sahil Adeem](https://www.youtube.com/watch?v=xm4ht9b7cQU)
 
 ***
 
-#### [Surah Al-Asar | Surah Al Asar Tafseer | Sahil Adeem](https://www.youtube.com/watch?v=-cTifps6RP8)
+#### [Surah Al-Asar Tafseer | Sahil Adeem](https://www.youtube.com/watch?v=-cTifps6RP8)
 * A Time, when there was no timat. That time!
 
 ***
@@ -15,10 +15,11 @@
 
 ***
 
-#### [Allah Quran Mein Qasam Kiun Khata Hai? | Sura Al-Asr | Allama Talib Jauhari](https://www.youtube.com/watch?v=TJ5MgpcDpMU)
+#### [Allah Quran Mein Qasam Kiun Khata Hai? | Sura Al-Asar | Allama Talib Jauhari](https://www.youtube.com/watch?v=TJ5MgpcDpMU)
 1. Believe (ءَامَنُوا۟)
 2. and do righteous deeds (وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ)
-3. and urge each other to the truth (وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ)
+#### Individual versus Collective
+3. and urge each other to the truth (وَتَوَاصَوْا۟ بِٱلْحَقِّ)
 4. and urge each other to perseverance (وَتَوَاصَوْا۟ بِٱلصَّبْرِ)
 
 ***
@@ -41,13 +42,9 @@
 * How he will fulfull those tasks ...those resources are available.
 
 #### Momin
-* __Surah Al-Hujurat 49/15 (ثُمَّ لَمْ يَرْتَابُوا۟)__: [إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ ءَامَنُوا۟ بِٱللَّهِ وَرَسُولِهِۦ ثُمَّ لَمْ يَرْتَابُوا۟ وَجَـٰهَدُوا۟ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ فِى سَبِيلِ ٱللَّهِ ۚ أُو۟لَـٰٓئِكَ هُمُ ٱلصَّـٰدِقُونَ](https://quran.com/49/15)
+* __Surah Al-Hujurat 49/15 (ثُمَّ لَمْ يَرْتَابُوا۟)__: [إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ ءَامَنُوا۟ بِٱللَّهِ وَرَسُولِهِۦ... ثُمَّ لَمْ يَرْتَابُوا۟... وَجَـٰهَدُوا۟ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ فِى سَبِيلِ ٱللَّهِ ۚ أُو۟لَـٰٓئِكَ هُمُ ٱلصَّـٰدِقُونَ](https://quran.com/49/15)
 #### Imaan
-* __Surah 41/30__: [إِنَّ ٱلَّذِينَ قَالُوا۟ رَبُّنَا ٱللَّهُ ثُمَّ ٱسْتَقَـٰمُوا۟ تَتَنَزَّلُ عَلَيْهِمُ ٱلْمَلَـٰٓئِكَةُ أَلَّا تَخَافُوا۟ وَلَا تَحْزَنُوا۟ وَأَبْشِرُوا۟ بِٱلْجَنَّةِ ٱلَّتِى كُنتُمْ تُوعَدُونَ](https://quran.com/41/30)
-
-***
-
-#### Individual versus Collective
+* __Surah Fussilat 41/30 (إِنَّ ٱلَّذِينَ قَالُوا۟ رَبُّنَا ٱللَّهُ ثُمَّ ٱسْتَقَـٰمُوا۟)__: [إِنَّ ٱلَّذِينَ قَالُوا۟ رَبُّنَا ٱللَّهُ ثُمَّ ٱسْتَقَـٰمُوا۟... تَتَنَزَّلُ عَلَيْهِمُ ٱلْمَلَـٰٓئِكَةُ أَلَّا تَخَافُوا۟ وَلَا تَحْزَنُوا۟ وَأَبْشِرُوا۟ بِٱلْجَنَّةِ ٱلَّتِى كُنتُمْ تُوعَدُونَ](https://quran.com/41/30)
 
 ***
 
