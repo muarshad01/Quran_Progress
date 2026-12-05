@@ -10,3 +10,7 @@
 
 ***
 
+* __Surah Al-Adiyat 100/6__: [إِنَّ ٱلْإِنسَـٰنَ لِرَبِّهِۦ... لَكَنُودٌ](https://quran.com/al-adiyat/6)
+  * (is) surely ungrateful ( لَكَنُودٌ)
+  * Root: ك - ن - د (k–n–d), meaning ingratitude or denying/forgetting favors.
+  * Form كَنُودٌ (kanūdun): An intensive active participle (ṣīghat mubālaghah) on the faʿūl pattern, indicating someone who is habitually or intensely ungrateful
