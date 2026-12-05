@@ -32,13 +32,13 @@
   * (4) inspired accordingly,
 
 #### Taqdeer
-* Every Insaan has a start and end time fixed.
-  * __Surah Al-Anam 6/2__: [هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا ۖ وَأَجَلٌ مُّسَمًّى عِندَهُۥ ۖ ثُمَّ أَنتُمْ تَمْتَرُونَ](https://quran.com/al-anam/2)
-* Every ATOM of universe has a taqdeer.
-  * __Surah Al-Araf 7/34__: [وَلِكُلِّ أُمَّةٍ أَجَلٌ ۖ فَإِذَا جَآءَ أَجَلُهُمْ لَا يَسْتَأْخِرُونَ سَاعَةً ۖ وَلَا يَسْتَقْدِمُونَ](https://myislam.org/7/34)
-* For what purpose he is sent is fixed
+* Every Insaan has a start-and-end time fixed.
+  * __Surah Al-Anam 6/2__: [هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا ۖ... وَأَجَلٌ مُّسَمًّى عِندَهُۥ... ۖ ثُمَّ أَنتُمْ تَمْتَرُونَ](https://quran.com/al-anam/2)
+* Every ATOM of this universe is within the grand plan of Allah SWT (has a taqdeer).
+  * __Surah Al-Araf 7/34__: [وَلِكُلِّ أُمَّةٍ أَجَلٌ ۖ... فَإِذَا جَآءَ أَجَلُهُمْ لَا يَسْتَأْخِرُونَ سَاعَةً ۖ وَلَا يَسْتَقْدِمُونَ](https://myislam.org/7/34)
+* The purpose Insaan is sent is fixed
   * __Surah 51/56__: [وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ](https://quran.com/51/56)
-* How he will fulfull those tasks ...the resources are available.
+* How he will fulfull those tasks ...those resources are available.
 
 #### Momin
 * __Surah Al-Hujurat 49/15 (ثُمَّ لَمْ يَرْتَابُوا۟)__: [إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ ءَامَنُوا۟ بِٱللَّهِ وَرَسُولِهِۦ ثُمَّ لَمْ يَرْتَابُوا۟ وَجَـٰهَدُوا۟ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ فِى سَبِيلِ ٱللَّهِ ۚ أُو۟لَـٰٓئِكَ هُمُ ٱلصَّـٰدِقُونَ](https://quran.com/49/15)
