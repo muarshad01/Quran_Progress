@@ -22,18 +22,23 @@
 4. and urge each other to perseverance (وَتَوَاصَوْا۟ بِٱلصَّبْرِ)
 
 ***
+
 * __Surah Al-Alaa 87/1__: [سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَى](https://quran.com/87/1)
 * __Surah Al-Alaa 87/2__: [ٱلَّذِى خَلَقَ فَسَوَّىٰ](https://quran.com/87/3)
-  * Who (1) created and (2) ˹perfectly˺ fashioned ˹all˺,
+  * Who (1) created and
+  * (2) ˹perfectly˺ fashioned ˹all˺,
 * __Surah Al-Alaa 87/3__: [وَٱلَّذِى قَدَّرَ فَهَدَىٰ](https://quran.com/87/3)
-  * and Who (3) ordained precisely and (4) inspired accordingly,
+  * and Who (3) ordained precisely and
+  * (4) inspired accordingly,
+
 #### Taqdeer
- * Every Insaan has a start and end time fixed.
- * Every ATOM of universe has a taqdeer.
- * For what purpose he is sent is fixed ([وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ](https://quran.com/51/56))
- * How he will fulfull those tasks ...the resources are available.
- * __Surah Al-Araf 7/34__: [وَلِكُلِّ أُمَّةٍ أَجَلٌ ۖ فَإِذَا جَآءَ أَجَلُهُمْ لَا يَسْتَأْخِرُونَ سَاعَةً ۖ وَلَا يَسْتَقْدِمُونَ](https://myislam.org/7/34)
- * __Surah Al-Anam 6/2__: [هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا ۖ وَأَجَلٌ مُّسَمًّى عِندَهُۥ ۖ ثُمَّ أَنتُمْ تَمْتَرُونَ](https://quran.com/al-anam/2)
+* Every Insaan has a start and end time fixed.
+  * __Surah Al-Anam 6/2__: [هُوَ ٱلَّذِى خَلَقَكُم مِّن طِينٍ ثُمَّ قَضَىٰٓ أَجَلًا ۖ وَأَجَلٌ مُّسَمًّى عِندَهُۥ ۖ ثُمَّ أَنتُمْ تَمْتَرُونَ](https://quran.com/al-anam/2)
+* Every ATOM of universe has a taqdeer.
+  * __Surah Al-Araf 7/34__: [وَلِكُلِّ أُمَّةٍ أَجَلٌ ۖ فَإِذَا جَآءَ أَجَلُهُمْ لَا يَسْتَأْخِرُونَ سَاعَةً ۖ وَلَا يَسْتَقْدِمُونَ](https://myislam.org/7/34)
+* For what purpose he is sent is fixed
+  * __Surah 51/56__: [وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ](https://quran.com/51/56)
+* How he will fulfull those tasks ...the resources are available.
 
 #### Momin
 * __Surah Al-Hujurat 49/15 (ثُمَّ لَمْ يَرْتَابُوا۟)__: [إِنَّمَا ٱلْمُؤْمِنُونَ ٱلَّذِينَ ءَامَنُوا۟ بِٱللَّهِ وَرَسُولِهِۦ ثُمَّ لَمْ يَرْتَابُوا۟ وَجَـٰهَدُوا۟ بِأَمْوَٰلِهِمْ وَأَنفُسِهِمْ فِى سَبِيلِ ٱللَّهِ ۚ أُو۟لَـٰٓئِكَ هُمُ ٱلصَّـٰدِقُونَ](https://quran.com/49/15)
