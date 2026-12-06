@@ -10,27 +10,27 @@
 
 ***
 
-* __Surah Al-Adiyat 100/1__: [وَٱلْعَـٰدِيَـٰتِ ضَبْحًا](https://quran.com/100/1)
+* __Surah Al-Adiyat 100/1__: [وَٱلْعَـٰدِيَـٰتِ ...ضَبْحًا](https://quran.com/100/1)
   * By the gallopig panting horses
     * **Wal-Adiyat (وَٱلْعَـٰدِيَـٰتِ)**: by the galloping horses
     * **Zabhan (ضَبْحًا)**: panting, heavy breathing
 
-* __Surah Al-Adiyat 100/2__: [فَٱلْمُورِيَـٰتِ قَدْحًا](https://quran.com/100/2)
+* __Surah Al-Adiyat 100/2__: [فَٱلْمُورِيَـٰتِ ...قَدْحًا](https://quran.com/100/2)
   * Striking sparks of fire with their hoofs
     * **Fal-muriyat (فَٱلْمُورِيَـٰتِ)**: "the producers of sparks".
     * **Qadhan (قَدْحًا)**: "striking" 
 
-* __Surah Al-Adiyat 100/3__: [فَٱلْمُغِيرَٰتِ صُبْحًا](https://quran.com/100/3)
+* __Surah Al-Adiyat 100/3__: [فَٱلْمُغِيرَٰتِ... صُبْحًا](https://quran.com/100/3)
   * launching raids at dawn,
     * **Fa-l-mughīrāti (فَٱلْمُغِيرَٰتِ)**: "those that raid/attack"
     * **Subhan (صُبْحًا)**: "at dawn
 
-* __Surah Al-Adiyat 100/4__: [فَأَثَرْنَ بِهِۦ نَقْعًا](https://quran.com/100/4)
+* __Surah Al-Adiyat 100/4__: [فَأَثَرْنَ... بِهِۦ نَقْعًا](https://quran.com/100/4)
   * Stirring up ˹clouds of˺ dust,
     * **Fa-atharna (فَأَثَرْنَ)**: "Then they stir up thereby" or "Then they raise with it".
     * **Naqan (نَقْعًا)**: dust or "clouds of dust" stirred up by galloping horses.
 
-* __Surah Al-Adiyat 100/5__: [فَوَسَطْنَ بِهِۦ جَمْعًا](https://quran.com/100/5)
+* __Surah Al-Adiyat 100/5__: [فَوَسَطْنَ... بِهِۦ جَمْعًا](https://quran.com/100/5)
   * **Fa-wasaṭna ( فَوَسَطْنَ)**: means "then [they] penetrated the center" or "and drove into the middle" 
 
 ***
@@ -39,7 +39,7 @@
   * (is) surely ungrateful ( لَكَنُودٌ)
   * Root: ك - ن - د (k–n–d), meaning ingratitude or denying/forgetting favors.
   * Form كَنُودٌ (kanūdun): An intensive active participle (ṣīghat mubālaghah) on the faʿūl pattern, indicating someone who is habitually or intensely ungrateful
-  * In Arabic, **the phrase الأَرْضُ الْكَنُودُ (al-arḍ al-kanūd)** translates literally to "the barren land" or "the unyielding earth".
+  * In Arabic, **the phrase الأَرْضُ الْكَنُودُ (Al-arḍ al-Kanūd)** translates literally to "the barren land" or "the unyielding earth".
 
 ***
 
