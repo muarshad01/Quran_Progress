@@ -33,7 +33,7 @@
 ***
 
 * A group of enemies
-* 41-time for 21 day...11-time darood-sharid awal akhir
+* 41-time for 21 day...11-time darood-sharif start/end
 * 313-times daily
 
 ***
