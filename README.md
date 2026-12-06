@@ -282,49 +282,76 @@
 
 #### Chapter 30 [78 - 114]
 * [Para 30 - Playlist](https://www.youtube.com/playlist?list=PLltWGYg21tg88UVDMIns5WpvcthgmI_1q)
+
 * [078. Surah An-Naba (The News)](https://quranwbw.com/78) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/78_surah_an_naba.md)
+
 * [079. Surah An-Naziat (Those who pull out)](https://quranwbw.com/79) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/79_surah_an_naziat.md)
+
 * [080. Surah Abasa (He Frowned)](https://quranwbw.com/80) -- 2026
-* TODO
+  * TODO
+
 * [081. Surah At-Takwir (The OverThrowing)](https://quranwbw.com/81) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/81_surah_at_takwir.md)
+
 * [082. Surah Al-Infitaar (The Splitting Asunder)](https://quranwbw.com/82) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/82_surah_al_Infitaar.md)
+
 * [083. Surah Al-Mutaffifin (Defrauding)](https://quranwbw.com/83) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/83_surah_al_mutaffifin.md)
+
 * [084. Surah Al-Inshiqaq (The Splitting Asunder)](https://quranwbw.com/84) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/84_surah%20_al_Inshiqaq.md)
+
 * [085. Surah Al-Burooj (The Constellations)](https://quranwbw.com/85) -- 2026
-* TODO
+  * TODO
+
 * [086. Surah At-Tariq (The Night Comer)](https://quranwbw.com/86) -- 2026
-* TODO
+   * TODO
+
 * [087. Surah Al-Ala (The Most High)](https://quranwbw.com/87) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/87_suraha_al_alaa.md)
+
 * [088. Surah Al-Ghaashiyah (The Overwhelming)](https://quranwbw.com/88) -- 2026
-* TODO
+    * TODO
+
 * [089. Surah Al-Fajr (The Dawn)](https://quranwbw.com/89) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/89_surah_al_fajr.md)
+
 * [090. Surah Al-Balad](https://quranwbw.com/90) -- 2026
+   * TODO
+
 * [091. Surah Ash-Shams (The Sun)](https://quranwbw.com/91) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/91_surah_ash_shams.md)
+
 * [092. Surah Al Lail ()](https://quranwbw.com/92) -- 2026
+   * TODO
+
 * [093. Surah Ad-Duha (The Early Hours)](https://quranwbw.com/93) -- 2026 (Amna: Jan 16, 2025)
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/93_surah_ad_duha.md)
+
 * [094. Su Al-Inshirah (The opening up)](https://quranwbw.com/94) -- 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/94_ash_sharh.md)
+
 * [095. Surah At-Tin (The Fig)](https://quranwbw.com/95) -- 2026
-* TODO
+  * TODO
+
 * [096. Surah Al-Alaq (The Clot)](https://quranwbw.com/96) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/96_surah_al_alaq.md)
+
 * [097. Surah Al-Qadr (The Majesty)](https://quranwbw.com/97) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/97_surah_al-qadar.md)
-* [098. Surah Al-Bayyina ()](https://quranwbw.com/98) -- 2026
-* [099. Surah Al-Zilzal (The Shaking)]() -- 2026
+
+* [098. Surah Al-Bayyina (The Clear Proof)](https://quranwbw.com/98) -- 2026
+   * TODO
+
+* [099. Surah Al-Zilzal (The Shaking)](https://quranwbw.com/99) -- 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/99_surah_az_zalzalah.md)
+
 * [100. Surah Al-Aadiyaat (The Galloping Horses)](https://quranwbw.com/100) -- Dec 06, 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/100_surah_al_adiyat.md)
+
 * [101. Surah Al-Qariah (The Calamity)](https://quranwbw.com/101) -- 2026
   * TODO
 
