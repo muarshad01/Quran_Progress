@@ -15,8 +15,13 @@
   * The word نَقْعًا (naqʿan) means "dust" or "clouds of dust" stirred up by galloping horses.
 * __Surah Al-Adiyat 100/5__: [فَوَسَطْنَ بِهِۦ جَمْعًا](https://quran.com/100/5)
  * fa-wasaṭna ( فَوَسَطْنَ): means "then [they] penetrated the center" or "and drove into the middle" 
+* __Surah Al-Adiyat 100/6__: [إِنَّ ٱلْإِنسَـٰنَ لِرَبِّهِۦ... لَكَنُودٌ](https://quran.com/al-adiyat/6)
+  * (is) surely ungrateful ( لَكَنُودٌ)
+  * Root: ك - ن - د (k–n–d), meaning ingratitude or denying/forgetting favors.
+  * Form كَنُودٌ (kanūdun): An intensive active participle (ṣīghat mubālaghah) on the faʿūl pattern, indicating someone who is habitually or intensely ungrateful
+ * In Arabic, the phrase الأَرْضُ الْكَنُودُ (al-arḍ al-kanūd) translates literally to "the barren land" or "the unyielding earth".
 
-* __Surah Al-Adiyat 100/6-11__: []()
+***
 
 ***
 
@@ -30,12 +35,5 @@
 * 14 - Nazool
 * Recite daily, 7-times, and then blow on that enemy.
 
-***
-
-* __Surah Al-Adiyat 100/6__: [إِنَّ ٱلْإِنسَـٰنَ لِرَبِّهِۦ... لَكَنُودٌ](https://quran.com/al-adiyat/6)
-  * (is) surely ungrateful ( لَكَنُودٌ)
-  * Root: ك - ن - د (k–n–d), meaning ingratitude or denying/forgetting favors.
-  * Form كَنُودٌ (kanūdun): An intensive active participle (ṣīghat mubālaghah) on the faʿūl pattern, indicating someone who is habitually or intensely ungrateful
- * In Arabic, the phrase الأَرْضُ الْكَنُودُ (al-arḍ al-kanūd) translates literally to "the barren land" or "the unyielding earth".
 ***
 
