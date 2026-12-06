@@ -3,26 +3,33 @@
 
 ***
 
+#### [Surah 100: Al-'Âdiyât (The Galloping Horses) - سورة العاديات](https://www.youtube.com/watch?v=SphVElBTxXs)
+
 * Those who are ungrateful to Allah will be held accountable on the day of Judgement.
 
 ***
 
 * __Surah Al-Adiyat 100/1__: [وَٱلْعَـٰدِيَـٰتِ ضَبْحًا](https://quran.com/100/1)
   * By the gallopig panting horses
-    * **Wal-Adiyat (وَٱلْعَـٰدِيَـٰتِ)** means b y the galloping horses
+    * **Wal-Adiyat (وَٱلْعَـٰدِيَـٰتِ)** means by the galloping horses
     * **Zabhan (ضَبْحًا)**: means panting, heavy breathing
 
 * __Surah Al-Adiyat 100/2__: [فَٱلْمُورِيَـٰتِ قَدْحًا](https://quran.com/100/2)
-  * **Fal-muriyat (فَٱلْمُورِيَـٰتِ)**: means "and the producers of sparks".
-  * **Qadhan (قَدْحًا)**: primarily means "striking" or "striking sparks" 
+  * Striking sparks of fire with their hoofs
+    * **Fal-muriyat (فَٱلْمُورِيَـٰتِ)**: means "the producers of sparks".
+    * **Qadhan (قَدْحًا)**: means "striking" 
+
 * __Surah Al-Adiyat 100/3__: [فَٱلْمُغِيرَٰتِ صُبْحًا](https://quran.com/100/3)
-  *  **fa-l-mughīrāti (فَٱلْمُغِيرَٰتِ)** : means "those that raid/attack" or "the chargers"
-  * **Subhan (صُبْحًا)**: means "at dawn," "in the early morning," or "morning" in English
+  *  **fa-l-mughīrāti (فَٱلْمُغِيرَٰتِ)** : means "those that raid/attack"
+  * **Subhan (صُبْحًا)**: means "at dawn
+
 * __Surah Al-Adiyat 100/4__: [فَأَثَرْنَ بِهِۦ نَقْعًا](https://quran.com/100/4)
-  * The phrase فَأَثَرْنَ بِهِۦ (fa-atharna bihi) translates to "Then they stir up thereby" or "Then they raise with it".
-  * The word نَقْعًا (naqʿan) means "dust" or "clouds of dust" stirred up by galloping horses.
+  * **fa-atharna bihi ( فَأَثَرْنَ بِهِۦ)**: "Then they stir up thereby" or "Then they raise with it".
+  * **naqʿan(نَقْعًا)**:  means "dust" or "clouds of dust" stirred up by galloping horses.
+
 * __Surah Al-Adiyat 100/5__: [فَوَسَطْنَ بِهِۦ جَمْعًا](https://quran.com/100/5)
- * fa-wasaṭna ( فَوَسَطْنَ): means "then [they] penetrated the center" or "and drove into the middle" 
+  * fa-wasaṭna ( فَوَسَطْنَ): means "then [they] penetrated the center" or "and drove into the middle" 
+
 * __Surah Al-Adiyat 100/6__: [إِنَّ ٱلْإِنسَـٰنَ لِرَبِّهِۦ... لَكَنُودٌ](https://quran.com/al-adiyat/6)
   * (is) surely ungrateful ( لَكَنُودٌ)
   * Root: ك - ن - د (k–n–d), meaning ingratitude or denying/forgetting favors.
