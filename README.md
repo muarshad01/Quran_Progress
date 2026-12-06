@@ -329,7 +329,7 @@
   * TODO
 
 * [102. Surah At-Takathur (The rivalry in world increase)]() -- 2026
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/102_surah%20_at_takathur.md) 
+    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/102_surah_at_takathur.md)
 
 * [103. Surah Al-Asr (The Time)](https://quranwbw.com/103) -- Dec 05, 2026 (Am - )
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/103_surah_asr.md)
