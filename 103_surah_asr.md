@@ -5,7 +5,9 @@
 ***
 
 #### [Surah Al-Asar Tafseer | Sahil Adeem](https://www.youtube.com/watch?v=-cTifps6RP8)
-* A Time, when there was no timat. That time!
+* There was an age when there was no time.
+* There will be an age when there will be no time.
+~~* A Time, when there was no time. That time!~~
 
 ***
 
