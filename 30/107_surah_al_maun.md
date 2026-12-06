@@ -1,11 +1,11 @@
 ##
 * **Surah Al-Ma'un (سورة الماعون)**: The Small Kindness or Acts of Kindness, it connects genuine faith directly to how we treat vulnerable people and share everyday help
 
-* __Surah Al-Maun 107/1__: [أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ](https://[myislam](https://quranwbw.com/107/1)
+* __Surah Al-Maun 107/1__: [أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ](https://quranwbw.com/107/1)
 
 ***
 
-* __Surah Al-Maun 107/2__: [فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ]([https://myislam.org/107/](https://quranwbw.com/107/2)
+* __Surah Al-Maun 107/2__: [فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ](https://quranwbw.com/107/2)
 * __Surah Al-Baqarah 2/79__: [فَوَيْلٌ لِّلَّذِينَ يَكْتُبُونَ ٱلْكِتَـٰبَ بِأَيْدِيهِمْ ثُمَّ يَقُولُونَ هَـٰذَا مِنْ عِندِ ٱللَّهِ لِيَشْتَرُوا۟ بِهِۦ ثَمَنًا قَلِيلًا ۖ فَوَيْلٌ لَّهُم مِّمَّا كَتَبَتْ أَيْدِيهِمْ وَوَيْلٌ لَّهُم مِّمَّا يَكْسِبُونَ](https://quran.com/al-baqarah/79)
 
 ***
