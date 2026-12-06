@@ -16,16 +16,18 @@
 
 * __Surah Al-Adiyat 100/2__: [فَٱلْمُورِيَـٰتِ قَدْحًا](https://quran.com/100/2)
   * Striking sparks of fire with their hoofs
-    * **Fal-muriyat (فَٱلْمُورِيَـٰتِ)**: means "the producers of sparks".
-    * **Qadhan (قَدْحًا)**: means "striking" 
+    * **Fal-muriyat (فَٱلْمُورِيَـٰتِ)**: "the producers of sparks".
+    * **Qadhan (قَدْحًا)**: "striking" 
 
 * __Surah Al-Adiyat 100/3__: [فَٱلْمُغِيرَٰتِ صُبْحًا](https://quran.com/100/3)
-  *  **fa-l-mughīrāti (فَٱلْمُغِيرَٰتِ)** : means "those that raid/attack"
-  * **Subhan (صُبْحًا)**: means "at dawn
+  * launching raids at dawn,
+    * **fa-l-mughīrāti (فَٱلْمُغِيرَٰتِ)** : means "those that raid/attack"
+    * **Subhan (صُبْحًا)**: means "at dawn
 
 * __Surah Al-Adiyat 100/4__: [فَأَثَرْنَ بِهِۦ نَقْعًا](https://quran.com/100/4)
-  * **fa-atharna bihi ( فَأَثَرْنَ بِهِۦ)**: "Then they stir up thereby" or "Then they raise with it".
-  * **naqʿan(نَقْعًا)**:  means "dust" or "clouds of dust" stirred up by galloping horses.
+  * stirring up ˹clouds of˺ dust,
+    * **fa-atharna bihi ( فَأَثَرْنَ بِهِۦ)**: "Then they stir up thereby" or "Then they raise with it".
+    * **naqʿan(نَقْعًا)**:  means "dust" or "clouds of dust" stirred up by galloping horses.
 
 * __Surah Al-Adiyat 100/5__: [فَوَسَطْنَ بِهِۦ جَمْعًا](https://quran.com/100/5)
   * fa-wasaṭna ( فَوَسَطْنَ): means "then [they] penetrated the center" or "and drove into the middle" 
