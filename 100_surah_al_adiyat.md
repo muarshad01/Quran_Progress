@@ -49,7 +49,7 @@
 ***
 
 #### [Allah Ne Ghore Ki Qasam Kyun Khayi? 🐎🤔 | Mufti Muneer ahmed Akhoon](https://www.youtube.com/watch?v=vNinabxBurU)
-* Shaan-e-Nazool...Prophet SAW order ...Muslim Lashkar towards Mushkareen...Subah...River on the way...they didn't return back on specified time...Munafaqeen...
+* Shaan-e-Nazool...Prophet SAW order ...Muslim Lashkar towards Mushkareen...Subah...River water was hish...on the way back...they didn't return back on specified time...Munafaqeen...
 
 ***
 
