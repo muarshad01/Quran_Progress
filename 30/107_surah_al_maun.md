@@ -10,7 +10,8 @@
 * __Surah Al-Maun   107/3__: [وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ](https://myislam.org/107/3)
 * __Surah Al-Haqqah 69/34__: [وَلَا يَحُضُّ عَلَىٰ طَعَامِ ٱلْمِسْكِينِ](https://quran.com/al-haqqah/34)
 * __Surah Al-Haqqah 89/18__: [وَلَا تَحَاضُّونَ عَلَىٰ طَعَامِ الْمِسْكِينِ](https://quran.com/al-fajr/18)
-* The Arabic verb يَحُضُّ (yaḥuḍḍu) means "he urges," "he encourages," or "he incites". It comes from the tri-literal root ح ض ض (ḥā - ḍād - ḍād).
+  * The Arabic verb يَحُضُّ (yaḥuḍḍu) means "he urges," "he encourages," or "he incites".
+ * It comes from the tri-literal root ح ض ض (ḥā - ḍād - ḍād).
 
 ***
 
