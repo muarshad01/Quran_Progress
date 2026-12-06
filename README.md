@@ -318,7 +318,7 @@
 * [098. Surah Al-Bayyina ()](https://quranwbw.com/98) -- 2026
 * [099. Surah Al-Zilzal (The Shaking)]() -- 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/99_surah_az_zalzalah.md)
-* [100. Surah Al-Aadiyaat (Al-'Adiyat (العاديات) means "the runners," "the racers," "the chargers," or "the coursers" in English—most commonly referring to galloping or charging war-horses)](https://quranwbw.com/100) -- 2026
+* [100. Surah Al-Aadiyaat (The Galloping Horses)](https://quranwbw.com/100) -- 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/100_surah_al_adiyat.md)
 * [101. Surah Al-Qariah (The Calamity)](https://quranwbw.com/101) -- 2026
 * [102. Surah At-Takathur (The rivalry in world increase)]() -- 2026
