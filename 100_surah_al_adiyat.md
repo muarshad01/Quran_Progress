@@ -1,9 +1,17 @@
 ## Al-'Adiyat (العاديات)
 *  means the runners, the racers, the chargers, the coursers, **the galloping or charging war-horses**. 
 
+***
+
+* Those who are ungrateful to Allah will be held accountable on the day of Judgement.
+
+***
+
 * __Surah Al-Adiyat 100/1__: [وَٱلْعَـٰدِيَـٰتِ ضَبْحًا](https://quran.com/100/1)
-  * **Wal-Adiyat (وَٱلْعَـٰدِيَـٰتِ)** means "By the runners" or "By the charging steeds", galloping swiftly.
-  * **Zabhan (ضَبْحًا)**: means panting—specifically the heavy breathing
+  * By the gallopig panting horses
+    * **Wal-Adiyat (وَٱلْعَـٰدِيَـٰتِ)** means b y the galloping horses
+    * **Zabhan (ضَبْحًا)**: means panting, heavy breathing
+
 * __Surah Al-Adiyat 100/2__: [فَٱلْمُورِيَـٰتِ قَدْحًا](https://quran.com/100/2)
   * **Fal-muriyat (فَٱلْمُورِيَـٰتِ)**: means "and the producers of sparks".
   * **Qadhan (قَدْحًا)**: primarily means "striking" or "striking sparks" 
