@@ -27,6 +27,11 @@
 ***
 
 #### [Benefits of Surah Al-Kawthar | Mufti Muneer Ahmad Akhoon](https://www.youtube.com/watch?v=jf0KVEI3cJc)
+* Offer two rakat namaz, after Surah Al-Fatiha, offer 7 times Surah Al-Kauthar. After namaz recite 11-times:
+  * a well-known prophetic supplication (dua) for lawful provision (rizq) and debt relief, most commonly recorded as: اللَّهُمَّ اكْفِنِي بِحَلَالِكَ عَنْ حَرَامِكَ، وَأَغْنِنِي بِفَضْلِكَ عَمَّنْ سِوَاكَ. It means: "O Allah, suffice me with what You have made lawful instead of what You have made unlawful, and enrich me by Your grace so that I am independent of everyone besides You".
+
+***
+
 * A group of enemies
 * 41-time for 21 day...11-time darood-sharid awal akhir
 * 313-times daily
