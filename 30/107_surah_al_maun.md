@@ -23,7 +23,10 @@
 ***
 
 * __Surah Al-Maun 107/5__: [ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ سَاهُونَ](https://myislam.org/107/5)
-* __Surah Al-Maun 51/11__: [](https://myislam.org/51/11)
+* __Surah Al-Maun 51/11__: [ٱلَّذِينَ هُمْ فِى غَمْرَةٍ سَاهُونَ](https://myislam.org/51/11)
+  * In the Quran, سَاهُونَ (sāhūn) means "those who are heedless," "inattentive," or "neglectful."
+  * It derives from the triliteral root س ه و (sīn-hā-wāw), which carries the core meanings of forgetfulness, distraction, overlooking, or making an error due to a lack of attention
+
 ***
 
 * __Surah Al-Maun 107/6__: [ٱلَّذِينَ هُمْ يُرَآءُونَ](https://myislam.org/107/6)
