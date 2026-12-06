@@ -10,6 +10,8 @@
 
 * __Surah Al-Maun 107/2__: [فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ](https://quranwbw.com/107/2)
 * __Surah Al-Baqarah 2/79__: [فَوَيْلٌ لِّلَّذِينَ يَكْتُبُونَ ٱلْكِتَـٰبَ بِأَيْدِيهِمْ ثُمَّ يَقُولُونَ هَـٰذَا مِنْ عِندِ ٱللَّهِ لِيَشْتَرُوا۟ بِهِۦ ثَمَنًا قَلِيلًا ۖ فَوَيْلٌ لَّهُم مِّمَّا كَتَبَتْ أَيْدِيهِمْ وَوَيْلٌ لَّهُم مِّمَّا يَكْسِبُونَ](https://quran.com/al-baqarah/79)
+  * The Arabic verb يَدُعُّ (yaduʿʿu) means "he pushes away harshly," "repulses," or "drives away".
+  * It comes from the triliteral root د-ع-ع (dāl - ʿayn - ʿayn), which carries the core meaning of thrusting, shoving, or forcefully repelling
 
 ***
 
