@@ -21,13 +21,13 @@
 
 * __Surah Al-Adiyat 100/3__: [فَٱلْمُغِيرَٰتِ صُبْحًا](https://quran.com/100/3)
   * launching raids at dawn,
-    * **fa-l-mughīrāti (فَٱلْمُغِيرَٰتِ)** : means "those that raid/attack"
-    * **Subhan (صُبْحًا)**: means "at dawn
+    * **Fa-l-mughīrāti (فَٱلْمُغِيرَٰتِ)**: "those that raid/attack"
+    * **Subhan (صُبْحًا)**: "at dawn
 
 * __Surah Al-Adiyat 100/4__: [فَأَثَرْنَ بِهِۦ نَقْعًا](https://quran.com/100/4)
   * stirring up ˹clouds of˺ dust,
-    * **fa-atharna bihi ( فَأَثَرْنَ بِهِۦ)**: "Then they stir up thereby" or "Then they raise with it".
-    * **naqʿan(نَقْعًا)**:  means "dust" or "clouds of dust" stirred up by galloping horses.
+    * **Fa-atharna (فَأَثَرْنَ)**: "Then they stir up thereby" or "Then they raise with it".
+    * **Naqan (نَقْعًا)**:  means "dust" or "clouds of dust" stirred up by galloping horses.
 
 * __Surah Al-Adiyat 100/5__: [فَوَسَطْنَ بِهِۦ جَمْعًا](https://quran.com/100/5)
   * fa-wasaṭna ( فَوَسَطْنَ): means "then [they] penetrated the center" or "and drove into the middle" 
