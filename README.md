@@ -370,7 +370,7 @@
 * [106. Surah Quresh (Quraish)](https://quranwbw.com/106) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/106_surah_quresh.md) 
 
-* [107. Surah Al-Maun (The Act of Kindness)](https://quranwbw.com/107) -- 2026
+* [107. Surah Al-Maun (The Act of Kindness)](https://quranwbw.com/107) -- Dec 06, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/107_surah_al_maun.md)
 
 * [108. Surah Al-Kawthar (The Abundance)](https://quranwbw.com/108) -- Dec 02, 2026
