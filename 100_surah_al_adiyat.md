@@ -25,12 +25,14 @@
     * **Subhan (صُبْحًا)**: "at dawn
 
 * __Surah Al-Adiyat 100/4__: [فَأَثَرْنَ بِهِۦ نَقْعًا](https://quran.com/100/4)
-  * stirring up ˹clouds of˺ dust,
+  * Stirring up ˹clouds of˺ dust,
     * **Fa-atharna (فَأَثَرْنَ)**: "Then they stir up thereby" or "Then they raise with it".
-    * **Naqan (نَقْعًا)**:  means "dust" or "clouds of dust" stirred up by galloping horses.
+    * **Naqan (نَقْعًا)**: dust or "clouds of dust" stirred up by galloping horses.
 
 * __Surah Al-Adiyat 100/5__: [فَوَسَطْنَ بِهِۦ جَمْعًا](https://quran.com/100/5)
-  * fa-wasaṭna ( فَوَسَطْنَ): means "then [they] penetrated the center" or "and drove into the middle" 
+  * **Fa-wasaṭna ( فَوَسَطْنَ)**: means "then [they] penetrated the center" or "and drove into the middle" 
+
+***
 
 * __Surah Al-Adiyat 100/6__: [إِنَّ ٱلْإِنسَـٰنَ لِرَبِّهِۦ... لَكَنُودٌ](https://quran.com/al-adiyat/6)
   * (is) surely ungrateful ( لَكَنُودٌ)
