@@ -45,3 +45,11 @@
   * In the Quran, ٱلْمَاعُونَ (al-māʿūn) means "small kindnesses," "simple assistance," or "useful household items."
  
 *** 
+
+#### [Benefits of Surah-Al-Ma'un | Mufti Muneer Ahmad Akhoon](https://www.youtube.com/watch?v=PSbaqWCvx-4)
+
+
+***
+
+
+***
