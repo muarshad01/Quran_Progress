@@ -1,5 +1,9 @@
-##
-* Al-'Adiyat (العاديات) means "the runners," "the racers," "the chargers," or "the coursers" in English—most commonly referring to galloping or charging war-horses
+## Al-'Adiyat (العاديات)
+*  means "the runners,"
+*  "the racers,"
+*  "the chargers,"
+*  "the coursers"
+*  in English—most commonly referring to galloping or charging war-horses
 
 * __Surah Al-Adiyat 100/1__: [وَٱلْعَـٰدِيَـٰتِ ضَبْحًا](https://quran.com/100/1)
   * **Wal-Adiyat (وَٱلْعَـٰدِيَـٰتِ)** means "By the runners" or "By the charging steeds", galloping swiftly.
