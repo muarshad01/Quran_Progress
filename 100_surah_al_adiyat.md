@@ -53,7 +53,7 @@
 ***
 
 #### [Allah Ne Ghore Ki Qasam Kyun Khayi? 🐎🤔 | Mufti Muneer ahmed Akhoon](https://www.youtube.com/watch?v=vNinabxBurU)
-* Shaan-e-Nazool...Prophet SAW ordered a muslim-lashkar towards Mushkareen... attck in morning (Subah)...on the way river-water was high...on the way-back...they didn't return back on specified time...Munafaqeen...
+* Shaan-e-Nazool...Prophet SAW send a muslim-lashkar towards Mushkareen... ordered attack in morning (Subah)...on the way river-water was high to they get delayed...on their way-back...they didn't return back on specified time...Munafaqeen...Surah was revealed.
 
 ***
 
