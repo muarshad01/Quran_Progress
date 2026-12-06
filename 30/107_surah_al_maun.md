@@ -30,6 +30,13 @@
 ***
 
 * __Surah Al-Maun 107/6__: [ٱلَّذِينَ هُمْ يُرَآءُونَ](https://myislam.org/107/6)
-* __Surah Al-Maun 107/7__: [وَيَمْنَعُونَ ٱلْمَاعُونَ](https://myislam.org/107/7)
+* __Surah An-Nisa 4/142__: [إِنَّ ٱلْمُنَـٰفِقِينَ يُخَـٰدِعُونَ ٱللَّهَ وَهُوَ خَـٰدِعُهُمْ وَإِذَا قَامُوٓا۟ إِلَى ٱلصَّلَوٰةِ قَامُوا۟ كُسَالَىٰ... يُرَآءُونَ ٱلنَّاسَ ...وَلَا يَذْكُرُونَ ٱللَّهَ إِلَّا قَلِيلًا](https://quran.com/an-nisa/142)
+  * In the Quran, the word يُرَآءُونَ (yurāʾūna) means "they make a show," "they show off," or "they do deeds to be seen by others".
+  * It comes from the triliteral Arabic root ر أ ي (r-ʾ-y), which carries the core meaning of seeing or looking
 
+***
+
+* __Surah Al-Maun 107/7__: [وَيَمْنَعُونَ ٱلْمَاعُونَ](https://myislam.org/107/7)
+  * In the Quran, ٱلْمَاعُونَ (al-māʿūn) means "small kindnesses," "simple assistance," or "useful household items."
+ 
 *** 
