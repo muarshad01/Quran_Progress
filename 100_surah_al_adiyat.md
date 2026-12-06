@@ -2,14 +2,14 @@
 * Al-'Adiyat (العاديات) means "the runners," "the racers," "the chargers," or "the coursers" in English—most commonly referring to galloping or charging war-horses
 
 * __Surah Al-Adiyat 100/1__: [وَٱلْعَـٰدِيَـٰتِ ضَبْحًا](https://quran.com/100/1)
-  * **Wal-Adiyat (وَٱلْعَـٰدِيَـٰتِ)** means "By the runners" or "By the charging steeds". al-ʿādiyāt refers to those running or galloping swiftly, commonly understood by commentators as war horses or coursers charging at dawn.
-  * **Zabhan (ضَبْحًا)**: ضَبْحًا (ḍabḥan) means panting—specifically the heavy breathing or panting sound of a horse running or galloping hard.
+  * **Wal-Adiyat (وَٱلْعَـٰدِيَـٰتِ)** means "By the runners" or "By the charging steeds", galloping swiftly.
+  * **Zabhan (ضَبْحًا)**: means panting—specifically the heavy breathing
 * __Surah Al-Adiyat 100/2__: [فَٱلْمُورِيَـٰتِ قَدْحًا](https://quran.com/100/2)
-  * **Fal-muriyat (فَٱلْمُورِيَـٰتِ)**: (fa-l-mūriyāt) means "and the producers of sparks".
-  * **Qadhan (قَدْحًا)**: primarily means "striking" or "striking sparks" (especially from flint or hooves on stone), 
+  * **Fal-muriyat (فَٱلْمُورِيَـٰتِ)**: means "and the producers of sparks".
+  * **Qadhan (قَدْحًا)**: primarily means "striking" or "striking sparks" 
 * __Surah Al-Adiyat 100/3__: [فَٱلْمُغِيرَٰتِ صُبْحًا](https://quran.com/100/3)
-  *  **fa-l-mughīrāti (فَٱلْمُغِيرَٰتِ)** : means "those that raid/attack" or "the chargers" (specifically referring to charging mounts/horses making a sudden raid)
-  * ** Subhan (صُبْحًا)**: means "at dawn," "in the early morning," or "morning" in English
+  *  **fa-l-mughīrāti (فَٱلْمُغِيرَٰتِ)** : means "those that raid/attack" or "the chargers"
+  * **Subhan (صُبْحًا)**: means "at dawn," "in the early morning," or "morning" in English
 
 ***
 
