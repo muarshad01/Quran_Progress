@@ -37,3 +37,11 @@
 * 313-times daily
 
 ***
+
+#### [Surah Kausar Wazifa for Rizq, Wealth & Success | Professor Abdullah Bhatti](https://www.youtube.com/watch?v=Dypb6vSdO5c)
+* 313-time only one night with 11-time darood sharid start/end
+* After everny namaz 10-time
+* After Isha 100-time regularly (41 days)
+
+***
+
