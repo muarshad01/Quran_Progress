@@ -327,30 +327,43 @@
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/100_surah_al_adiyat.md)
 * [101. Surah Al-Qariah (The Calamity)](https://quranwbw.com/101) -- 2026
   * TODO
+
 * [102. Surah At-Takathur (The rivalry in world increase)]() -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/102_surah%20_at_takathur.md) 
+
 * [103. Surah Al-Asr (The Time)](https://quranwbw.com/103) -- Dec 05, 2026 (Am - )
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/103_surah_asr.md)
+
 * [104. Surah Al-Humaza ()](https://quranwbw.com/104) -- 2026
-* TODO
+   * TODO
+
 * [105. Surah Al-Fil (The Elephant)](https://quran.com/105) -- 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/105_surah_al_fil.md) 
+
 * [106. Surah Quresh (Quraish)](https://quran.com/106) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/106_surah_quresh.md) 
-* [107. Surah Al-Maun (The Act of Kindness)]() -- 2026
+
+* [107. Surah Al-Maun (The Act of Kindness)](https://quran.com/107) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/107_surah_al_maun.md)
+
 * [108. Surah Al-Kawthar (The Abundance)](https://quran.com/108) -- Dec 02, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/108_surah_al_kawthar.md)
+
 * [109. Surah Al-Kafirun (The Disbelievers)]() -- Nov 30, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/109_surah_kafiroon.md)
+
 * [110. Surah Al-Nasar (The Help)](https://quran.com/110) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/110_surah_an_nasr.md)
+
 * [111. Surah Al-Masad (The Palm Fiber)](https://quran.com/111) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/111_surah_al_masad.md)
+
 * [112. Surah Al-Ikhlas (The Unity)](https://quran.com/112) -- Nov 29, 2026 (Am -)
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/112_surah_ikhlas.md) 
+
 * [113. Surah Al-Falaq (The Dawn)](https://quran.com/113) -- Nov 27, 2026 (Am -)
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/113_surah_al_falaq.md)
+
 * [114. Surah An-Nas (The Men)](https://quran.com/114) -- Nov 26, 2026 (Am -)
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/114_surah_an_naas.md)
 ***
