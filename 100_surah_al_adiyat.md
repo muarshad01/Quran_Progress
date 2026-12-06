@@ -11,8 +11,8 @@
 
 * __Surah Al-Adiyat 100/1__: [وَٱلْعَـٰدِيَـٰتِ ضَبْحًا](https://quran.com/100/1)
   * By the gallopig panting horses
-    * **Wal-Adiyat (وَٱلْعَـٰدِيَـٰتِ)** means by the galloping horses
-    * **Zabhan (ضَبْحًا)**: means panting, heavy breathing
+    * **Wal-Adiyat (وَٱلْعَـٰدِيَـٰتِ)**: by the galloping horses
+    * **Zabhan (ضَبْحًا)**: panting, heavy breathing
 
 * __Surah Al-Adiyat 100/2__: [فَٱلْمُورِيَـٰتِ قَدْحًا](https://quran.com/100/2)
   * Striking sparks of fire with their hoofs
