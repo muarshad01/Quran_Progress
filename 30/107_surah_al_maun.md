@@ -1,7 +1,10 @@
 ##
 * **Surah Al-Ma'un (سورة الماعون)**: The Small Kindness or Acts of Kindness, it connects genuine faith directly to how we treat vulnerable people and share everyday help
 
+***
+
 * __Surah Al-Maun 107/1__: [أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ](https://quranwbw.com/107/1)
+* __Surah At-Tin 95/7__: [فَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ](https://quran.com/at-tin/7)
 
 ***
 
