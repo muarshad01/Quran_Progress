@@ -10,6 +10,13 @@
 * __Surah Al-Adiyat 100/3__: [فَٱلْمُغِيرَٰتِ صُبْحًا](https://quran.com/100/3)
   *  **fa-l-mughīrāti (فَٱلْمُغِيرَٰتِ)** : means "those that raid/attack" or "the chargers"
   * **Subhan (صُبْحًا)**: means "at dawn," "in the early morning," or "morning" in English
+* __Surah Al-Adiyat 100/4__: [فَأَثَرْنَ بِهِۦ نَقْعًا](https://quran.com/100/4)
+  * The phrase فَأَثَرْنَ بِهِۦ (fa-atharna bihi) translates to "Then they stir up thereby" or "Then they raise with it".
+  * The word نَقْعًا (naqʿan) means "dust" or "clouds of dust" stirred up by galloping horses.
+* __Surah Al-Adiyat 100/5__: [فَوَسَطْنَ بِهِۦ جَمْعًا](https://quran.com/100/5)
+ * fa-wasaṭna ( فَوَسَطْنَ): means "then [they] penetrated the center" or "and drove into the middle" 
+
+* __Surah Al-Adiyat 100/6-11__: []()
 
 ***
 
