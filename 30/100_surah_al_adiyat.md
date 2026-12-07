@@ -1,6 +1,6 @@
 ## Al-'Adiyat (العاديات)
 *  means the runners, the racers, the chargers, the coursers, **the galloping or charging war-horses**. 
-* [Qunud - قرآن کا وہ لفظ جو صرف 1 بار آیا: "کنود" کا اصل مطلب | سورۃ العادیات | Surah Al-Adiyat](youtube.com/shorts/63_FocEDcss?is=uH5fEPh3B3I-fPik)
+* [Qunud - قرآن کا وہ لفظ جو صرف 1 بار آیا: "کنود" کا اصل مطلب | سورۃ العادیات | Surah Al-Adiyat](https://www.youtube.com/shorts/63_FocEDcss)
 
 ***
 
