@@ -349,7 +349,7 @@
 * [099. Surah Al-Zilzal (The Shaking)](https://quranwbw.com/99) -- 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/99_surah_az_zalzalah.md)
 
-* [100. Surah Al-Aadiyaat (The Galloping Horses)](https://quranwbw.com/100) -- Dec 06, 2026
+* [100. Surah Al-Aadiyaat (The Galloping Horses)](https://quranwbw.com/100) -- Dec 06, 2026 (--Ay--)
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/100_surah_al_adiyat.md)
 
 * [101. Surah Al-Qariah (The Calamity)](https://quranwbw.com/101) -- 2026
