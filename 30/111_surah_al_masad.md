@@ -24,7 +24,7 @@
 ***
 
 #### Enemies
-* Abu Lahab
+* Abu Lahab (Died with plague; his children didn't go close to him; his body was at home for 3-days; some servents took his body and threw it in a pit.). Umm Jamil was his wife.
 * Abu Jahl (Amr ibn Hisham)
 * Abu Sufyan
 * Al-Walid ibn al-Mughira 
