@@ -1,1 +1,12 @@
-### [Sura Lahab | Allama Talib Jauhari](https://www.youtube.com/watch?v=3xlhd5IhUVw)
+#### [Sura Lahab | Allama Talib Jauhari](https://www.youtube.com/watch?v=3xlhd5IhUVw)
+* Number - 111
+* Ayats - 5
+* __Surah Al-Masad 111/1__: [تَبَّتْ يَدَآ أَبِى لَهَبٍ وَتَبَّ](https://quran.com/al-masad)
+  * May the hands of Abu Lahab perish, and he ˹himself˺ perish!
+
+* Tabbat (تَبَّتْ) means "perished," "ruined," or "may [they] perish". 
+
+#### Shah-e-Nazool
+
+***
+
