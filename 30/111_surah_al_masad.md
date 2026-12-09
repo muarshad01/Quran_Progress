@@ -4,9 +4,8 @@
 * __Surah Al-Masad 111/1__: [تَبَّتْ يَدَآ أَبِى لَهَبٍ وَتَبَّ](https://quran.com/al-masad)
   * May the hands of Abu Lahab perish, and he ˹himself˺ perish!
 
-* Tabbat (تَبَّتْ) means "perished," "ruined," or "may [they] perish". 
-* Abu Lahab's birth name was 'Abd al-'Uzzā ibn 'Abd al-Muttalib (meaning "servant/slave of al-'Uzzā," a pre-Islamic Arabian idol)
-* Blazing Flames (لَهَبٍ) -- his cheeks were red so Abu Lahab was his kunayat.
+* **Tabbat (تَبَّتْ)** means "perished," "ruined," or "may [they] perish". 
+
 
 #### Mall versus Kasab
 * Mall - inheritance
@@ -23,13 +22,24 @@
 
 ***
 
-#### Enemies
-* Abu Lahab (Died with plague; his children didn't go close to him; his body was at home for 3-days; some servents took his body and threw it in a pit.). Umm Jamil was his wife.
+***
+
+## Enemies
+
+#### Abu Lahab
+* Abu Lahab's birth name was 'Abd al-'Uzzā ibn 'Abd al-Muttalib (meaning "servant/slave of al-'Uzzā," a pre-Islamic Arabian idol)
+* Blazing Flames (لَهَبٍ) -- Because his cheeks were red so Abu Lahab was his family/kinship title.
+* Umm Jamil was his wife.
+* Abu Lahab (Died with plague; his children didn't go close to him; his body was at home for 3-days; some servents took his body and threw it in a pit.). 
+
+***
+
 * Abu Jahl (Amr ibn Hisham)
 * Abu Sufyan
-* Al-Walid ibn al-Mughira 
 * Umayya ibn Khalaf -- master of Bilal ibn Rabah
+* Al-Walid ibn al-Mughira 
 * Abd Allah ibn Ubayy
-* 
+
+*** 
 
 
