@@ -8,6 +8,10 @@
 * Abu Lahab's birth name was 'Abd al-'Uzzā ibn 'Abd al-Muttalib (meaning "servant/slave of al-'Uzzā," a pre-Islamic Arabian idol)
 * Blazing Flames (لَهَبٍ) -- his cheeks were red so Abu Lahab was his kunayat.
 
+#### Mall versus Kasab
+* Mall - inheritance
+* Kasab - earned from hands (also Children)
+
 * Abu Lahab (Enemey)
 * __Surah Al-Ahzab 33/37__: [وَإِذْ تَقُولُ لِلَّذِىٓ أَنْعَمَ ٱللَّهُ عَلَيْهِ وَأَنْعَمْتَ عَلَيْهِ أَمْسِكْ عَلَيْكَ زَوْجَكَ وَٱتَّقِ ٱللَّهَ وَتُخْفِى فِى نَفْسِكَ مَا ٱللَّهُ مُبْدِيهِ وَتَخْشَى ٱلنَّاسَ وَٱللَّهُ أَحَقُّ أَن تَخْشَىٰهُ ۖ فَلَمَّا قَضَىٰ زَيْدٌ مِّنْهَا وَطَرًا زَوَّجْنَـٰكَهَا لِكَىْ لَا يَكُونَ عَلَى ٱلْمُؤْمِنِينَ حَرَجٌ فِىٓ أَزْوَٰجِ أَدْعِيَآئِهِمْ إِذَا قَضَوْا۟ مِنْهُنَّ وَطَرًا ۚ وَكَانَ أَمْرُ ٱللَّهِ مَفْعُولًا](https://quran.com/al-ahzab/37)
   * Zayd ibn Ḥāritha (c. 581–629 CE) was a prominent companion (Sahabi) and former adopted son of the Prophet Muhammad, as well as the only **companion** explicitly named in the Quran
@@ -19,5 +23,13 @@
 
 ***
 
+#### Enemies
+* Abu Lahab
+* Abu Jahl (Amr ibn Hisham)
+* Abu Sufyan
+* Al-Walid ibn al-Mughira 
+* Umayya ibn Khalaf -- master of Bilal ibn Rabah
+* Abd Allah ibn Ubayy
+* 
 
 
