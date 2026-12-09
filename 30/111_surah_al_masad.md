@@ -7,6 +7,11 @@
 * Tabbat (تَبَّتْ) means "perished," "ruined," or "may [they] perish". 
 
 #### Shah-e-Nazool
+* __Surah Ash-Shuara 26/214__: [وَأَنذِرْ عَشِيرَتَكَ ٱلْأَقْرَبِينَ](https://quran.com/26/214)
+* 1. Koh-e-Safa
+* 2. Dhul 'Ushayrah (Ghazwat Dhul-'Ushayrah) 
 
 ***
+
+
 
