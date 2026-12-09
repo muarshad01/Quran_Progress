@@ -379,7 +379,7 @@
 * [109. Surah Al-Kafirun (The Disbelievers)](https://quranwbw.com/109) -- Nov 30, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/109_surah_kafiroon.md)
 
-* [110. Surah Al-Nasar (The Help)](https://quranwbw.com/110) -- 2026
+* [110. Surah Al-Nasar (The Divine Support)](https://quranwbw.com/110) -- Dec 09, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/110_surah_an_nasr.md)
 
 * [111. Surah Al-Masad (The Palm Fiber)](https://quranwbw.com/111) -- Dec 08, 2026
