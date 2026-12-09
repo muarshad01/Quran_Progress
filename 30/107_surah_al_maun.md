@@ -1,4 +1,4 @@
-## Surah Al-Ma'un (سورة الماعون)
+## Surah Al-Maun (سورة الماعون)
 * **The Small Kindness or Acts of Kindness**, it connects genuine faith directly to how we treat vulnerable people and share everyday help
 
 ***
