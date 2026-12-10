@@ -27,5 +27,6 @@
   <img src="https://github.com/muarshad01/Quran_Progress/blob/main/images/hashim-family-tree.png" width="400" height="400" />
 </p>
 
-* Al-Walid ibn al-Mughira 
+* **Al-Walid ibn al-Mughira**
+* **Waraqah ibn Nawfal** was a Christian scholar and ascetic in pre-Islamic Mecca—and the paternal cousin of Khadijah, the first wife of the Prophet Muhammad—who was among the first to affirm Muhammad's prophethood when revelations began around 610 CE
 * https://www.youtube.com/shorts/IhJgMM2Vj5s
