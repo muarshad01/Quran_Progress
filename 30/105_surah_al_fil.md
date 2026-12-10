@@ -1,4 +1,5 @@
 #### [105-Surah Feel Tafseer | Maulana Maududi](https://www.youtube.com/watch?v=plzAQJri1UY&list=PLy3aG7Boy-PXkayqOahfWX39YY5dfC3AW&index=106)
+* 570 or 571 AD with 60,000 Army and 9 or 13  Elephans
 
 ***
 
