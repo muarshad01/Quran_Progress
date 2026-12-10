@@ -35,4 +35,5 @@
 
 * **Al-Walid ibn al-Mughira**
 * **Waraqah ibn Nawfal** was a Christian scholar and ascetic in pre-Islamic Mecca—and the paternal cousin of Khadijah, the first wife of the Prophet Muhammad—who was among the first to affirm Muhammad's prophethood when revelations began around 610 CE
+* **Xaptives of battle of ain ul tamr** ...
 * https://www.youtube.com/shorts/IhJgMM2Vj5s
