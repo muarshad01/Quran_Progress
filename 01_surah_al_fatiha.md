@@ -7,6 +7,10 @@
 
 ***
 
+#### [Momin or Musalman Jannat main nahi jain gay | Allama Talib Johri](https://www.youtube.com/watch?v=Y1Kwc8r85LM)
+
+***
+
 #### [Bhatky huye log kon hen? | Allama Talib Johri](https://www.youtube.com/shorts/m9K2x-Ro2C8)
 * Manzil aur Raasta
 
