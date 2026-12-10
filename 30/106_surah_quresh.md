@@ -25,6 +25,8 @@
 *  **Brigadier-General John Nicholson (1821–1857)** was a prominent and controversial British military officer and administrator in British India
 * Field Marshal Edmund Henry Hynman Allenby** (70% Muslims; 20% Arabs; 10% Others)
 
+*  Dewbandi(1884), Brawlvi(1891) , Ahle-hadees(1903)
+
 ***
 
 * **Qusai ibn Kilab (also spelled Qusayy ibn Kilab)** was an Arab merchant, **leader of the Quraysh tribe**, and chief of Mecca who is a direct ancestor of the Islamic prophet Muhammad
