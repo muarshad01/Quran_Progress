@@ -374,7 +374,7 @@
 
 ***
 
-* [105. Surah Al-Fil (The Elephant)](https://quranwbw.com/105) -- 2026
+* [105. Surah Al-Fil (The Elephant)](https://quranwbw.com/105) -- Dec 10, 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/105_surah_al_fil.md) 
 
 * [106. Surah Quraysh (Quraysh)](https://quranwbw.com/106) -- Dec 09, 2026
