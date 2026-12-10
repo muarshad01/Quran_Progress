@@ -9,3 +9,5 @@
 #### [Surah Quraysh, Trade Routes & Gaza | Lecture at GC University Lahore | ft. Abdul Salam Arif](https://www.youtube.com/watch?v=cTbVPgVYeog)
 
 ***
+
+* https://www.youtube.com/shorts/IhJgMM2Vj5s
