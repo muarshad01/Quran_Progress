@@ -372,11 +372,15 @@
 * [104. Surah Al-Humaza (The Traducer; The Slanderer)](https://quranwbw.com/104) -- 2026
    * TODO
 
+***
+
 * [105. Surah Al-Fil (The Elephant)](https://quranwbw.com/105) -- 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/105_surah_al_fil.md) 
 
 * [106. Surah Quraysh (Quraysh)](https://quranwbw.com/106) -- Dec 09, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/106_surah_quresh.md) 
+
+***
 
 * [107. Surah Al-Maun (The Act of Kindness)](https://quranwbw.com/107) -- Dec 09, 2026 (Am -)
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/107_surah_al_maun.md)
