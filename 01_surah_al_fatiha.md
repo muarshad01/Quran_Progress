@@ -1,9 +1,19 @@
-* https://www.facebook.com/qurantehreek/videos/quran-urdu-with-dr-ali-imran/2115395035395379/
+
+* __Surah Al-Hajr 15/87__: [وَلَقَدْ ءَاتَيْنَـٰكَ ...سَبْعًۭا مِّنَ ٱلْمَثَانِى... وَٱلْقُرْءَانَ ٱلْعَظِيمَ](https://quran.com/15/87)
+
+***
+
+## Allama Talib Johri
+
+#### [Tafseer Sura Al-Hamd (سورۃ الفاتحۃ) - Part I | Allama Talib Jauhari](https://www.youtube.com/watch?v=r8yy9dspaAk)
+
+***
+
+#### [Tafseer Sura Al-Hamd (سورۃ الفاتحۃ) - Part 2 | Allama Talib Jauhari](https://www.youtube.com/watch?v=s_Mz1ANEuKM)
 
 ***
 
 #### [Dua ka saleeqa | Allama Talib Johri](https://www.youtube.com/shorts/-UmGfdgMq_U)
-* 
 
 ***
 
@@ -21,11 +31,13 @@
 
 ***
 
-* __Surah Al-Hajr 15/87__: [وَلَقَدْ ءَاتَيْنَـٰكَ ...سَبْعًۭا مِّنَ ٱلْمَثَانِى... وَٱلْقُرْءَانَ ٱلْعَظِيمَ](https://quran.com/15/87)
+## Mufti Muneer Akhoon
 
-***
+#### [Surah Fatiha Ka Wazifa | Saray Kaam Bantay Chalay Jayein | Mufti Muneer Akhoon](https://www.youtube.com/watch?v=kaKX24dMaLY)
 
-#### [Surah Fatiha Ka Wazifa | Saray Kaam Bantay Chalay Jayein ✨ | Raham TV | Mufti Muneer Akhoon](https://www.youtube.com/watch?v=kaKX24dMaLY)
+#### [Surah Fatiha Ki Azeem Fazilat 😱| Duniya Ke Har Khazane Ki Kunji Aur Behtareen Wazifa! | Mufti Muneer](https://www.youtube.com/watch?v=Py1AXBmDBw8)
+
+#### [101-times Surah Fatiha for Hifz Quran | Mufti Muneer Akhoon](https://www.youtube.com/shorts/bpqcRZAejMs)
 
 ***
 
@@ -129,6 +141,7 @@
 ***
 
 ### [21 Bar Fajr Ke Baad Surah Fatiha Parhne Ka Wazifa | Rizq, Barkat Aur Kamyabi Ka Raaz | Baba Irfan](https://www.youtube.com/watch?v=HAWyIL2fFcw)
+
 ### [Surah Fatiha Se Apni Zindagi Badlien? | Irfan-ul_Haq](https://www.youtube.com/watch?v=PVnOOxDc1Yc)
 * Hazrat Ali Karam-Allah-Wajhu RA tafseer - 200 pages
 * Other many Wali-Ullah tafseer - 10 books
@@ -178,28 +191,15 @@
 
 ***
 
-#### [Tafseer Sura Al-Hamd (سورۃ الفاتحۃ) - Part I | Allama Talib Jauhari](https://www.youtube.com/watch?v=r8yy9dspaAk)
-
-***
-
-#### [Tafseer Sura Al-Hamd (سورۃ الفاتحۃ) - Part 2 | Allama Talib Jauhari](https://www.youtube.com/watch?v=s_Mz1ANEuKM)
-
-***
-
-#### [Surah Fateha | Har Marz Ki Shifa | Irfan-ul-Haq](https://www.youtube.com/watch?v=wXeSG6qCMUg)
-
-***
-
 #### [Surah Fatiha se sarh-satti ka Tor | Ubqari](https://www.youtube.com/watch?v=pKzMalepVu4)
 
 ***
 
-#### [101-times Surah Fatiha for Hifz Quran | Mufti Muneer Akhoon](https://www.youtube.com/shorts/bpqcRZAejMs)
-
+#### [[URDU] Surah Al- Faitha, A Conversation Between You and Allah | Nouman Ali Khan](https://www.youtube.com/watch?v=0d5x13TxkKc)
 
 ***
 
-#### [[URDU] Surah Al- Faitha, A Conversation Between You and Allah | Nouman Ali Khan](https://www.youtube.com/watch?v=0d5x13TxkKc)
+#### [Surah Fateha | Har Marz Ki Shifa | Irfan-ul-Haq](https://www.youtube.com/watch?v=wXeSG6qCMUg)
 
 ***
 
@@ -228,7 +228,7 @@
 
 ***
 
-#### [Mathematics Of Surah Fatiha Sahil Adeem | Youth Vibe](https://www.youtube.com/watch?v=guAkiHk5Tkg)
+#### [Mathematics Of Surah Fatiha  | Sahil Adeem](https://www.youtube.com/watch?v=guAkiHk5Tkg)
 
 ***
 
@@ -249,10 +249,6 @@
 ***
 
 #### [Surah Fatiha se sarh-satti ka Tor | ubqari wazaif](https://www.youtube.com/watch?v=pKzMalepVu4)
-
-***
-
-#### [Surah Fatiha Ki Azeem Fazilat 😱| Duniya Ke Har Khazane Ki Kunji Aur Behtareen Wazifa! | Mufti Muneer](https://www.youtube.com/watch?v=Py1AXBmDBw8)
 
 ***
 
