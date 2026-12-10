@@ -14,8 +14,8 @@
 3. Which people (who are you)?
 
 #### ILM
-* Ilm-al-Yaqeem (عِلْمَ ٱلْيَقِينِ)
-* Ayn-al-Yaqeen (عَيْنَ ٱلْيَقِينِ)
+* Ilm-al-Yaqeem [عِلْمَ ٱلْيَقِينِ](https://quran.com/at-takathur/5)
+* Ayn-al-Yaqeen [عَيْنَ ٱلْيَقِين](https://quran.com/at-takathur/7)
 * Haqq-al-Yaqeen [حَقُّ ٱلْيَقِينِ](https://quran.com/al-waqiah/95)
 
 ***
