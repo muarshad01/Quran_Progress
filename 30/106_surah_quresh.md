@@ -1,3 +1,9 @@
+## Surah Quraysh
+* For (the) familiarity (لِإِيلَافِ)
+* Their familiarity (إِيلَافِهِمْ)
+
+***
+
 #### [Taafseer Surah Quraish | Allama Talib Jauhari](https://www.youtube.com/watch?v=_744r_64WFI)
 
 ***
