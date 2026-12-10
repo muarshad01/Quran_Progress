@@ -361,7 +361,7 @@
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/100_surah_al_adiyat.md)
 
 * [101. Surah Al-Qariah (The Calamity)](https://quranwbw.com/101) -- 2026
-  * TODO
+  * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/101_surah_al_qariah.md)
 
 * [102. Surah At-Takathur (The rivalry in world increase)](https://quranwbw.com/102) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/102_surah_at_takathur.md)
