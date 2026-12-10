@@ -15,6 +15,7 @@
 #### [Surah Quraysh - Trade Routes & Gaza | Abdul Salam Arif](https://www.youtube.com/watch?v=cTbVPgVYeog)
 * From Whole humainity - Arabs - Banu Kinanah (Hijaz and Tihama regions around Mecca) - Qureish - Hashim - Abdul Mutalib - Abdullah - Muhammad PBUH
 * Hashim grave is in Gaza
+* __Surah Ibrahim 14/37__: [رَّبَّنَآ إِنِّىٓ أَسْكَنتُ مِن ذُرِّيَّتِى بِوَادٍ غَيْرِ ذِى زَرْعٍ عِندَ بَيْتِكَ ٱلْمُحَرَّمِ رَبَّنَا لِيُقِيمُوا۟ ٱلصَّلَوٰةَ فَٱجْعَلْ أَفْـِٔدَةً مِّنَ ٱلنَّاسِ تَهْوِىٓ إِلَيْهِمْ وَٱرْزُقْهُم مِّنَ ٱلثَّمَرَٰتِ لَعَلَّهُمْ يَشْكُرُونَ](https://quran.com/14/37)
 
 ***
 
