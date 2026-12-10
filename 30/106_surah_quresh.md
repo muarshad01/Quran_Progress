@@ -1,4 +1,5 @@
 ## Surah Quraysh
+* Memorandum of understanding, agreement 
 * For (the) familiarity (لِإِيلَافِ)
 * Their familiarity (إِيلَافِهِمْ)
 
@@ -16,6 +17,8 @@
 * From Whole humainity - Arabs - Banu Kinanah (Hijaz and Tihama regions around Mecca) - Qureish - Hashim - Abdul Mutalib - Abdullah - Muhammad PBUH
 * Hashim grave is in Gaza
 * __Surah Ibrahim 14/37__: [رَّبَّنَآ إِنِّىٓ أَسْكَنتُ مِن ذُرِّيَّتِى بِوَادٍ غَيْرِ ذِى زَرْعٍ عِندَ بَيْتِكَ ٱلْمُحَرَّمِ رَبَّنَا لِيُقِيمُوا۟ ٱلصَّلَوٰةَ فَٱجْعَلْ أَفْـِٔدَةً مِّنَ ٱلنَّاسِ تَهْوِىٓ إِلَيْهِمْ وَٱرْزُقْهُم مِّنَ ٱلثَّمَرَٰتِ لَعَلَّهُمْ يَشْكُرُونَ](https://quran.com/14/37)
+
+* Qusai ibn Kilab (also spelled Qusayy ibn Kilab; born Zayd) was an Arab merchant, leader of the Quraysh tribe, and chief of Mecca who is a direct ancestor of the Islamic prophet Muhammad
 
 ***
 
