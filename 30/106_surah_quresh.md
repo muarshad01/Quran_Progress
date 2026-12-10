@@ -20,6 +20,8 @@
 
 * __Surah Al-Baqarah 2/145__: [وَلَئِنْ أَتَيْتَ ٱلَّذِينَ أُوتُوا۟ ٱلْكِتَـٰبَ بِكُلِّ ءَايَةٍ ...مَّا تَبِعُوا۟ قِبْلَتَكَ ۚ وَمَآ أَنتَ بِتَابِعٍ قِبْلَتَهُمْ ۚ... وَمَا بَعْضُهُم بِتَابِعٍ قِبْلَةَ بَعْضٍ ۚ وَلَئِنِ ٱتَّبَعْتَ أَهْوَآءَهُم مِّنۢ بَعْدِ مَا جَآءَكَ مِنَ ٱلْعِلْمِ ۙ إِنَّكَ إِذًا لَّمِنَ ٱلظَّـٰلِمِينَ](https://quran.com/al-baqarah/145)
 
+* **Waraqah ibn Nawfal** was a Christian scholar and ascetic in pre-Islamic Mecca—and the paternal cousin of Khadijah, the first wife of the Prophet Muhammad—who was among the first to affirm Muhammad's prophethood when revelations began around 610 CE
+
 * The **Balfour Declaration was a November 2, 1917** letter from British Foreign Secretary Arthur James Balfour to Lord Rothschild announcing Britain's support for "a national home for the Jewish people" in Palestine
 
 *  **Brigadier-General John Nicholson (1821–1857)** was a prominent and controversial British military officer and administrator in British India
@@ -36,6 +38,5 @@
 </p>
 
 * **Al-Walid ibn al-Mughira**
-* **Waraqah ibn Nawfal** was a Christian scholar and ascetic in pre-Islamic Mecca—and the paternal cousin of Khadijah, the first wife of the Prophet Muhammad—who was among the first to affirm Muhammad's prophethood when revelations began around 610 CE
 * **Xaptives of battle of ain ul tamr** ...
 * https://www.youtube.com/shorts/IhJgMM2Vj5s
