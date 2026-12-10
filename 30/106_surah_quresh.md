@@ -12,8 +12,10 @@
 
 ***
 
-#### [Surah Quraysh, Trade Routes & Gaza | Lecture at GC University Lahore | ft. Abdul Salam Arif](https://www.youtube.com/watch?v=cTbVPgVYeog)
+#### [Surah Quraysh - Trade Routes & Gaza | Abdul Salam Arif](https://www.youtube.com/watch?v=cTbVPgVYeog)
 * From Whole humainity - Arabs - Banu Kinanah (Hijaz and Tihama regions around Mecca) - Qureish - Hashim - Abdul Mutalib - Abdullah - Muhammad PBUH
+* Hashim grave is in Gaza
+
 ***
 
 * https://www.youtube.com/shorts/IhJgMM2Vj5s
