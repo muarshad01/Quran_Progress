@@ -13,6 +13,11 @@
 2. Excess of WHAT thing?
 3. Which people (who are you)?
 
+#### ILM
+* Ilm-al-Yaqeem (عِلْمَ ٱلْيَقِينِ)
+* Ayn-al-Yaqeen (عَيْنَ ٱلْيَقِينِ)
+* Haqq-al-Yaqeen [حَقُّ ٱلْيَقِينِ](https://quran.com/al-waqiah/95)
+
 ***
 
 #### [The Hidden Dimension After Death | Surah At-Takathur | Sahil Adeem](https://www.youtube.com/watch?v=q5IGTBDGTkU)
