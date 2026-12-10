@@ -27,4 +27,5 @@
   <img src="https://github.com/muarshad01/Quran_Progress/blob/main/images/hashim-family-tree.png" width="400" height="400" />
 </p>
 
+* Al-Walid ibn al-Mughira 
 * https://www.youtube.com/shorts/IhJgMM2Vj5s
