@@ -3,10 +3,9 @@
 * Ayats - 8
 
 * **Alۡ-haakum (أَلۡهَىٰكُم)** translates to 'it distracted you' in English, carrying the sense of becoming so absorbed in something that it makes you lose sight of what matters most. 
-
-* **Deep preoccupation - From (لهو)**: Used when a pursuit or obsession pulls focus away from higher priorities.
-* **Quranic opening**: Appears as the opening word of Surah At-Takathur (102:1), paired with ٱلتَّكَاثُرُ (at-takathur), referring to competing or striving for worldly abundance.
-* **Example in context: أَلۡهَىٰكُمُ ٱلتَّكَاثُرُ ('alۡhaakum at-takathur)** — competing for more worldly gains diverts you
+* **Alۡ-haakum (أَلۡهَىٰكُم)- From (لهو)**: Used when a pursuit-or-obsession pulls focus away from higher-priorities.
+* **At-takathur(ٱلتَّكَاثُرُ)**, referring to competing-or-striving for worldly abundance.
+* **Alۡhaakum at-takathur(أَلۡهَىٰكُمُ ٱلتَّكَاثُرُ)** — competing for more worldly gains diverts you
 
 #### Questions
 1. From WHAT thing?
