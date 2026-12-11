@@ -4,6 +4,9 @@
 
 * **Alۡ-haakum (أَلۡهَىٰكُم)** translates to 'it distracted you' in English, carrying the sense of becoming so absorbed in something that it makes you lose sight of what matters most. 
 * **Alۡ-haakum (أَلۡهَىٰكُم)- From (لهو)**: Used when a pursuit-or-obsession pulls focus away from higher-priorities.
+* __Surah Al-Munafiqun 63/9 (لَا تُلْهِكُمْ أَمْوَٰلُكُمْ وَلَآ أَوْلَـٰدُكُمْ عَن ذِكْرِ ٱللَّهِ)__: [يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟... لَا تُلْهِكُمْ أَمْوَٰلُكُمْ وَلَآ أَوْلَـٰدُكُمْ عَن ذِكْرِ ٱللَّهِ ۚ... وَمَن يَفْعَلْ ذَٰلِكَ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْخَـٰسِرُونَ](https://quran.com/63/9)
+
+
 * **At-takathur(ٱلتَّكَاثُرُ)**, referring to competing-or-striving for worldly abundance.
 * **Alۡhaakum at-takathur(أَلۡهَىٰكُمُ ٱلتَّكَاثُرُ)** — competing for more worldly gains diverts you
 
