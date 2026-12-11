@@ -8,15 +8,15 @@
 * **Alۡhaakum at-takathur(أَلۡهَىٰكُمُ ٱلتَّكَاثُرُ)** — competing for more worldly gains diverts you
 
 #### Questions
-1. From WHAT thing?
-2. Excess of WHAT thing?
-3. Which people (who are you)?
+1. From WHAT thing? - AKHIRA!
+2. Excess of WHAT thing? - 57/20!
+3. Which people (who are you)? - An-Naas!
 
-#### ILM
-* EXAMPLE: Smoke and Fire
+#### EXAMPLE: Smoke and Fire
 * Ilm-al-Yaqeem [عِلْمَ ٱلْيَقِينِ](https://quran.com/at-takathur/5) - You see the smoke and say there must be Fire (Caue and Effect)!
 * Ayn-al-Yaqeen [عَيْنَ ٱلْيَقِين](https://quran.com/at-takathur/7) - You actually see the Fire with EYF!
 * Haqq-al-Yaqeen [حَقُّ ٱلْيَقِينِ](https://quran.com/al-waqiah/95) - You touch the Fire!
+
 
 * __Surah Al-Hadid 57/20 (وَتَكَاثُرٌ... فِى ٱلْأَمْوَٰلِ وَٱلْأَوْلَـٰدِ)__: [ٱعْلَمُوٓا۟ أَنَّمَا ٱلْحَيَوٰةُ ٱلدُّنْيَا... لَعِبٌ وَلَهْوٌ... وَزِينَةٌ وَتَفَاخُرٌۢ بَيْنَكُمْ ...وَتَكَاثُرٌ فِى ٱلْأَمْوَٰلِ وَٱلْأَوْلَـٰدِ... ۖ كَمَثَلِ غَيْثٍ أَعْجَبَ ٱلْكُفَّارَ نَبَاتُهُۥ... ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصْفَرًّا ثُمَّ يَكُونُ حُطَـٰمًا ۖ وَفِى ٱلْـَٔاخِرَةِ عَذَابٌ شَدِيدٌ وَمَغْفِرَةٌ مِّنَ ٱللَّهِ وَرِضْوَٰنٌ ۚ وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا مَتَـٰعُ ٱلْغُرُورِ](https://quran.com/al-hadid/20)
   * **Competion in Increase (وَتَكَاثُرٌ)**
