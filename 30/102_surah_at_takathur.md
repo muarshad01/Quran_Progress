@@ -2,13 +2,17 @@
 * Surah - 102
 * Ayats - 8
 
-* **Alۡ-haakum (أَلۡهَىٰكُم)** translates to 'it distracted you' in English, carrying the sense of becoming so absorbed in something that it makes you lose sight of what matters most. 
-* **Alۡ-haakum (أَلۡهَىٰكُم)- From (لهو)**: Used when a pursuit-or-obsession pulls focus away from higher-priorities.
-* __Surah Al-Munafiqun 63/9 (لَا تُلْهِكُمْ أَمْوَٰلُكُمْ وَلَآ أَوْلَـٰدُكُمْ عَن ذِكْرِ ٱللَّهِ)__: [يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟... لَا تُلْهِكُمْ أَمْوَٰلُكُمْ وَلَآ أَوْلَـٰدُكُمْ عَن ذِكْرِ ٱللَّهِ ۚ... وَمَن يَفْعَلْ ذَٰلِكَ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْخَـٰسِرُونَ](https://quran.com/63/9)
+* **Alۡ-haakum (أَلۡهَىٰكُم)- From (لهو)**: It it distracted you. Used when a pursuit-or-obsession pulls focus away from higher-priorities.
+  * __Surah Al-Munafiqun 63/9 (لَا تُلْهِكُمْ أَمْوَٰلُكُمْ وَلَآ أَوْلَـٰدُكُمْ... عَن ذِكْرِ ٱللَّهِ)__: [يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟... لَا تُلْهِكُمْ أَمْوَٰلُكُمْ وَلَآ أَوْلَـٰدُكُمْ عَن ذِكْرِ ٱللَّهِ ۚ... وَمَن يَفْعَلْ ذَٰلِكَ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْخَـٰسِرُونَ](https://quran.com/63/9)
 
 
-* **At-takathur(ٱلتَّكَاثُرُ)**, referring to competing-or-striving for worldly abundance.
-* **Alۡhaakum at-takathur(أَلۡهَىٰكُمُ ٱلتَّكَاثُرُ)** — competing for more worldly gains diverts you
+* **At-takathur(ٱلتَّكَاثُرُ)**: Competing-or-striving for worldly abundance.
+  * __Surah Al-Hadid 57/20 (وَتَكَاثُرٌ... فِى ٱلْأَمْوَٰلِ وَٱلْأَوْلَـٰدِ)__: [ٱعْلَمُوٓا۟ أَنَّمَا ٱلْحَيَوٰةُ ٱلدُّنْيَا... لَعِبٌ وَلَهْوٌ... وَزِينَةٌ وَتَفَاخُرٌۢ بَيْنَكُمْ ...وَتَكَاثُرٌ فِى ٱلْأَمْوَٰلِ وَٱلْأَوْلَـٰدِ... ۖ كَمَثَلِ غَيْثٍ أَعْجَبَ ٱلْكُفَّارَ نَبَاتُهُۥ... ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصْفَرًّا ثُمَّ يَكُونُ حُطَـٰمًا ۖ وَفِى ٱلْـَٔاخِرَةِ عَذَابٌ شَدِيدٌ وَمَغْفِرَةٌ مِّنَ ٱللَّهِ وَرِضْوَٰنٌ ۚ وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا مَتَـٰعُ ٱلْغُرُورِ](https://quran.com/al-hadid/20)
+
+* __Surah At-Takathur102/1__: [أَلۡهَىٰكُمُ ٱلتَّكَاثُرُ](https://quranwbw.com/102/1)
+  * Competition for more ˹gains˺ diverts you ˹from Allah˺,
+
+***
 
 #### Questions
 1. From WHAT thing? - AKHIRA!
@@ -17,9 +21,10 @@
 
 #### EXAMPLE: Smoke and Fire
 * Ilm-al-Yaqeem [عِلْمَ ٱلْيَقِينِ](https://quran.com/at-takathur/5) - You see the smoke and say there must be Fire (Caue and Effect)!
-* Ayn-al-Yaqeen [عَيْنَ ٱلْيَقِين](https://quran.com/at-takathur/7) - You actually see the Fire with EYF!
+* Ayn-al-Yaqeen [عَيْنَ ٱلْيَقِين](https://quran.com/at-takathur/7) - You actually see the Fire with EYE!
 * Haqq-al-Yaqeen [حَقُّ ٱلْيَقِينِ](https://quran.com/al-waqiah/95) - You touch the Fire!
 
+***
 
 * __Surah Al-Hadid 57/20 (وَتَكَاثُرٌ... فِى ٱلْأَمْوَٰلِ وَٱلْأَوْلَـٰدِ)__: [ٱعْلَمُوٓا۟ أَنَّمَا ٱلْحَيَوٰةُ ٱلدُّنْيَا... لَعِبٌ وَلَهْوٌ... وَزِينَةٌ وَتَفَاخُرٌۢ بَيْنَكُمْ ...وَتَكَاثُرٌ فِى ٱلْأَمْوَٰلِ وَٱلْأَوْلَـٰدِ... ۖ كَمَثَلِ غَيْثٍ أَعْجَبَ ٱلْكُفَّارَ نَبَاتُهُۥ... ثُمَّ يَهِيجُ فَتَرَىٰهُ مُصْفَرًّا ثُمَّ يَكُونُ حُطَـٰمًا ۖ وَفِى ٱلْـَٔاخِرَةِ عَذَابٌ شَدِيدٌ وَمَغْفِرَةٌ مِّنَ ٱللَّهِ وَرِضْوَٰنٌ ۚ وَمَا ٱلْحَيَوٰةُ ٱلدُّنْيَآ إِلَّا مَتَـٰعُ ٱلْغُرُورِ](https://quran.com/al-hadid/20)
 * **Competion in Increase (وَتَكَاثُرٌ)**
