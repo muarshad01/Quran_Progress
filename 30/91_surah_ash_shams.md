@@ -2,6 +2,11 @@
 * Surah - 91
 * Ayats - 15
 
+#### [Why Does Allah Swear 11-Times in Surah Ash-Shams? | The Quranic Mystery!](https://www.youtube.com/watch?v=h9gs4LvpIpU)
+* Listen from 14:00 onwards...
+
+***
+
 #### [Best Majlis - سورۃ الشمس کی حقیقت | Allama Talib Johri](https://www.youtube.com/watch?v=RjP0gnbZfsY)
 * Qasam means is Witness
 * We swear that thing:
@@ -21,9 +26,6 @@
 
 ***
 
-#### [Surah shams Tafseer | Allama Talib Johri | ](https://www.youtube.com/watch?v=dtBz1u38WQQ)
+#### [Surah shams Tafseer | Allama Talib Johri](https://www.youtube.com/watch?v=dtBz1u38WQQ)
 
 ***
-
-* Why Does Allah Swear 11 Times in Surah Shams? | The Quranic Mystery!
-* [XXX](https://www.youtube.com/watch?v=0InumRe92UU)
