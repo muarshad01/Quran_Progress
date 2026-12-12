@@ -394,7 +394,7 @@
 * [110. Surah Al-Nasar (The Divine Support)](https://quranwbw.com/110) -- Dec 09, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/110_surah_an_nasr.md)
 
-* [111. Surah Al-Masad (The Palm Fiber)](https://quranwbw.com/111) -- Dec 08, 2026
+* [111. Surah Al-Masad (The Palm Fiber)](https://quranwbw.com/111) -- Dec 08, 2026 (Ay -)
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/111_surah_al_masad.md)
 
 * [112. Surah Al-Ikhlas (The Unity)](https://quranwbw.com/112) -- Nov 29, 2026 (Am -)
