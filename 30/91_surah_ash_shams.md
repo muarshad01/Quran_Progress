@@ -13,3 +13,4 @@
 #### [Surah shams Tafseer | Allama Talib Johri | ](https://www.youtube.com/watch?v=dtBz1u38WQQ)
 * Why Does Allah Swear 11 Times in Surah Shams? | The Quranic Mystery!
 
+* https://www.youtube.com/watch?v=0InumRe92UU
