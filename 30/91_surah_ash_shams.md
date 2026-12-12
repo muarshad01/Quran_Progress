@@ -2,18 +2,6 @@
 * Surah - 91
 * Ayats - 15
 
-#### [Shoq Ya Khauf | Allama Talib Joha](https://www.youtube.com/watch?v=APozB8jL2jo)
-* Swab ka Shoq
-* Azab ka Khauf
-* Taqwa: Both Shoq and Khauf
-
-#### Aqal
-1. Jism (Fitrat)
-2. Rooh (Aqal)
-3. Nafas (Khawaish)
-
-***
-
 #### [Best Majlis - سورۃ الشمس کی حقیقت | Allama Talib Johri](https://www.youtube.com/watch?v=RjP0gnbZfsY)
 * We swear that thing:
   * 1. which does not have any faults
