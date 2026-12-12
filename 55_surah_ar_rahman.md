@@ -169,3 +169,7 @@
 * Baad-Roohayn / Ghayr-maryai-quwateen bhaag-jaati-hayn
 
 ***
+
+* Surah Rahman Mein Allah Ki Aisi Misaal Jo Hairan Kar De! | Mufti Muneer Akhoon | Raham TV
+
+
