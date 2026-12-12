@@ -1,10 +1,30 @@
+## Surah Shams
+* Surah - 91
+* Ayats - 15
+
+***
+
+#### [Explanation of Surah As-Shams | Allama Talib Joha](https://www.youtube.com/watch?v=ve8w2MH55ho)
+
+***
+
 #### [Best Majlis - سورۃ الشمس کی حقیقت | Allama Talib Johri](https://www.youtube.com/watch?v=RjP0gnbZfsY)
+* We sware that thing:
+  * 1. which does not have any faults
+  * 2. which is of the highest standard
+* __Surah Al-Hijr 15/72__: [لَعَمْرُكَ إِنَّهُمْ لَفِى سَكْرَتِهِمْ يَعْمَهُونَ](https://quran.com/al-hijr/72)
+* Abu Talib (Father) & Ali AS (son)
+* Ibrahim (Father) & Islamil (son)
 
 ***
 
-#### [Explanation of Surah As Shams | Allama Talib Joha](https://www.youtube.com/watch?v=ve8w2MH55ho)
+* Speak with a piece-of-flash
+* Listens with a bone
+* Sees with fat
 
 ***
+
+
 
 #### [Shoq Ya Khauf | Allama Talib Joha](https://www.youtube.com/watch?v=APozB8jL2jo)
 
