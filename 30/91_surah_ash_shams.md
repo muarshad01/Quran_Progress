@@ -3,22 +3,21 @@
 * Ayats - 15
 
 #### [Best Majlis - سورۃ الشمس کی حقیقت | Allama Talib Johri](https://www.youtube.com/watch?v=RjP0gnbZfsY)
+* Qasam means is Witness
 * We swear that thing:
-  * 1. which does not have any faults
-  * 2. which is of the highest standard
+  * 1. which does not have any faults (bay-ayat)
+  * 2. which is of the highest standard (app kay saar-ki-qasam)
 * __Surah Al-Hijr 15/72__: [لَعَمْرُكَ... إِنَّهُمْ لَفِى سَكْرَتِهِمْ يَعْمَهُونَ](https://quran.com/al-hijr/72)
-* Abu Talib (Father) & Ali AS (son)
-* Ibrahim (Father) & Islamil (son)
+* __Surah Al-Balad 90/1-3__: [](https://quran.com/90/1-3)
+  * Ibrahim (Father) & Islamil (son)
+  * Abu Talib (Father) & Ali AS (son)
 
 ***
 
-* Speak with a piece-of-flash
-* Listens with a bone
-* Sees with fat
-
-***
-
-#### [Explanation of Surah As-Shams | Allama Talib Joha](https://www.youtube.com/watch?v=ve8w2MH55ho)
+#### Ali AS
+* Speak with a piece of Flash
+* Listens with a Bone
+* Sees with Fat
 
 ***
 
