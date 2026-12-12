@@ -7,13 +7,15 @@
   * Angels with Rooh
 
 #### Seven Question
-* Who revealed it?
-* How it was revealed?
-* On whom it was revealed?
-* What age it was revealed?
-* On what earth it was revealed?
-* For which people it was revealed?
-* What was revealed?
+| Questions ||
+|---|---|
+| Q1 - Who revealed it?                   | Allah SWT               |
+| Q2 - How it was revealed?               | Rooh-ul-Ameean          |
+| Q3 - On whom it was revealed?           | Heart of Muhammad PBUH. |
+| Q4 - What age it was revealed?          | Shab-e-Qadar |
+| Q5 - On what earth it was revealed?     | Makkah.       |
+| Q6 - For which people it was revealed?  | Humanity |
+| Q7 - What was revealed? - We don't know | |
 
 ***
 
