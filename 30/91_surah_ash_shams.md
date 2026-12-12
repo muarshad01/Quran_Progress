@@ -12,7 +12,7 @@
 * We sware that thing:
   * 1. which does not have any faults
   * 2. which is of the highest standard
-* __Surah Al-Hijr 15/72__: [لَعَمْرُكَ إِنَّهُمْ لَفِى سَكْرَتِهِمْ يَعْمَهُونَ](https://quran.com/al-hijr/72)
+* __Surah Al-Hijr 15/72__: [لَعَمْرُكَ... إِنَّهُمْ لَفِى سَكْرَتِهِمْ يَعْمَهُونَ](https://quran.com/al-hijr/72)
 * Abu Talib (Father) & Ali AS (son)
 * Ibrahim (Father) & Islamil (son)
 
