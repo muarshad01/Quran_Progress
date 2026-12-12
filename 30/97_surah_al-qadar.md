@@ -19,6 +19,3 @@
 
 ***
 
-#### [Surah Qadr  | Allama Talib Johri‬](https://www.youtube.com/watch?v=WqGbwLrAj_Y)
-
-***
