@@ -2,14 +2,20 @@
 * Surah - 91
 * Ayats - 15
 
-***
+#### [Shoq Ya Khauf | Allama Talib Joha](https://www.youtube.com/watch?v=APozB8jL2jo)
+* Swab ka Shoq
+* Azab ka Khauf
+* Taqwa: Both Shoq and Khauf
 
-#### [Explanation of Surah As-Shams | Allama Talib Joha](https://www.youtube.com/watch?v=ve8w2MH55ho)
+#### Aqal
+1. Jism (Fitrat)
+2. Rooh (Aqal)
+3. Nafas (Khawaish)
 
 ***
 
 #### [Best Majlis - سورۃ الشمس کی حقیقت | Allama Talib Johri](https://www.youtube.com/watch?v=RjP0gnbZfsY)
-* We sware that thing:
+* We swear that thing:
   * 1. which does not have any faults
   * 2. which is of the highest standard
 * __Surah Al-Hijr 15/72__: [لَعَمْرُكَ... إِنَّهُمْ لَفِى سَكْرَتِهِمْ يَعْمَهُونَ](https://quran.com/al-hijr/72)
@@ -24,9 +30,7 @@
 
 ***
 
-
-
-#### [Shoq Ya Khauf | Allama Talib Joha](https://www.youtube.com/watch?v=APozB8jL2jo)
+#### [Explanation of Surah As-Shams | Allama Talib Joha](https://www.youtube.com/watch?v=ve8w2MH55ho)
 
 ***
 
