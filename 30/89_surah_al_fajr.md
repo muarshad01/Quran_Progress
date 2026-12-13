@@ -6,3 +6,5 @@
 * __Surah Al-Fajr 89/3__: [وَٱلشَّفْعِ وَٱلْوَتْرِ](https://quran.com/89/3)
 * __Surah Al-Fajr 89/4__: [وَٱلَّيْلِ إِذَا يَسْرِ](https://quran.com/89/4)
 * __Surah Al-Fajr 89/5__: [هَلْ فِى ذَٰلِكَ قَسَمٌ لِّذِى حِجْرٍ](https://quran.com/89/5)
+
+
