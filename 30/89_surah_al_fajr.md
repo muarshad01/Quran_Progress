@@ -23,7 +23,7 @@
 ***
 
 #### Akhirat
-* __Surah Al-Fajr 89/27-30__: [](https://quran.com/89/21-26)
+* __Surah Al-Fajr 89/21-26__: [](https://quran.com/89/21-26)
 
 ***
 
