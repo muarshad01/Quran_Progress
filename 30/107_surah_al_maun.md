@@ -6,6 +6,7 @@
 ***
 
 * __Surah Al-Maun 107/1__: [أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ](https://quranwbw.com/107/1)
+* __Surah AL-Far 89/17__: [كَلَّا ۖ بَل لَّا تُكْرِمُونَ ٱلْيَتِيمَ](https://quran.com/89/17)
 * __Surah At-Tin 95/7__: [فَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ](https://quran.com/at-tin/7)
   * **DYN( د ي ن)**: The root د ي ن carries several interconnected core meanings in classical Arabic:
   * Recompense and Judgment.
