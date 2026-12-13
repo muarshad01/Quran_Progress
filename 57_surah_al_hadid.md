@@ -53,3 +53,7 @@ B' Spend for the Eternal, not the Temporary World (20–24)
 A' Allah's Mission Through Revelation and Final Mercy (25–29)
 ```
 
+***
+
+#### [061 | Allama Talib Johri | Surah Al Hadid](https://www.youtube.com/watch?v=sRimrYo51a8)
+
