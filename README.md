@@ -366,7 +366,7 @@
 * [102. Surah At-Takathur (The rivalry in world increase)](https://quranwbw.com/102) -- Dec 10, 2026 (Am -)
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/102_surah_at_takathur.md)
 
-* [103. Surah Al-Asr (The Time)](https://quranwbw.com/103) -- Dec 05, 2026 (Am - )
+* [103. Surah Al-Asr (The Time)](https://quranwbw.com/103) -- Dec 05, 2026 (Am - Ay- )
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/103_surah_asr.md)
 
 * [104. Surah Al-Humaza (The Traducer; The Slanderer)](https://quranwbw.com/104) -- 2026
