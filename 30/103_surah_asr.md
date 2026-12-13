@@ -40,7 +40,7 @@
 * Every ATOM of this universe is within the grand plan of Allah SWT (has a taqdeer).
   * __Surah Al-Araf 7/34__: [وَلِكُلِّ أُمَّةٍ أَجَلٌ ۖ... فَإِذَا جَآءَ أَجَلُهُمْ لَا يَسْتَأْخِرُونَ سَاعَةً ۖ وَلَا يَسْتَقْدِمُونَ](https://myislam.org/7/34)
 * The purpose Insaan is sent is fixed
-  * __Surah 51/56__: [وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ](https://quran.com/51/56)
+  * __Surah Adh-Dhariyat 51/56__: [وَمَا خَلَقْتُ ٱلْجِنَّ وَٱلْإِنسَ إِلَّا لِيَعْبُدُونِ](https://quran.com/51/56)
 * How he will fulfull those tasks ...those resources are available.
 
 #### Momin
