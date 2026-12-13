@@ -324,7 +324,7 @@
 * [088. Surah Al-Ghaashiyah (The Overwhelming)](https://quranwbw.com/88) -- 2026
     * TODO
 
-* [089. Surah Al-Fajr (The Dawn)](https://quranwbw.com/89) -- 2026
+* [089. Surah Al-Fajr (The Dawn)](https://quranwbw.com/89) -- Dec 13, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/89_surah_al_fajr.md)
 
 * [090. Surah Al-Balad](https://quranwbw.com/90) -- 2026
