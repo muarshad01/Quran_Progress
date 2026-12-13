@@ -22,6 +22,8 @@
 * __Surah Al-Fajr 89/5__: [هَلْ فِى ذَٰلِكَ قَسَمٌ... لِّذِى حِجْرٍ](https://quran.com/89/5)
   * Is all this ˹not˺ a sufficient oath for those who have sense?
 
+***
+
 #### Verses 6–14 (Historical Precedents of Tyranny)
 * __Surah Al-Fajr 89/14__: [](https://quran.com/89/14)
 
