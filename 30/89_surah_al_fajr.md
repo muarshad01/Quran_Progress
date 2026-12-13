@@ -2,6 +2,7 @@
 * Surah - 89
 * Ayats - 30
 
+#### Verses 1–5 (The Cosmic Oaths)
 * __Surah Al-Fajr 89/1__: [وَٱلْفَجْرِ](https://quran.com/89/1)
 * __Surah Al-Fajr 89/2__: [وَلَيَالٍ عَشْرٍ](https://quran.com/89/2)
   * Zill-Hajj month first 10 nights
@@ -12,20 +13,34 @@
 * __Surah Al-Fajr 89/5__: [هَلْ فِى ذَٰلِكَ قَسَمٌ... لِّذِى حِجْرٍ](https://quran.com/89/5)
   * Is all this ˹not˺ a sufficient oath for those who have sense?
 
-#### Ad, Thamud, Pharaoh
-
+#### Verses 6–14 (Historical Precedents of Tyranny)
 * __Surah Al-Fajr 89/14__: [](https://quran.com/89/14)
 
-#### Insaan & Wealth
+***
+
+#### Verses 15–20 (Human Psychology and Social Neglect)
 * __Surah Al-Fajr 89/15__: [فَأَمَّا ٱلْإِنسَـٰنُ إِذَا مَا ٱبْتَلَىٰهُ رَبُّهُۥ فَأَكْرَمَهُۥ وَنَعَّمَهُۥ فَيَقُولُ ...رَبِّىٓ أَكْرَمَنِ](https://quran.com/89/15)
 * __Surah Al-Fajr 89/16__: [وَأَمَّآ إِذَا مَا ٱبْتَلَىٰهُ فَقَدَرَ عَلَيْهِ رِزْقَهُۥ فَيَقُولُ... رَبِّىٓ أَهَـٰنَنِ](https://quran.com/89/16)
 
 ***
 
-#### Akhirat
-* __Surah Al-Fajr 89/21-26__: [](https://quran.com/89/21-26)
+#### Verses 21–26 (The Day of Judgment and Regret)
+* __Surah Al-Fajr 89/21__: [كَلَّآ إِذَا دُكَّتِ ٱلْأَرْضُ دَكًّا دَكًّا](https://quran.com/89/21)
+* __Surah Al-Fajr 89/22__: [وَجَآءَ رَبُّكَ وَٱلْمَلَكُ صَفًّا صَفًّا](https://quran.com/89/22)
+* __Surah Al-Fajr 89/23__: [وَجِا۟ىٓءَ يَوْمَئِذٍۭ بِجَهَنَّمَ ۚ يَوْمَئِذٍ يَتَذَكَّرُ ٱلْإِنسَـٰنُ وَأَنَّىٰ لَهُ ٱلذِّكْرَىٰ](https://quran.com/89/23)
+* __Surah Al-Fajr 89/24__: [يَقُولُ يَـٰلَيْتَنِى قَدَّمْتُ لِحَيَاتِى](https://quran.com/89/24)
+* __Surah Al-Fajr 89/25__: [فَيَوْمَئِذٍ لَّا يُعَذِّبُ عَذَابَهُۥٓ أَحَدٌ](https://quran.com/89/25)
+* __Surah Al-Fajr 89/26__: [وَلَا يُوثِقُ وَثَاقَهُۥٓ أَحَدٌ](https://quran.com/89/26)
 
 ***
 
-#### Nafas
-* __Surah Al-Fajr 89/27-30__: [يَـٰٓأَيَّتُهَا ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ...ٱرْجِعِىٓ إِلَىٰ رَبِّكِ رَاضِيَةً مَّرْضِيَّةً...فَٱدْخُلِى فِى عِبَـٰدِى...وَٱدْخُلِى جَنَّتِى](https://quran.com/89/27-30)
+#### Verses 27–30 (The Tranquil Soul's Reward)
+* __Surah Al-Fajr 89/27-30__: [يَـٰٓأَيَّتُهَا ٱلنَّفْسُ ٱلْمُطْمَئِنَّةُ](https://quran.com/89/27-30)
+* __Surah Al-Fajr 89/27-30__: [ٱرْجِعِىٓ ..إِلَىٰ رَبِّكِ رَاضِيَةً مَّرْضِيَّةً](https://quran.com/89/27-30)
+  * Come versus Come back:  Aaa-jao versue wapis-aa-jao
+* __Surah Al-Fajr 89/27-30__: [فَٱدْخُلِى فِى عِبَـٰدِى](https://quran.com/89/27-30)
+* __Surah Al-Fajr 89/27-30__: [وَٱدْخُلِى جَنَّتِى](https://quran.com/89/27-30)
+
+***
+
+
