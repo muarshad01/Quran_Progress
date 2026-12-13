@@ -336,7 +336,7 @@
 * [092. Surah Al-Layl (The Night)](https://quranwbw.com/92) -- 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/92_surah_al_Layl.md)
 
-* [093. Surah Ad-Duha (The Early Hours)](https://quranwbw.com/93) -- 2026 (Amna: Jan 16, 2025)
+* [093. Surah Ad-Duha (The Morning Hours)](https://quranwbw.com/93) -- Dec 13, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/93_surah_ad_duha.md)
 
 * [094. Su Al-Inshirah (The opening up)](https://quranwbw.com/94) -- 2026
