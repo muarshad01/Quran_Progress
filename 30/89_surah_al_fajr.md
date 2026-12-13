@@ -28,13 +28,14 @@
 > * __Surah Al-Fajr 89/14__: [](https://quran.com/89/14)
 >   * [Root - و ت د](https://corpus.quran.com/qurandictionary.jsp?q=wtd)
 >   * Sawṭa (سَوْطَ) means "scourge" or "whip" and appea
+>   * [Root - ر ص د](https://corpus.quran.com/qurandictionary.jsp?q=rSd)
 
 ***
 
 #### Verses 15–20 (Human Psychology and Social Neglect)
 * __Surah Al-Fajr 89/15__: [فَأَمَّا ٱلْإِنسَـٰنُ إِذَا مَا ٱبْتَلَىٰهُ رَبُّهُۥ فَأَكْرَمَهُۥ وَنَعَّمَهُۥ فَيَقُولُ ...رَبِّىٓ أَكْرَمَنِ](https://quran.com/89/15)
 * __Surah Al-Fajr 89/16__: [وَأَمَّآ إِذَا مَا ٱبْتَلَىٰهُ فَقَدَرَ عَلَيْهِ رِزْقَهُۥ فَيَقُولُ... رَبِّىٓ أَهَـٰنَنِ](https://quran.com/89/16)
-
+* 
 ***
 
 #### Verses 21–26 (The Day of Judgment and Regret)
