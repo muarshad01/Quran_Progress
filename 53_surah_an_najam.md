@@ -1,3 +1,7 @@
+#### [xx اللّٰہ کی تنزیل؟ | Allah ki Tanzeel? | Sitaron ki Haqikat ? | Allama Talib Johri](https://www.youtube.com/watch?v=3BB_eedJm8Y)
+
+***
+
 * https://www.youtube.com/shorts/2xTTxiJJiFo
 
 * [ | Qasim Ali Shah](https://www.youtube.com/shorts/sUAtOUdQ6A8)
