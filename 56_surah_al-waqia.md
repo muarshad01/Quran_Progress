@@ -1,4 +1,8 @@
 
+* [Allama Talib Hussain Johari|Surah waqia](https://www.youtube.com/watch?v=npnktNggmAU)
+
+***
+
 #### Muqarrabun (or Muqarrabeen) the Foremost: Ayats 15-26
 
 <p align="center">
