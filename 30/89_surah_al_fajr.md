@@ -25,7 +25,9 @@
 ***
 
 #### Verses 6–14 (Historical Precedents of Tyranny)
-* __Surah Al-Fajr 89/14__: [](https://quran.com/89/14)
+> * __Surah Al-Fajr 89/14__: [](https://quran.com/89/14)
+>   * [Root - و ت د](https://corpus.quran.com/qurandictionary.jsp?q=wtd)
+>   * Sawṭa (سَوْطَ) means "scourge" or "whip" and appea
 
 ***
 
