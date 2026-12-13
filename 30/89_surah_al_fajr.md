@@ -34,16 +34,20 @@
 ***
 
 #### Verses 21–26 (The Day of Judgment and Regret)
-* __Surah Al-Fajr 89/21__: [كَلَّآ إِذَا دُكَّتِ ٱلْأَرْضُ دَكًّا دَكًّا](https://quran.com/89/21)
-  * Dukkati (دُكَّتِ) means "is crushed," "is pounded," or "is leveled flat." 
-  * [Root د-ك-ك (d-k-k)](https://corpus.quran.com/qurandictionary.jsp?q=dkk)
+> * __Surah Al-Fajr 89/21__: [كَلَّآ إِذَا دُكَّتِ ٱلْأَرْضُ دَكًّا دَكًّا](https://quran.com/89/21)
+>  * Dukkati (دُكَّتِ) means "is crushed," "is pounded," or "is leveled flat." 
+>  * [Root د-ك-ك (d-k-k)](https://corpus.quran.com/qurandictionary.jsp?q=dkk)
 * __Surah Al-Fajr 89/22__: [وَجَآءَ رَبُّكَ وَٱلْمَلَكُ صَفًّا صَفًّا](https://quran.com/89/22)
-* __Surah Al-Fajr 89/23__: [وَجِا۟ىٓءَ يَوْمَئِذٍۭ بِجَهَنَّمَ ۚ يَوْمَئِذٍ يَتَذَكَّرُ ٱلْإِنسَـٰنُ وَأَنَّىٰ لَهُ ٱلذِّكْرَىٰ](https://quran.com/89/23)
-* __Surah Al-Fajr 89/24__: [يَقُولُ يَـٰلَيْتَنِى قَدَّمْتُ لِحَيَاتِى](https://quran.com/89/24)
+* __Surah Al-Fajr 89/23__: [وَجِا۟ىٓءَ يَوْمَئِذٍۭ بِجَهَنَّمَ ۚ يَوْمَئِذٍ يَتَذَكَّرُ ٱلْإِنسَـٰنُ ...وَأَنَّىٰ لَهُ ٱلذِّكْرَىٰ](https://quran.com/89/23)
+> * __Surah Al-Fajr 89/24__: [يَقُولُ... يَـٰلَيْتَنِى قَدَّمْتُ لِحَيَاتِى](https://quran.com/89/24)
+>   * __Surah An-Naba 78/40__: [يَـٰلَيْتَنِى كُنتُ تُرَٰبًۢا](https://quran.com/an-naba/40)
+>   * __Surah Maryam 19/23__: [يَـٰلَيْتَنِى مِتُّ قَبْلَ هَـٰذَا وَكُنتُ نَسْيًا مَّنسِيًّا](https://quran.com/maryam/23)
+>   * __Surah Al-Haqqa 69/25__: [يَـٰلَيْتَنِى لَمْ أُوتَ كِتَـٰبِيَهْ](https://quran.com/al-haqqah/25)
+>   * __Surah An-Nisa 4/73__: [يَـٰلَيْتَنِى كُنتُ مَعَهُمْ فَأَفُوزَ فَوْزًا عَظِيمًا ](https://quran.com/an-nisa/73)
 * __Surah Al-Fajr 89/25 (يُعَذِّبُ عَذَابَهُۥٓ)__: [فَيَوْمَئِذٍ لَّا يُعَذِّبُ عَذَابَهُۥٓ أَحَدٌ](https://quran.com/89/25)
-* __Surah Al-Fajr 89/26 (يُوثِقُ وَثَاقَهُۥٓ)__: [وَلَا يُوثِقُ وَثَاقَهُۥٓ أَحَدٌ](https://quran.com/89/26)
-  * Yūthiqu(يُوثِقُ) means "binds" or "fastens tightly" (tied to binding, firmness, and trust)
-  * [Root - و ث ق](https://corpus.quran.com/qurandictionary.jsp?q=dkk)
+> * __Surah Al-Fajr 89/26 (يُوثِقُ وَثَاقَهُۥٓ)__: [وَلَا يُوثِقُ وَثَاقَهُۥٓ أَحَدٌ](https://quran.com/89/26)
+>  * Yūthiqu(يُوثِقُ) means "binds" or "fastens tightly" (tied to binding, firmness, and trust)
+>  * [Root - و ث ق](https://corpus.quran.com/qurandictionary.jsp?q=dkk)
 
 ***
 
