@@ -1,6 +1,9 @@
 #### [Tafseer Surah Al-Zuha | Allama Talib Jauhari](https://www.facebook.com/AllamaTalibJauhariFansPage/videos/%D9%A1%D9%A9%D9%A8%D9%A0-%DA%A9%DB%8C-%D8%AF%DB%81%D8%A7%D8%A6%DB%8C-%D9%85%DB%8C%DA%BA-%D9%BE%DB%8C-%D9%B9%DB%8C-%D9%88%DB%8C-%D8%B3%DB%92-%D9%86%D8%B4%D8%B1-%DB%81%D9%88%D9%86%DB%92-%D9%88%D8%A7%D9%84%DB%92-%D9%BE%D8%B1%D9%88%DA%AF%D8%B1%D8%A7%D9%85-%D9%81%DB%81%D9%85-%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86-%D9%85%DB%8C%DA%BA-%D8%B9%D9%84%D8%A7%D9%85%DB%81-%D8%B7%D8%A7%D9%84%D8%A8-%D8%AC%D9%88/2130563357301017/)
 
 * Ayats - 11
+#### [Tafseer Surah Al-Zuha | Allama Talib Jauhari](https://www.youtube.com/watch?v=z8VwQQJIvgc) 
+* **Waḍ-ḍuḥā (وَالضُّحَىٰ)(( means "By the morning brightness" or "By the forenoon" (the bright morning hours after sunrise)
+* **Waddaʿaka (وَدَّعَكَ)** means "has forsaken you", "has abandoned you", or "has taken leave of you". 
 
 ~~#### [Tafseer Surah Al-Zuha | Allama Talib Jauhari](https://www.youtube.com/watch?v=z8VwQQJIvgc)~~
 
