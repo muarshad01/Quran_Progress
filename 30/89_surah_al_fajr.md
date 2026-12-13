@@ -1,3 +1,12 @@
+#### [Introduction of Surah Al-Fajr | Mufti Muneer Ahmad Akhoon](https://www.youtube.com/watch?v=NLQos-Kzqzo)
+* Nazool - 10
+* Tadween  - 89
+* Ayats - 30
+* **Itminan-e-Azam**
+
+***
+
+
 #### [Tafseer Surah Al-Fajr | Allama Talib Jauhari](https://www.youtube.com/watch?v=tb2YncljogE)
 * Surah - 89
 * Ayats - 30
@@ -42,5 +51,6 @@
 * __Surah Al-Fajr 89/27-30__: [وَٱدْخُلِى جَنَّتِى](https://quran.com/89/27-30)
 
 ***
+
 
 
