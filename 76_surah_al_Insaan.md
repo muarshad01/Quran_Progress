@@ -1,3 +1,7 @@
+#### [Allama Talib Hussain Johari|Surah Dahir|Insan](https://www.youtube.com/watch?v=-iOPWvmVxwY)
+
+***
+
 #### [Introduction of Surah Dahr-RahamTV | Mufti Muneer Akhoon](https://www.youtube.com/watch?v=bOvr5hMh2f4)
 * Tadween - 76
 * Nazool - 98
