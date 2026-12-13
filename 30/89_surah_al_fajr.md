@@ -34,8 +34,9 @@
 
 #### Verses 15–20 (Human Psychology and Social Neglect)
 * __Surah Al-Fajr 89/15__: [فَأَمَّا ٱلْإِنسَـٰنُ إِذَا مَا ٱبْتَلَىٰهُ رَبُّهُۥ فَأَكْرَمَهُۥ وَنَعَّمَهُۥ فَيَقُولُ ...رَبِّىٓ أَكْرَمَنِ](https://quran.com/89/15)
-* __Surah Al-Fajr 89/16__: [وَأَمَّآ إِذَا مَا ٱبْتَلَىٰهُ فَقَدَرَ عَلَيْهِ رِزْقَهُۥ فَيَقُولُ... رَبِّىٓ أَهَـٰنَنِ](https://quran.com/89/16)
-* 
+> * __Surah Al-Fajr 89/16__: [وَأَمَّآ إِذَا مَا ٱبْتَلَىٰهُ فَقَدَرَ عَلَيْهِ رِزْقَهُۥ فَيَقُولُ... رَبِّىٓ أَهَـٰنَنِ](https://quran.com/89/16)
+>   * [	Root - ه و ن](https://corpus.quran.com/qurandictionary.jsp?q=hwn)
+
 ***
 
 #### Verses 21–26 (The Day of Judgment and Regret)
