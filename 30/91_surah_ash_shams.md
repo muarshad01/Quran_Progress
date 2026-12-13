@@ -26,6 +26,6 @@
 
 ***
 
-#### [Surah shams Tafseer | Allama Talib Johri](https://www.youtube.com/watch?v=dtBz1u38WQQ)
+#### [Surah shams Tafseer (1:12:00)| Allama Talib Johri](https://www.youtube.com/watch?v=dtBz1u38WQQ)
 
 ***
