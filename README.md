@@ -333,7 +333,7 @@
 * [091. Surah Ash-Shams (The Sun)](https://quranwbw.com/91) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/91_surah_ash_shams.md)
 
-* [092. Surah Al-Layl (The Night)](https://quranwbw.com/92) -- 2026
+* [092. Surah Al-Layl (The Night)](https://quranwbw.com/92) -- Dec 14, 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/92_surah_al_Layl.md)
 
 * [093. Surah Ad-Duha (The Morning Hours)](https://quranwbw.com/93) -- Dec 13, 2026
