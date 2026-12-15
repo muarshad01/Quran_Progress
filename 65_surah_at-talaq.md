@@ -21,3 +21,8 @@ Ayats = 12
 * __Surah An-Naziat 79/40__: [فَإِنَّ ٱلْجَنَّةَ هِىَ ٱلْمَأْوَىٰ](https://quran.com/79/40-41)
 
 ***
+
+#### [Recite Surah At-Talaq | Sahil Adeem's Heated Debate on Prophet Suleiman's Marriage | Alief TV](https://www.youtube.com/watch?v=qxuRkc-Zk30)
+
+***
+
