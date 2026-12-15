@@ -19,5 +19,13 @@
 
 *** 
 
+#### Al-ashqā (ٱلْأَشْقَى)
+* __Surah Al-Alaa 87/11__: [وَيَتَجَنَّبُهَا ...ٱلْأَشْقَى](https://quran.com/al-ala/11)
+  * But it will be shunned by the most wretched,
+* __Surah 91/12__: [إِذِ ٱنۢبَعَثَ ...أَشْقَىٰهَا](https://quran.com/91/12)
+  * when the most wicked of them was roused ˹to kill the she-camel˺.
+* __Surah Al-Layl 92/15__: [لَا يَصْلَىٰهَآ إِلَّا ٱلْأَشْقَى ](https://quran.com/92/15)
+  * in which none will burn except the most wretched—
 
+***
 
