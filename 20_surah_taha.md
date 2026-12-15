@@ -72,3 +72,9 @@
 * 135 God directs Muhammad to proclaim his readiness to wait the final issue of the controversy between them [9]
 
 ***
+
+#### [Surah TaHa - 124:126](https://www.youtube.com/watch?v=DAaF9j-6lHQ)
+* 124-126
+
+***
+
