@@ -29,3 +29,12 @@
 
 ***
 
+#### Gives Wealth
+* __Surah Al-Alaa 87/18__: [ٱلَّذِى يُؤْتِى مَالَهُۥ يَتَزَكَّىٰ](https://quran.com/al-ala/18)
+* __Surah Al-Alaa 87/19__: [وَمَا لِأَحَدٍ عِندَهُۥ مِن نِّعْمَةٍ تُجْزَىٰٓ](https://quran.com/al-ala/19)
+* __Surah Al-Alaa 87/20__: [إِلَّا ٱبْتِغَآءَ وَجْهِ رَبِّهِ ٱلْأَعْلَىٰ](https://quran.com/al-ala/20)
+* __Surah Al-Alaa 87/21__: [وَلَسَوْفَ يَرْضَىٰ](https://quran.com/al-ala/21)
+
+***
+
+
