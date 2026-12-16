@@ -7,7 +7,7 @@
 
 ***
 
-* __Surah Az-Zalzalah 99/1__: [إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا](https://quranwbw.com/99/1)
+* __Surah Az-Zalzalah 99/1__: [إِذَا زُلْزِلَتِ ٱلْأَرْضُ ...زِلْزَالَهَا](https://quranwbw.com/99/1)
 * __Surah Az-Zalzalah 99/2__: [وَأَخْرَجَتِ ٱلْأَرْضُ ...أَثْقَالَهَا](https://quranwbw.com/99/2)
   * [Root - ث ق ل](https://corpus.quran.com/qurandictionary.jsp?q=vql)
 * __Surah Az-Zalzalah 99/3__: [وَقَالَ ٱلْإِنسَـٰنُ... مَا لَهَا](https://quranwbw.com/99/3)
@@ -19,6 +19,6 @@
 * __Surah Az-Zalzalah 99/7__: [فَمَن يَعْمَلْ ...مِثْقَالَ ذَرَّةٍ خَيْرًا... يَرَهُۥ](https://quranwbw.com/99/7)
 * __Surah Az-Zalzalah 99/8__: [وَمَن يَعْمَلْ... مِثْقَالَ ذَرَّةٍ شَرًّا... يَرَهُۥ](https://quranwbw.com/99/8)
 
-****
+***
 
 
