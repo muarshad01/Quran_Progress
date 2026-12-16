@@ -1,5 +1,5 @@
 * __Surah An-Nahl 16/98__: [فَإِذَا قَرَأْتَ ٱلْقُرْءَانَ ...فَٱسْتَعِذْ بِٱللَّهِ مِنَ ٱلشَّيْطَـٰنِ ٱلرَّجِيمِ](https://quran.com/16/98)
-
+* __Surah Al-Qamar 54/17, 22, 32, and 40)__: [وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ... فَهَلْ مِن مُّدَّكِرٍ](https://quran.com/al-qamar/17)
 ***
 
 #### [corpus.quran.com](https://corpus.quran.com/qurandictionary.jsp)
