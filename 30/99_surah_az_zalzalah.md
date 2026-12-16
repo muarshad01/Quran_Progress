@@ -2,3 +2,16 @@
 * Dushman: 41-times for 41-days
 
 ***
+
+* __Surah Az-Zalzalah 99/1__: [إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا](https://quranwbw.com/99/1)
+* __Surah Az-Zalzalah 99/2__: [وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا](https://quranwbw.com/99/2)
+* __Surah Az-Zalzalah 99/3__: [وَقَالَ ٱلْإِنسَـٰنُ مَا لَهَا](https://quranwbw.com/99/3)
+* __Surah Az-Zalzalah 99/4__: [يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا](https://quranwbw.com/99/4)
+* __Surah Az-Zalzalah 99/5__: [بِأَنَّ رَبَّكَ أَوْحَىٰ لَهَا](https://quranwbw.com/99/5)
+* __Surah Az-Zalzalah 99/6__: [يَوْمَئِذٍ يَصْدُرُ ٱلنَّاسُ أَشْتَاتًا لِّيُرَوْا۟ أَعْمَـٰلَهُمْ](https://quranwbw.com/99/6)
+* __Surah Az-Zalzalah 99/7__: [فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُۥ](https://quranwbw.com/99/7)
+* __Surah Az-Zalzalah 99/8__: [وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُۥ](https://quranwbw.com/99/8)
+
+****
+
+
