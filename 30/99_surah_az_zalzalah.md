@@ -3,6 +3,10 @@
 
 ***
 
+#### [Surat Az-Zalzalah (The Earthquake)| Mishary Rashid](https://www.youtube.com/shorts/X6sMcNSicmI)
+
+***
+
 * __Surah Az-Zalzalah 99/1__: [إِذَا زُلْزِلَتِ ٱلْأَرْضُ زِلْزَالَهَا](https://quranwbw.com/99/1)
 * __Surah Az-Zalzalah 99/2__: [وَأَخْرَجَتِ ٱلْأَرْضُ أَثْقَالَهَا](https://quranwbw.com/99/2)
 * __Surah Az-Zalzalah 99/3__: [وَقَالَ ٱلْإِنسَـٰنُ مَا لَهَا](https://quranwbw.com/99/3)
