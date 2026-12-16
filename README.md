@@ -354,7 +354,7 @@
 * [098. Surah Al-Bayyina (The Clear Proof)](https://quranwbw.com/98) -- 2026
    * TODO
 
-* [099. Surah Al-Zilzal (The Shaking)](https://quranwbw.com/99) -- 2026
+* [099. Surah Al-Zilzal (The Shaking)](https://quranwbw.com/99) -- Dec 15, 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/99_surah_az_zalzalah.md)
 
 * [100. Surah Al-Aadiyaat (The Galloping Horses)](https://quranwbw.com/100) -- Dec 06, 2026 (--Ay--)
