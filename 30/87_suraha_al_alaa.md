@@ -2,10 +2,8 @@
 * Tadween - 87
 * Ayats - 19
 * Nazool - 8
-* Two lifes:
-1. Physical
-2. Spiritual
-* Khair-e-Azam (Akhirat ki Khari)
+* **Two lifes**: 1. Physical, 2. Spiritual
+#### Khair-e-Azam (Akhirat ki Khair)
 * __Surah Al-Ala 87/17__: [وَٱلْـَٔاخِرَةُ خَيْرٌ وَأَبْقَىٰٓ ](https://quran.com/87/17)
 
 #### Benefits
@@ -33,13 +31,17 @@
 * __Surah Al-Alaa 87/10__: [سَيَذَّكَّرُ مَن يَخْشَىٰ](https://quranwbw.com/87/10)
 
 ***
-
-* __Surah Al-Alaa 87/15__: [وَذَكَرَ ٱسْمَ رَبِّهِۦ... فَصَلَّىٰ](https://quranwbw.com/87/15)
+* __Surah Al-Alaa 87/11__: [](https://quranwbw.com/87/11)
+* __Surah Al-Alaa 87/12__: [](https://quranwbw.com/87/12)
+* __Surah Al-Alaa 87/13__: [](https://quranwbw.com/87/13)
 
 ***
 
 * __Surah Al-Alaa 87/14__: [قَدْ أَفْلَحَ ...مَن تَزَكَّىٰ](https://quranwbw.com/87/14)
 
+***
+
+* __Surah Al-Alaa 87/15__: [وَذَكَرَ ٱسْمَ رَبِّهِۦ... فَصَلَّىٰ](https://quranwbw.com/87/15)
 
 ***
 
@@ -48,7 +50,8 @@
 
 ***
 
+* __Surah Al-Alaa 87/18__: [](https://quranwbw.com/87/18)
+* __Surah Al-Alaa 87/19__: [](https://quranwbw.com/87/19)
 
-
-
+***
 
