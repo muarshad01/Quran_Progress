@@ -2,7 +2,9 @@
 * Tadween - 87
 * Ayats - 19
 * Nazool - 8
-* Two lifes - Physical= and Spiritual
+* Two lifes:
+1. Physical
+2. Spiritual
 * Khair-e-Azam (Akhirat ki Khari)
 * __Surah Al-Ala 87/17__: [وَٱلْـَٔاخِرَةُ خَيْرٌ وَأَبْقَىٰٓ ](https://quran.com/87/17)
 
@@ -36,7 +38,7 @@
 
 ***
 
-* __Surah Al-Alaa 87/14__: [قَدْ أَفْلَحَ مَن تَزَكَّىٰ](https://quranwbw.com/87/14)
+* __Surah Al-Alaa 87/14__: [قَدْ أَفْلَحَ ...مَن تَزَكَّىٰ](https://quranwbw.com/87/14)
 
 
 ***
