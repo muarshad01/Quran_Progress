@@ -15,6 +15,36 @@
 
 ***
 
+* __Surah Al-Alaa 87/1__: [سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَى](https://quranwbw.com/87/1)
+* __Surah Al-Alaa 87/2__: [ٱلَّذِى خَلَقَ... فَسَوَّىٰ](https://quranwbw.com/87/2)
+  * [Root - س و ي](https://corpus.quran.com/qurandictionary.jsp?q=swy)
+* __Surah Al-Alaa 87/3__: [وَٱلَّذِى... قَدَّرَ... فَهَدَىٰ](https://quranwbw.com/87/3)
+  * [Root - ق د ر](https://corpus.quran.com/qurandictionary.jsp?q=qdr)
+* __Surah Al-Alaa 87/4__: [وَٱلَّذِىٓ أَخْرَجَ ...ٱلْمَرْعَىٰ](https://quranwbw.com/87/4)
+* __Surah Al-Alaa 87/5__: [فَجَعَلَهُۥ... غُثَآءً... أَحْوَىٰ](https://quranwbw.com/87/5)
+  * then reduces it to withered chaff.
+* __Surah Al-Alaa 87/6__: [سَنُقْرِئُكَ ...فَلَا تَنسَىٰٓ](https://quranwbw.com/87/6)
+
+***
+
+* __Surah Al-Alaa 87/9__: [فَذَكِّرْ... إِن نَّفَعَتِ ٱلذِّكْرَىٰ](https://quranwbw.com/87/9)
+* __Surah Al-Alaa 87/10__: [سَيَذَّكَّرُ مَن يَخْشَىٰ](https://quranwbw.com/87/10)
+
+***
+
+* __Surah Al-Alaa 87/15__: [وَذَكَرَ ٱسْمَ رَبِّهِۦ... فَصَلَّىٰ](https://quranwbw.com/87/15)
+
+***
+
+* __Surah Al-Alaa 87/14__: [قَدْ أَفْلَحَ مَن تَزَكَّىٰ](https://quranwbw.com/87/14)
+
+
+***
+
+* __Surah Al-Alaa 87/16__: [بَلْ تُؤْثِرُونَ ٱلْحَيَوٰةَ ٱلدُّنْيَا](https://quranwbw.com/87/16)
+* __Surah Al-Alaa 87/17__: [وَٱلْـَٔاخِرَةُ خَيْرٌ وَأَبْقَىٰٓ](https://quranwbw.com/87/17)
+
+***
 
 
 
