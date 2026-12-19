@@ -511,6 +511,7 @@ ulaika alladhina ish'tarawu al-dalalata bil-huda fama Rabihat tijaratuhum wama k
 
 #### Ayut Al-Kursi
 * __2/255__: [...](https://quran.com/2/255)
+* https://www.youtube.com/shorts/JO94iGHBF0k
 
 #### Taghut
 * __2/256-257__: [...](https://quran.com/2/256-257)
