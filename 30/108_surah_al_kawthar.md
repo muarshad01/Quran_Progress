@@ -17,12 +17,16 @@
 
 ***
 
+#### [Dith 10 and Surah Al-Kawthar](https://www.youtube.com/shorts/RCWxMnrrUu8)
 * Coding Theory - 10
-* Words - 10
-* Ayats 1,2,3 each have 10 letters
-* Alif - 10 times
-* All ayats end at "Raa" (Abjad Number 10)
+* Total Words - 10
+* Unique Letters: Ayats 1,2,3 each have 10 unique letters
+* Most frequest letter: Alif - 10 times
+* 10 different letters only apper once
+* Raa (Abjad Number 10): All 3 Ayats 1,2,3 end at "Raa" 
 * Second word or each ayat ends at "Qaaf (ك)"
+* In Quran there are 10 Surah which end at Raa and Surah Al-Kawthar is 10th.
+* Wanhar (Sacrifice): 10th day of Zil-Hajj
 
 ***
 
