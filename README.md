@@ -241,6 +241,7 @@
 * [53. Surah Najam](https://quranwbw.com/53) -- July 2024
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/53_surah_an_najam.md)
 * [54. Surah Al-Qamar](https://quran.com/54) -- July 2024
+    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/54_surah_al_qamar.md)
 * [55. Surah Ar-Rahmaan (Aroos-ul-Quran)](https://quranwbw.com/55) -- July 2024
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/55_surah_ar_rahman.md)
 * [56. Surah Al-Waqia](https://quranwbw.com/56) -- July 2026
