@@ -319,7 +319,7 @@
 * [086. Surah At-Tariq (The Night Comer)](https://quranwbw.com/86) -- 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/86_surah_at_tariq.md)
 
-* [087. Surah Al-Alaa (The Most High)](https://quranwbw.com/87) -- 2026
+* [087. Surah Al-Alaa (The Most High)](https://quranwbw.com/87) -- Dec 19, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/87_suraha_al_alaa.md)
 
 * [088. Surah Al-Ghaashiyah (The Overwhelming)](https://quranwbw.com/88) -- 2026
