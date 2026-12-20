@@ -1,3 +1,8 @@
+#### [Why 300 and 9 Years](https://www.youtube.com/shorts/FwsWrSu_wFE)
+* __Surah 18/22__: []()
+
+***
+
 #### [Quran and Mathematics | Surah Kahf](https://www.youtube.com/shorts/fFowZ4b55Xk)
 * Surah Al-Kahf = 18th Surah
 * Sotry of Companions of the Cave = 9 - 26 = 18 Verses
