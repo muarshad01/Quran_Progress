@@ -2,7 +2,7 @@
 
 ***
 
-#### [90-Surah Bala'd Tafseer | Syed Abul Ala Maududi](https://www.youtube.com/watch?v=fl4SD4zeeTA)
+#### [90-Surah Bala'd Tafseer | Abu al-Ala Mawdudi](https://www.youtube.com/watch?v=fl4SD4zeeTA)
 
 ***
 
