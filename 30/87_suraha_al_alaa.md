@@ -37,27 +37,29 @@
 * __Surah Al-Alaa 87/10__: [سَيَذَّكَّرُ مَن يَخْشَىٰ](https://quranwbw.com/87/10)
 
 ***
-* __Surah Al-Alaa 87/11__: [](https://quranwbw.com/87/11)
-* __Surah Al-Alaa 87/12__: [](https://quranwbw.com/87/12)
-* __Surah Al-Alaa 87/13__: [](https://quranwbw.com/87/13)
+* __Surah Al-Alaa 87/11__: [وَيَتَجَنَّبُهَا ٱلْأَشْقَى](https://quranwbw.com/87/11)
+  * Al-ashqā (ٱلْأَشْقَى) means "the most wretched," "the most unfortunate," or "the most wicked"
+  * [Quran Dictionary - ش ق و](https://corpus.quran.com/qurandictionary.jsp?q=%24qw)
+* __Surah Al-Alaa 87/12__: [ٱلَّذِى يَصْلَى ٱلنَّارَ ٱلْكُبْرَىٰ](https://quranwbw.com/87/12)
+* __Surah Al-Alaa 87/13__: [ثُمَّ لَا يَمُوتُ فِيهَا وَلَا يَحْيَىٰ](https://quranwbw.com/87/13)
 
 ***
 
 * __Surah Al-Alaa 87/14__: [قَدْ أَفْلَحَ ...مَن تَزَكَّىٰ](https://quranwbw.com/87/14)
 
-***
-
 * __Surah Al-Alaa 87/15__: [وَذَكَرَ ٱسْمَ رَبِّهِۦ... فَصَلَّىٰ](https://quranwbw.com/87/15)
 
 ***
 
-* __Surah Al-Alaa 87/16__: [بَلْ تُؤْثِرُونَ ٱلْحَيَوٰةَ ٱلدُّنْيَا](https://quranwbw.com/87/16)
+* __Surah Al-Alaa 87/16__: [بَلْ... تُؤْثِرُونَ ...ٱلْحَيَوٰةَ ٱلدُّنْيَا](https://quranwbw.com/87/16)
+  * __Surah Al-Hashar 59/9__: [وَٱلَّذِينَ تَبَوَّءُو ٱلدَّارَ وَٱلْإِيمَـٰنَ مِن قَبْلِهِمْ يُحِبُّونَ مَنْ هَاجَرَ إِلَيْهِمْ وَلَا يَجِدُونَ فِى صُدُورِهِمْ حَاجَةً مِّمَّآ أُوتُوا۟... وَيُؤْثِرُونَ عَلَىٰٓ أَنفُسِهِمْ ...وَلَوْ كَانَ بِهِمْ خَصَاصَةٌ ۚ وَمَن يُوقَ شُحَّ نَفْسِهِۦ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ](https://quran.com/al-hashr/9)
 * __Surah Al-Alaa 87/17__: [وَٱلْـَٔاخِرَةُ خَيْرٌ وَأَبْقَىٰٓ](https://quranwbw.com/87/17)
 
 ***
 
-* __Surah Al-Alaa 87/18__: [](https://quranwbw.com/87/18)
-* __Surah Al-Alaa 87/19__: [](https://quranwbw.com/87/19)
+* __Surah Al-Alaa 87/18__: [إِنَّ هَـٰذَا لَفِى ٱلصُّحُفِ ٱلْأُولَىٰ](https://quranwbw.com/87/18)
+  * In the Quran, ٱلصُّحُفِ (al-ṣuḥufi) means "the scriptures," "the scrolls," or "the written pages.
+* __Surah Al-Alaa 87/19__: [صُحُفِ إِبْرَٰهِيمَ وَمُوسَىٰ](https://quranwbw.com/87/19)
 
 ***
 
