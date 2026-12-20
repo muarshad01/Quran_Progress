@@ -14,3 +14,10 @@
 * Ya Allah Hu, Ya Azizu, Ya Nasiru, Ya Samadu
 
 ***
+
+* __Surah Al-Fil 105/1__: [](https://quran.com/105/1)
+* __Surah Al-Fil 105/2__: [](https://quran.com/105/2)
+* __Surah Al-Fil 105/3__: [](https://quran.com/105/3)
+* __Surah Al-Fil 105/4__: [](https://quran.com/105/4)
+
+***
