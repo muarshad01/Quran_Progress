@@ -34,7 +34,7 @@
 ***
 
 * __Surah Al-Alaa 87/9__: [فَذَكِّرْ... إِن نَّفَعَتِ ٱلذِّكْرَىٰ](https://quranwbw.com/87/9)
-* __Surah Al-Alaa 87/10__: [سَيَذَّكَّرُ مَن يَخْشَىٰ](https://quranwbw.com/87/10)
+* __Surah Al-Alaa 87/10__: [سَيَذَّكَّرُ ...مَن يَخْشَىٰ](https://quranwbw.com/87/10)
 
 ***
 * __Surah Al-Alaa 87/11__: [وَيَتَجَنَّبُهَا ٱلْأَشْقَى](https://quranwbw.com/87/11)
