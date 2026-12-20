@@ -10,7 +10,7 @@
 * Pains in body
 * Piles
 * Heals the wounds
-* Sugar (diabetes)
+* --> Sugar (diabetes)
 * Before travel: Recite 3-times
 
 ***
