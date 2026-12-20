@@ -22,8 +22,13 @@
   * [Root - ق د ر](https://corpus.quran.com/qurandictionary.jsp?q=qdr)
   * __Surah Yaseen 36/39__: [وَٱلْقَمَرَ قَدَّرْنَـٰهُ مَنَازِلَ حَتَّىٰ عَادَ كَٱلْعُرْجُونِ ٱلْقَدِيمِ](https://quran.com/ya-sin/39)
 * __Surah Al-Alaa 87/4__: [وَٱلَّذِىٓ أَخْرَجَ ...ٱلْمَرْعَىٰ](https://quranwbw.com/87/4)
+  * [Root - ر ع ي](https://corpus.quran.com/qurandictionary.jsp?q=rEy)
+  * Al-mara (ٱلْمَرْعَىٰ) means "the pasture" or "the pasturage"—land with grass and vegetation where livestock graze.
 * __Surah Al-Alaa 87/5__: [فَجَعَلَهُۥ... غُثَآءً... أَحْوَىٰ](https://quranwbw.com/87/5)
+  * Ghuthāʾan (غُثَاءً) means dry debris, withered plant remnants, stubble, or rubbish (like dead leaves or flood-borne scum)
   * then reduces it to withered chaff.
+  * Aḥwā (أَحْوَىٰ) in the Quran means dark, blackened, or swarthy—specifically describing dried-out, decaying plant matter that has turned dark after being green
+  * __Surah Al-Muminun 23/41__: [فَأَخَذَتْهُمُ ٱلصَّيْحَةُ بِٱلْحَقِّ فَجَعَلْنَـٰهُمْ ...غُثَآءً ۚ... فَبُعْدًا لِّلْقَوْمِ ٱلظَّـٰلِمِينَ](https://quran.com/al-muminun/41)
 * __Surah Al-Alaa 87/6__: [سَنُقْرِئُكَ ...فَلَا تَنسَىٰٓ](https://quranwbw.com/87/6)
 
 ***
