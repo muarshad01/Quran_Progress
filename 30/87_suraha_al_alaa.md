@@ -20,6 +20,7 @@
   * [Root - س و ي](https://corpus.quran.com/qurandictionary.jsp?q=swy)
 * __Surah Al-Alaa 87/3__: [وَٱلَّذِى... قَدَّرَ... فَهَدَىٰ](https://quranwbw.com/87/3)
   * [Root - ق د ر](https://corpus.quran.com/qurandictionary.jsp?q=qdr)
+  * __Surah Yaseen 36/39__: [وَٱلْقَمَرَ قَدَّرْنَـٰهُ مَنَازِلَ حَتَّىٰ عَادَ كَٱلْعُرْجُونِ ٱلْقَدِيمِ](https://quran.com/ya-sin/39)
 * __Surah Al-Alaa 87/4__: [وَٱلَّذِىٓ أَخْرَجَ ...ٱلْمَرْعَىٰ](https://quranwbw.com/87/4)
 * __Surah Al-Alaa 87/5__: [فَجَعَلَهُۥ... غُثَآءً... أَحْوَىٰ](https://quranwbw.com/87/5)
   * then reduces it to withered chaff.
