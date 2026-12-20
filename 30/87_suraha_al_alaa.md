@@ -15,7 +15,7 @@
 
 ***
 
-* __Surah Al-Alaa 87/1__: [سَبِّحِ ٱسْمَ رَبِّكَ ٱلْأَعْلَى](https://quranwbw.com/87/1)
+* __Surah Al-Alaa 87/1__: [سَبِّحِ ٱسْمَ... رَبِّكَ ٱلْأَعْلَى](https://quranwbw.com/87/1)
 * __Surah Al-Alaa 87/2__: [ٱلَّذِى خَلَقَ... فَسَوَّىٰ](https://quranwbw.com/87/2)
   * [Root - س و ي](https://corpus.quran.com/qurandictionary.jsp?q=swy)
 * __Surah Al-Alaa 87/3__: [وَٱلَّذِى... قَدَّرَ... فَهَدَىٰ](https://quranwbw.com/87/3)
