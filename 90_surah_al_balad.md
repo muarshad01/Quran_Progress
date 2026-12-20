@@ -6,13 +6,13 @@
 
 ***
 
-* __Surah Al-Balad 90/1__: [](https://quran.com/90/1)
-* __Surah Al-Balad 90/2__: [](https://quran.com/90/2)
-* __Surah Al-Balad 90/3__: [](https://quran.com/90/3)
+* __Surah Al-Balad 90/1__: [لَآ أُقْسِمُ بِهَـٰذَا ٱلْبَلَدِ](https://quran.com/90/1)
+* __Surah Al-Balad 90/2__: [وَأَنتَ حِلٌّۢ بِهَـٰذَا ٱلْبَلَدِ](https://quran.com/90/2)
+* __Surah Al-Balad 90/3__: [وَوَالِدٍ وَمَا وَلَدَ](https://quran.com/90/3)
 * __Surah Al-Balad 90/4__: [لَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ فِى... كَبَدٍ](https://quran.com/90/4)
-* __Surah Al-Balad 90/5__: [](https://quran.com/90/5)
+* __Surah Al-Balad 90/5__: [أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ](https://quran.com/90/5)
 * __Surah Al-Balad 90/6__: [يَقُولُ أَهْلَكْتُ مَالًا ...لُّبَدًا](https://quran.com/90/6)
-* __Surah Al-Balad 90/7__: [](https://quran.com/90/7)
+* __Surah Al-Balad 90/7__: [أَيَحْسَبُ أَن لَّمْ يَرَهُۥٓ أَحَدٌ](https://quran.com/90/7)
 * __Surah Al-Balad 90/8__: [أَلَمْ نَجْعَل لَّهُۥ... عَيْنَيْنِ](https://quran.com/90/8)
 * __Surah Al-Balad 90/9__: [وَلِسَانًا وَشَفَتَيْنِ](https://quran.com/90/9)
 * __Surah Al-Balad 90/10__: [وَهَدَيْنَـٰهُ ٱلنَّجْدَيْنِ](https://quran.com/90/10)
@@ -25,7 +25,7 @@
 * __Surah Al-Balad 90/14__: [أَوْ إِطْعَـٰمٌ فِى يَوْمٍ ذِى مَسْغَبَةٍ](https://quran.com/90/14)
 * __Surah Al-Balad 90/15__: [يَتِيمًا ذَا مَقْرَبَةٍ](https://quran.com/90/15)
 * __Surah Al-Balad 90/16__: [أَوْ مِسْكِينًا ذَا مَتْرَبَةٍ](https://quran.com/90/16)
-* __Surah Al-Balad 90/17__: [](https://quran.com/90/17)
+* __Surah Al-Balad 90/17__: [ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُوا۟ وَتَوَاصَوْا۟ بِٱلصَّبْرِ وَتَوَاصَوْا۟ بِٱلْمَرْحَمَةِ](https://quran.com/90/17)
 * __Surah Al-Balad 90/18__: [ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُوا۟ وَتَوَاصَوْا۟ بِٱلصَّبْرِ وَتَوَاصَوْا۟ بِٱلْمَرْحَمَةِ](https://quran.com/90/18)
 
 ***
