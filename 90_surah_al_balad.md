@@ -12,17 +12,28 @@
 * __Surah Al-Balad 90/2__: [وَأَنتَ... حِلٌّۢ ...بِهَـٰذَا ٱلْبَلَدِ](https://quran.com/90/2)
 * __Surah Al-Balad 90/3__: [وَوَالِدٍ وَمَا وَلَدَ](https://quran.com/90/3)
 * __Surah Al-Balad 90/4__: [لَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ فِى... كَبَدٍ](https://quran.com/90/4)
+
+***
+
 * __Surah Al-Balad 90/5__: [أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ](https://quran.com/90/5)
 * __Surah Al-Balad 90/6__: [يَقُولُ أَهْلَكْتُ مَالًا ...لُّبَدًا](https://quran.com/90/6)
 * __Surah Al-Balad 90/7__: [أَيَحْسَبُ أَن لَّمْ يَرَهُۥٓ أَحَدٌ](https://quran.com/90/7)
+
+***
+
 * __Surah Al-Balad 90/8__: [أَلَمْ نَجْعَل لَّهُۥ... عَيْنَيْنِ](https://quran.com/90/8)
-* __Surah Al-Balad 90/9__: [وَلِسَانًا وَشَفَتَيْنِ](https://quran.com/90/9)
-* __Surah Al-Balad 90/10__: [وَهَدَيْنَـٰهُ ٱلنَّجْدَيْنِ](https://quran.com/90/10)
+* __Surah Al-Balad 90/9__: [وَلِسَانًا... وَشَفَتَيْنِ](https://quran.com/90/9)
+* __Surah Al-Balad 90/10__: [وَهَدَيْنَـٰهُ ...ٱلنَّجْدَيْنِ](https://quran.com/90/10)
+
+Surah Dahar 2-3
 
 ***
 
 * __Surah Al-Balad 90/11__: [فَلَا ٱقْتَحَمَ ٱلْعَقَبَةَ](https://quran.com/90/11)
 * __Surah Al-Balad 90/12__: [وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ](https://quran.com/90/12)
+
+***
+
 * __Surah Al-Balad 90/13__: [فَكُّ رَقَبَةٍ](https://quran.com/90/13)
 * __Surah Al-Balad 90/14__: [أَوْ إِطْعَـٰمٌ فِى يَوْمٍ ذِى مَسْغَبَةٍ](https://quran.com/90/14)
 * __Surah Al-Balad 90/15__: [يَتِيمًا ذَا مَقْرَبَةٍ](https://quran.com/90/15)
