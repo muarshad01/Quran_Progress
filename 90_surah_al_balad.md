@@ -29,6 +29,7 @@
 ***
 
 * __Surah Al-Balad 90/11__: [فَلَا ٱقْتَحَمَ ٱلْعَقَبَةَ](https://quran.com/90/11)
+  * [Root - ق ح م](https://corpus.quran.com/qurandictionary.jsp?q=qHm)
 * __Surah Al-Balad 90/12__: [وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ](https://quran.com/90/12)
 
 ***
