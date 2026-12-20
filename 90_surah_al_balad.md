@@ -35,17 +35,22 @@
 ***
 
 * __Surah Al-Balad 90/13__: [فَكُّ رَقَبَةٍ](https://quran.com/90/13)
+  * It is to free a slave,
 * __Surah Al-Balad 90/14__: [أَوْ إِطْعَـٰمٌ فِى يَوْمٍ ذِى مَسْغَبَةٍ](https://quran.com/90/14)
+  * or to give food in times of famine
 * __Surah Al-Balad 90/15__: [يَتِيمًا ذَا مَقْرَبَةٍ](https://quran.com/90/15)
+  * to an orphaned relative
 * __Surah Al-Balad 90/16__: [أَوْ مِسْكِينًا ذَا مَتْرَبَةٍ](https://quran.com/90/16)
+  * or to a poor person in distress,
 * __Surah Al-Balad 90/17__: [ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُوا۟ وَتَوَاصَوْا۟ بِٱلصَّبْرِ وَتَوَاصَوْا۟ بِٱلْمَرْحَمَةِ](https://quran.com/90/17)
-* __Surah Al-Balad 90/18__: [ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُوا۟ وَتَوَاصَوْا۟ بِٱلصَّبْرِ وَتَوَاصَوْا۟ بِٱلْمَرْحَمَةِ](https://quran.com/90/18)
+  * and—above all—to be one of those who have faith and urge each other to perseverance and urge each other to compassion.
 
 ***
 
-* __Surah Al-Balad 90/19__: [أُو۟لَـٰٓئِكَ أَصْحَـٰبُ ٱلْمَيْمَنَةِ](https://quran.com/90/19)
-* __Surah Al-Balad 90/20__: [وَٱلَّذِينَ كَفَرُوا۟ بِـَٔايَـٰتِنَا هُمْ أَصْحَـٰبُ ٱلْمَشْـَٔمَةِ](https://quran.com/90/20)
-
+* __Surah Al-Balad 90/18__: [أُو۟لَـٰٓئِكَ أَصْحَـٰبُ ٱلْمَيْمَنَةِ](https://quran.com/90/18)
+* __Surah Al-Balad 90/19__: [وَٱلَّذِينَ كَفَرُوا۟ بِـَٔايَـٰتِنَا هُمْ أَصْحَـٰبُ ٱلْمَشْـَٔمَةِ](https://quran.com/90/19)
+* __Surah Al-Balad 90/20__: [عَلَيْهِمْ نَارٌ مُّؤْصَدَةٌۢ](https://quran.com/al-balad/20)
+  * The Fire will be sealed over them.
 ***
 
 
