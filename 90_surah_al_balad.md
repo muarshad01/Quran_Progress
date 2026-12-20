@@ -51,6 +51,11 @@
 * __Surah Al-Balad 90/19__: [وَٱلَّذِينَ كَفَرُوا۟ بِـَٔايَـٰتِنَا هُمْ أَصْحَـٰبُ ٱلْمَشْـَٔمَةِ](https://quran.com/90/19)
 * __Surah Al-Balad 90/20__: [عَلَيْهِمْ نَارٌ مُّؤْصَدَةٌۢ](https://quran.com/al-balad/20)
   * The Fire will be sealed over them.
+
+* __Surah An-Nisa 124__: []()
+* __Surah An-Nahl 97__: []()
+* __Surah Momin 40__: []()
+
 ***
 
 
