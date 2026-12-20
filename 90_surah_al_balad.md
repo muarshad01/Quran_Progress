@@ -3,11 +3,13 @@
 ***
 
 #### [90-Surah Bala'd Tafseer | Abu al-Ala Mawdudi](https://www.youtube.com/watch?v=fl4SD4zeeTA)
+* __Surah An-Najam 53/39__: [وَأَن لَّيْسَ لِلْإِنسَـٰنِ إِلَّا مَا سَعَىٰ](https://quran.com/53/39)
 
 ***
 
-* __Surah Al-Balad 90/1__: [لَآ أُقْسِمُ بِهَـٰذَا ٱلْبَلَدِ](https://quran.com/90/1)
-* __Surah Al-Balad 90/2__: [وَأَنتَ حِلٌّۢ بِهَـٰذَا ٱلْبَلَدِ](https://quran.com/90/2)
+
+* __Surah Al-Balad 90/1__: [لَآ أُقْسِمُ بِهَـٰذَا ...ٱلْبَلَدِ](https://quran.com/90/1)
+* __Surah Al-Balad 90/2__: [وَأَنتَ... حِلٌّۢ ...بِهَـٰذَا ٱلْبَلَدِ](https://quran.com/90/2)
 * __Surah Al-Balad 90/3__: [وَوَالِدٍ وَمَا وَلَدَ](https://quran.com/90/3)
 * __Surah Al-Balad 90/4__: [لَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ فِى... كَبَدٍ](https://quran.com/90/4)
 * __Surah Al-Balad 90/5__: [أَيَحْسَبُ أَن لَّن يَقْدِرَ عَلَيْهِ أَحَدٌ](https://quran.com/90/5)
