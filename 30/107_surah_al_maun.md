@@ -6,8 +6,7 @@
 ***
 
 * __Surah Al-Maun 107/1__: [أَرَءَيْتَ ٱلَّذِى يُكَذِّبُ بِٱلدِّينِ](https://quranwbw.com/107/1)
-* __Surah AL-Far 89/17__: [كَلَّا ۖ بَل لَّا تُكْرِمُونَ ٱلْيَتِيمَ](https://quran.com/89/17)
-* __Surah At-Tin 95/7__: [فَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ](https://quran.com/at-tin/7)
+  * __Surah At-Tin 95/7__: [فَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ](https://quran.com/at-tin/7)
   * **DYN( د ي ن)**: The root د ي ن carries several interconnected core meanings in classical Arabic:
   * Recompense and Judgment.
   * The primary sense involves settling accounts, debt, requital, and the Day of Judgment (Yawm ad-Dīn).
@@ -15,6 +14,8 @@
 ***
 
 * __Surah Al-Maun 107/2__: [فَذَٰلِكَ ٱلَّذِى يَدُعُّ ٱلْيَتِيمَ](https://quranwbw.com/107/2)
+* __Surah AL-Far 89/17__: [كَلَّا ۖ بَل لَّا تُكْرِمُونَ ٱلْيَتِيمَ](https://quran.com/89/17)
+
 * __Surah Al-Baqarah 2/79__: [فَوَيْلٌ لِّلَّذِينَ يَكْتُبُونَ ٱلْكِتَـٰبَ بِأَيْدِيهِمْ ثُمَّ يَقُولُونَ هَـٰذَا مِنْ عِندِ ٱللَّهِ ...لِيَشْتَرُوا۟ بِهِۦ ثَمَنًا قَلِيلًا ۖ... فَوَيْلٌ لَّهُم مِّمَّا كَتَبَتْ أَيْدِيهِمْ وَوَيْلٌ لَّهُم مِّمَّا يَكْسِبُونَ](https://quran.com/al-baqarah/79)
   * **(Yaduu) (يَدُعُّ)** means "he pushes away harshly," "repulses," or "drives away".
   * It comes from the triliteral root د-ع-ع (dāl - ʿayn - ʿayn), which carries the core meaning of forcefully repelling, thrusting, or shoving.
