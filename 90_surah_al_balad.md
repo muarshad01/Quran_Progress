@@ -2,6 +2,10 @@
 
 ***
 
+#### [90-Surah Bala'd Tafseer | Syed Abul Ala Maududi](https://www.youtube.com/watch?v=fl4SD4zeeTA)
+
+***
+
 * __Surah Al-Balad 90/1__: [](https://quran.com/90/1)
 * __Surah Al-Balad 90/2__: [](https://quran.com/90/2)
 * __Surah Al-Balad 90/3__: [](https://quran.com/90/3)
