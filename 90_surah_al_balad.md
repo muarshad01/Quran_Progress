@@ -30,7 +30,10 @@
 
 * __Surah Al-Balad 90/11__: [فَلَا ٱقْتَحَمَ ٱلْعَقَبَةَ](https://quran.com/90/11)
   * [Root - ق ح م](https://corpus.quran.com/qurandictionary.jsp?q=qHm)
+  * Iqtaḥama (ٱقْتَحَمَ): to attempt, plunge into, storm, or force one's way through a difficult obstacle.
 * __Surah Al-Balad 90/12__: [وَمَآ أَدْرَىٰكَ مَا ٱلْعَقَبَةُ](https://quran.com/90/12)
+  * [Root - ر ق ب](https://corpus.quran.com/qurandictionary.jsp?q=rqb)
+  * Rraqabatin (رَقَبَةٍ) literally means "neck," and in the Quran it is most commonly used idiomatically to refer to a person in bondage / a slave—especially in phrases about freeing or emancipating someone
 
 ***
 
