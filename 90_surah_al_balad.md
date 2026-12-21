@@ -41,10 +41,12 @@
   * It is to free a slave,
 * __Surah Al-Balad 90/14__: [أَوْ إِطْعَـٰمٌ فِى يَوْمٍ ذِى مَسْغَبَةٍ](https://quran.com/90/14)
   * or to give food in times of famine
-* __Surah Al-Balad 90/15__: [يَتِيمًا ذَا مَقْرَبَةٍ](https://quran.com/90/15)
+  * Severe hunger (مَسْغَبَةٍ)
+* __Surah Al-Balad 90/15__: [يَتِيمًا ...ذَا مَقْرَبَةٍ](https://quran.com/90/15)
   * to an orphaned relative
-* __Surah Al-Balad 90/16__: [أَوْ مِسْكِينًا ذَا مَتْرَبَةٍ](https://quran.com/90/16)
+* __Surah Al-Balad 90/16__: [أَوْ مِسْكِينًا ...ذَا مَتْرَبَةٍ](https://quran.com/90/16)
   * or to a poor person in distress,
+  * Matrabah (مَتْرَبَةٍ) means extreme poverty, destitution, or abject misery
 * __Surah Al-Balad 90/17__: [ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُوا۟ وَتَوَاصَوْا۟ بِٱلصَّبْرِ وَتَوَاصَوْا۟ بِٱلْمَرْحَمَةِ](https://quran.com/90/17)
   * and—above all—to be one of those who have faith and urge each other to perseverance and urge each other to compassion.
 
@@ -55,7 +57,9 @@
 * __Surah Al-Balad 90/20__: [عَلَيْهِمْ نَارٌ مُّؤْصَدَةٌۢ](https://quran.com/al-balad/20)
   * The Fire will be sealed over them.
   * __Surah Al-Waqiah 56__: []()
-  
+
+***
+
 * __Surah An-Nisa 124__: []()
 * __Surah An-Nahl 97__: []()
 * __Surah Momin 40__: []()
