@@ -331,7 +331,7 @@
 * [090. Surah Al-Balad](https://quranwbw.com/90) -- Dec 20, 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/90_surah_al_balad.md)
 
-* [091. Surah Ash-Shams (The Sun)](https://quranwbw.com/91) -- 2026
+* [091. Surah Ash-Shams (The Sun)](https://quranwbw.com/91) -- 2026 -- IN PROGRESS
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/91_surah_ash_shams.md)
 
 * [092. Surah Al-Layl (The Night)](https://quranwbw.com/92) -- Dec 14, 2026
