@@ -47,6 +47,7 @@
 * __Surah Al-Balad 90/16__: [أَوْ مِسْكِينًا ...ذَا مَتْرَبَةٍ](https://quran.com/90/16)
   * or to a poor person in distress,
   * Matrabah (مَتْرَبَةٍ) means extreme poverty, destitution, or abject misery
+  * "Father of Dust" or earth/soil(أبو تراب)
 * __Surah Al-Balad 90/17__: [ثُمَّ كَانَ مِنَ ٱلَّذِينَ ءَامَنُوا۟ وَتَوَاصَوْا۟ بِٱلصَّبْرِ وَتَوَاصَوْا۟ بِٱلْمَرْحَمَةِ](https://quran.com/90/17)
   * and—above all—to be one of those who have faith and urge each other to perseverance and urge each other to compassion.
 
