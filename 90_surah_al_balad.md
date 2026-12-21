@@ -7,11 +7,11 @@
 
 ***
 
-
 * __Surah Al-Balad 90/1__: [لَآ أُقْسِمُ بِهَـٰذَا ...ٱلْبَلَدِ](https://quran.com/90/1)
 * __Surah Al-Balad 90/2__: [وَأَنتَ... حِلٌّۢ ...بِهَـٰذَا ٱلْبَلَدِ](https://quran.com/90/2)
 * __Surah Al-Balad 90/3__: [وَوَالِدٍ وَمَا وَلَدَ](https://quran.com/90/3)
 * __Surah Al-Balad 90/4__: [لَقَدْ خَلَقْنَا ٱلْإِنسَـٰنَ فِى... كَبَدٍ](https://quran.com/90/4)
+  * Kabadin (كَبَدٍ) means hardship, toil, distress, or struggle—describing the heavy, ongoing effort of human life.
 
 ***
 
