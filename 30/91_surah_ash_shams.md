@@ -29,3 +29,29 @@
 #### [Surah shams Tafseer (1:12:00)| Allama Talib Johri](https://www.youtube.com/watch?v=dtBz1u38WQQ)
 
 ***
+
+
+* __Surah Ash-Shams 91/1__: [وَٱلشَّمْسِ وَضُحَىٰهَا](https://quran.com/91/1)
+* __Surah Ash-Shams 91/2__: [وَٱلْقَمَرِ إِذَا... تَلَىٰهَا](https://quran.com/91/2)
+* __Surah Ash-Shams 91/3__: [وَٱلنَّهَارِ إِذَا جَلَّىٰهَا](https://quran.com/91/3)
+* __Surah Ash-Shams 91/4__: [وَٱلَّيْلِ إِذَا يَغْشَىٰهَا](https://quran.com/91/4)
+* __Surah Ash-Shams 91/5__: [وَٱلسَّمَآءِ وَمَا... بَنَىٰهَا](https://quran.com/91/5)
+* __Surah Ash-Shams 91/6__: [وَٱلْأَرْضِ وَمَا... طَحَىٰهَا](https://quran.com/91/6)
+* __Surah Ash-Shams 91/7__: [وَنَفْسٍ وَمَا سَوَّىٰهَا](https://quran.com/91/7)
+* __Surah Ash-Shams 91/8__: [فَأَلْهَمَهَا فُجُورَهَا وَتَقْوَىٰهَا](https://quran.com/91/8)
+* __Surah Ash-Shams 91/9__: [قَدْ أَفْلَحَ مَن زَكَّىٰهَا](https://quran.com/91/9)
+* __Surah Ash-Shams 91/10__: [وَقَدْ ...خَابَ... مَن دَسَّىٰهَا](https://quran.com/91/10)
+
+***
+
+* __Surah Ash-Shams 91/11__: [كَذَّبَتْ ثَمُودُ بِطَغْوَىٰهَآ](https://quran.com/91/11)
+* __Surah Ash-Shams 91/12__: [إِذِ ٱنۢبَعَثَ أَشْقَىٰهَا](https://quran.com/91/12)
+* __Surah Ash-Shams 91/13__: [فَقَالَ لَهُمْ رَسُولُ ٱللَّهِ نَاقَةَ ٱللَّهِ وَسُقْيَـٰهَا](https://quran.com/91/13)
+* __Surah Ash-Shams 91/14__: [فَكَذَّبُوهُ فَعَقَرُوهَا فَدَمْدَمَ عَلَيْهِمْ رَبُّهُم بِذَنۢبِهِمْ فَسَوَّىٰهَا](https://quran.com/91/14)
+* __Surah Ash-Shams 91/15__: [وَلَا يَخَافُ عُقْبَـٰهَا](https://quran.com/91/15)
+
+***
+
+
+
+
