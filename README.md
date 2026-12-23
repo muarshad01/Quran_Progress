@@ -344,7 +344,7 @@
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/94_ash_sharh.md)
 
 * [095. Surah At-Tin (The Fig)](https://quranwbw.com/95) -- 2026
-  * TODO
+  * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/95_surah_at_tin.md)
 
 * [096. Surah Al-Alaq (The Clot)](https://quranwbw.com/96) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/96_surah_al_alaq.md)
