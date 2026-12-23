@@ -348,7 +348,7 @@
   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/95_surah_at_tin.md)
 
 * [096. Surah Al-Alaq (The Clot)](https://quranwbw.com/96) -- 2026
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/96_surah_al_alaq.md)
+    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/96_surah_al_alaq.md)
 
 * [097. Surah Al-Qadr (The Power; Night of Glory)](https://quranwbw.com/97) -- Dec 11, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/97_surah_al-qadar.md)
