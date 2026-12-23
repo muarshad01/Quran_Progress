@@ -1,6 +1,14 @@
 
 * __Surah Al-Humaza 104/1__: [وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍ](https://quranwbw.com/104/1)
+  * __Surah Al-Qalam 68/11__: [هَمَّازٍ مَّشَّآءٍۭ بِنَمِيمٍ]()
+
+***
+
 * __Surah Al-Humaza 104/2__: [ٱلَّذِى جَمَعَ مَالًا وَعَدَّدَهُۥ](https://quranwbw.com/104/2)
+  * __Surah 70/18__: [وَجَمَعَ فَأَوْعَىٰٓ]()
+
+***
+
 * __Surah Al-Humaza 104/3__: [يَحْسَبُ... أَنَّ مَالَهُۥٓ أَخْلَدَهُۥ](https://quranwbw.com/104/3)
 * __Surah Al-Humaza 104/4__: [كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ](https://quranwbw.com/104/4)
   * Layunbadhanna (لَيُنۢبَذَنَّ) means "he will surely be thrown (away)" or "he will certainly be flung".
@@ -14,6 +22,7 @@
 * __Surah Al-Humaza 104/8__: [إِنَّهَا عَلَيْهِم مُّؤْصَدَةٌ](https://quranwbw.com/104/8)
   * [Root - و ص د](https://corpus.quran.com/qurandictionary.jsp?q=wSd)
   * Muʾṣadah (مُّؤۡصَدَةٞ) means "closed in," "closed over," or "shut/padlocked"—describing something sealed tight with no way out
+  * __Surah Al-Balad 90/20__: [عَلَيْهِمْ نَارٌ مُّؤْصَدَةٌۢ]()
 * __Surah Al-Humaza 104/9__: [فِى عَمَدٍ مُّمَدَّدَةٍۭ](https://quranwbw.com/104/9)
 
 ***
