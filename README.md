@@ -370,7 +370,7 @@
 * [103. Surah Al-Asr (The Time)](https://quranwbw.com/103) -- Dec 05, 2026 (Am - Ay- )
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/103_surah_asr.md)
 
-* [104. Surah Al-Humaza (The Traducer; The Slanderer)](https://quranwbw.com/104) -- 2026
+* [104. Surah Al-Humaza (The Traducer; The Slanderer)](https://quranwbw.com/104) -- Dec 22, 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/104_surah%20_al_lumaza.md)
 
 ***
