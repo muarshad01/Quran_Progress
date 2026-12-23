@@ -1,6 +1,10 @@
 
 * __Surah Al-Humaza 104/1__: [وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍ](https://quranwbw.com/104/1)
   * __Surah Al-Qalam 68/11__: [هَمَّازٍ مَّشَّآءٍۭ بِنَمِيمٍ]()
+  * [Root - ه م ز](https://corpus.quran.com/qurandictionary.jsp?q=hmz)
+  * Speech / Behind the back: Backbiting, verbal slander, and speaking ill of people when they are absent.
+  * [Root - ل م ز](https://corpus.quran.com/qurandictionary.jsp?q=lmz)
+  * Gestures / Face-to-face: Mocking someone to their face using body language (winking, rolling eyes, gesturing with hands/eyebrows) or direct insults.
 
 ***
 
