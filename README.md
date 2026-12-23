@@ -398,7 +398,7 @@
 * [111. Surah Al-Masad (The Palm Fiber)](https://quranwbw.com/111) -- Dec 08, 2026 (Ay -)
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/111_surah_al_masad.md)
 
-* [112. Surah Al-Ikhlas (The Unity)](https://quranwbw.com/112) -- Nov 29, 2026 (Am -)
+* [112. Surah Al-Ikhlas (The Unity)](https://quranwbw.com/112) -- Nov 29, 2026 (Am - Ay -)
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/112_surah_ikhlas.md) 
 
 * [113. Surah Al-Falaq (The Dawn)](https://quranwbw.com/113) -- Nov 27, 2026 (Am - Ay - )
