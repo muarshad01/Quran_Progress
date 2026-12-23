@@ -352,7 +352,7 @@
 * [097. Surah Al-Qadr (The Power; Night of Glory)](https://quranwbw.com/97) -- Dec 11, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/97_surah_al-qadar.md)
 
-* [098. Surah Al-Bayyina (The Clear Proof)](https://quranwbw.com/98) -- 2026
+* [098. Surah Al-Bayyina (The Clear Proof)](https://quranwbw.com/98) -- Dec 22, 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/98_surah_al-bayyina.md)
 
 * [099. Surah Al-Zilzal (The Shaking)](https://quranwbw.com/99) -- Dec 15, 2026
