@@ -29,7 +29,7 @@
 
 #### Haqeeqat-e-Namz
 * __Surah Al-Maun 107/4__: [فَوَيْلٌ لِّلْمُصَلِّينَ](https://quranwbw.com/107/4)
-  * __Surah Al-Maun 107/5__: [ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ ...سَاهُونَ](https://quranwbw.com/107/5)
+* __Surah Al-Maun 107/5__: [ٱلَّذِينَ هُمْ عَن صَلَاتِهِمْ ...سَاهُونَ](https://quranwbw.com/107/5)
   * __Surah Al-Maun 51/11__: [ٱلَّذِينَ هُمْ فِى غَمْرَةٍ سَاهُونَ](https://myislam.org/51/11)
   * Sāhūn (سَاهُونَ) means "those who are heedless," "inattentive," or "neglectful."
   * It derives from the triliteral root س ه و (sīn-hā-wāw), which carries the core meanings of forgetfulness, distraction, overlooking, or making an error due to a lack-of-attention
