@@ -383,7 +383,7 @@
 
 ***
 
-* [107. Surah Al-Maun (The Act of Kindness)](https://quranwbw.com/107) -- Dec 09, 2026 (Am -)
+* [107. Surah Al-Maun (The Act of Kindness)](https://quranwbw.com/107) -- Dec 09, 2026 (Am - Ay -)
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/107_surah_al_maun.md)
 
 * [108. Surah Al-Kawthar (The Abundance)](https://quranwbw.com/108) -- Dec 02, 2026 (Ay -)
