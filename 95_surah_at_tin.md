@@ -7,3 +7,8 @@
 * __Suran At-Tim 95/6__: [إِلَّا ٱلَّذِينَ ءَامَنُوا۟ وَعَمِلُوا۟ ٱلصَّـٰلِحَـٰتِ فَلَهُمْ أَجْرٌ غَيْرُ مَمْنُونٍ](https://quranwbw.com/95/6)
 * __Suran At-Tim 95/7__: [فَمَا يُكَذِّبُكَ بَعْدُ بِٱلدِّينِ](https://quranwbw.com/95/7)
 * __Suran At-Tim 95/8__: [أَلَيْسَ ٱللَّهُ ...بِأَحْكَمِ ٱلْحَـٰكِمِينَ](https://quranwbw.com/95/8)
+
+
+<p align="center">
+  <img src="https://github.com/muarshad01/Quran_Progress/blob/main/images/mount-sinai.png" width="400" height="400" />
+</p>
