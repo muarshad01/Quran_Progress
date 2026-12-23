@@ -1,5 +1,6 @@
 * __Surah An-Nahl 16/98__: [فَإِذَا قَرَأْتَ ٱلْقُرْءَانَ ...فَٱسْتَعِذْ بِٱللَّهِ مِنَ ٱلشَّيْطَـٰنِ ٱلرَّجِيمِ](https://quran.com/16/98)
 * __Surah Al-Qamar 54/17, 22, 32, and 40)__: [وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ... فَهَلْ مِن مُّدَّكِرٍ](https://quran.com/al-qamar/17)
+
 ***
 
 #### [corpus.quran.com](https://corpus.quran.com/qurandictionary.jsp)
@@ -343,7 +344,7 @@
 * [094. Su Al-Inshirah (The opening up)](https://quranwbw.com/94) -- 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/94_ash_sharh.md)
 
-* [095. Surah At-Tin (The Fig)](https://quranwbw.com/95) -- 2026
+* [095. Surah At-Tin (The Fig)](https://quranwbw.com/95) -- Dec 23, 2026
   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/95_surah_at_tin.md)
 
 * [096. Surah Al-Alaq (The Clot)](https://quranwbw.com/96) -- 2026
