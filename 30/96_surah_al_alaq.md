@@ -6,12 +6,18 @@
 ***
 
 * __Surah Al-Alaq 96/1__: [ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ](https://quran.com/96/1)
-* __Surah Al-Alaq 96/2__: [خَلَقَ ٱلْإِنسَـٰنَ مِنْ عَلَقٍ](https://quran.com/96/2)
+* __Surah Al-Alaq 96/2__: [خَلَقَ ٱلْإِنسَـٰنَ مِنْ ...عَلَقٍ](https://quran.com/96/2)
 * __Surah Al-Alaq 96/3__: [ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ](https://quran.com/96/3)
 * __Surah Al-Alaq 96/4__: [ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ](https://quran.com/96/4)
 * __Surah Al-Alaq 96/5__: [عَلَّمَ ٱلْإِنسَـٰنَ مَا لَمْ يَعْلَمْ](https://quran.com/96/5)
+
+***
+
 * __Surah Al-Alaq 96/6__: [كَلَّآ إِنَّ ٱلْإِنسَـٰنَ لَيَطْغَىٰٓ](https://quran.com/96/6)
 * __Surah Al-Alaq 96/7__: [أَن رَّءَاهُ ٱسْتَغْنَىٰٓ](https://quran.com/96/7)
+
+***
+
 * __Surah Al-Alaq 96/8__: [إِنَّ إِلَىٰ رَبِّكَ ٱلرُّجْعَىٰٓ](https://quran.com/96/8)
 * __Surah Al-Alaq 96/9__: [أَرَءَيْتَ ٱلَّذِى يَنْهَىٰ](https://quran.com/96/9)
 * __Surah Al-Alaq 96/10__: [عَبْدًا إِذَا صَلَّىٰٓ](https://quran.com/96/10)
