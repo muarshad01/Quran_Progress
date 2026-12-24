@@ -24,6 +24,12 @@
 * __Surah Al-Alaq 96/9__: [أَرَءَيْتَ ٱلَّذِى ...يَنْهَىٰ](https://quran.com/96/9)
 * __Surah Al-Alaq 96/10__: [عَبْدًا إِذَا صَلَّىٰٓ](https://quran.com/96/10)
 
+#### Abad
+* Insaan-ki-keemat (Gives Nafas and takes Allah SWT Razaa!)
+* __Surah Al-Baqarah 2/207__: [وَمِنَ ٱلنَّاسِ مَن يَشْرِى نَفْسَهُ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ ۗ... وَٱللَّهُ رَءُوفٌۢ بِٱلْعِبَادِ](https://quran.com/2/207)
+ * And there are those who would dedicate their lives to Allah’s pleasure. And Allah is Ever Gracious to ˹His˺ servants.
+ * __Surah Ad-Duha 93/5 (Muqam-e-Muhammad)__: [وَلَسَوْفَ يُعْطِيكَ رَبُّكَ فَتَرْضَىٰٓ](https://quran.com/ad-duhaa)
+* __Surah Yusuf 12/101__: [۞ رَبِّ قَدْ ءَاتَيْتَنِى مِنَ ٱلْمُلْكِ وَعَلَّمْتَنِى مِن تَأْوِيلِ ٱلْأَحَادِيثِ ۚ فَاطِرَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ أَنتَ وَلِىِّۦ فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ ۖ تَوَفَّنِى مُسْلِمًا وَأَلْحِقْنِى بِٱلصَّـٰلِحِينَ](https://quran.com/12/101)
 ***
 
 * __Surah Al-Alaq 96/11__: [أَرَءَيْتَ إِن كَانَ عَلَى ٱلْهُدَىٰٓ](https://quran.com/96/11)
