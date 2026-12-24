@@ -5,7 +5,7 @@
 
 ***
 
-#### [Surah Al-Alaq | Allama Talib Johri](https://www.youtube.com/watch?v=h8w_DdxaC-w)
+#### [Surah Al-Alaq - Pehli Wahi Part 1/6 | Allama Talib Johri](https://www.youtube.com/watch?v=3GspMwLe-xM)
 
 * __Surah Al-Alaq 96/1__: [ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ](https://quran.com/96/1)
 * __Surah Al-Alaq 96/2__: [خَلَقَ ٱلْإِنسَـٰنَ مِنْ ...عَلَقٍ](https://quran.com/96/2)
@@ -15,6 +15,7 @@
 
 ***
 
+#### [Surah Al-Alaq | Allama Talib Johri](https://www.youtube.com/watch?v=h8w_DdxaC-w)
 #### [Why Does Man Become Rebellious? |Allama Talib Johari](https://www.youtube.com/watch?v=sW_ohyw4L4Y)
 * __Surah Al-Alaq 96/6__: [كَلَّآ إِنَّ ٱلْإِنسَـٰنَ... لَيَطْغَىٰٓ](https://quran.com/96/6)
   * Most certainly, one exceeds-all-bounds
@@ -55,10 +56,5 @@
 * __Surah Al-Alaq 96/17__: [فَلْيَدْعُ نَادِيَهُۥ](https://quran.com/96/17)
 * __Surah Al-Alaq 96/18__: [سَنَدْعُ ٱلزَّبَانِيَةَ](https://quran.com/96/18)
 * __Surah Al-Alaq 96/19__: [كَلَّا لَا تُطِعْهُ وَٱسْجُدْ وَٱقْتَرِب ۩](https://quran.com/96/19)
-
-***
-
-
-#### [Surah Al-Alaq - Pehli Wahi Part 1/6 | Allama Talib Johri](https://www.youtube.com/watch?v=3GspMwLe-xM)
 
 ***
