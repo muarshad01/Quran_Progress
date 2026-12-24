@@ -5,6 +5,8 @@
 
 ***
 
+#### [Surah Al-Alaq | Allama Talib Johri](https://www.youtube.com/watch?v=h8w_DdxaC-w)
+
 * __Surah Al-Alaq 96/1__: [ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ](https://quran.com/96/1)
 * __Surah Al-Alaq 96/2__: [خَلَقَ ٱلْإِنسَـٰنَ مِنْ ...عَلَقٍ](https://quran.com/96/2)
 * __Surah Al-Alaq 96/3__: [ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ](https://quran.com/96/3)
@@ -56,7 +58,6 @@
 
 ***
 
-#### [Surah Al-Alaq | Allama Talib Johri](https://www.youtube.com/watch?v=h8w_DdxaC-w)
 
 #### [Surah Al-Alaq - Pehli Wahi Part 1/6 | Allama Talib Johri](https://www.youtube.com/watch?v=3GspMwLe-xM)
 
