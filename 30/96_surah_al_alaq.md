@@ -13,15 +13,15 @@
 
 ***
 
-#### [🔥 Why Does Man Become Rebellious? |Allama Talib Johari](https://www.youtube.com/watch?v=sW_ohyw4L4Y)
-* __Surah Al-Alaq 96/6__: [كَلَّآ إِنَّ ٱلْإِنسَـٰنَ لَيَطْغَىٰٓ](https://quran.com/96/6)
-* __Surah Al-Alaq 96/7__: [أَن رَّءَاهُ ٱسْتَغْنَىٰٓ](https://quran.com/96/7)
-* __Surah Al-Alaq 96/8__: [إِنَّ إِلَىٰ رَبِّكَ ٱلرُّجْعَىٰٓ](https://quran.com/96/8)
+#### [Why Does Man Become Rebellious? |Allama Talib Johari](https://www.youtube.com/watch?v=sW_ohyw4L4Y)
+* __Surah Al-Alaq 96/6__: [كَلَّآ إِنَّ ٱلْإِنسَـٰنَ... لَيَطْغَىٰٓ](https://quran.com/96/6)
+* __Surah Al-Alaq 96/7__: [أَن رَّءَاهُ ...ٱسْتَغْنَىٰٓ](https://quran.com/96/7)
+* __Surah Al-Alaq 96/8__: [إِنَّ إِلَىٰ رَبِّكَ ...ٱلرُّجْعَىٰٓ](https://quran.com/96/8)
+* __Surah Al-Alaq 96/9__: [أَرَءَيْتَ ٱلَّذِى ...يَنْهَىٰ](https://quran.com/96/9)
+* __Surah Al-Alaq 96/10__: [عَبْدًا إِذَا صَلَّىٰٓ](https://quran.com/96/10)
 
 ***
 
-* __Surah Al-Alaq 96/9__: [أَرَءَيْتَ ٱلَّذِى يَنْهَىٰ](https://quran.com/96/9)
-* __Surah Al-Alaq 96/10__: [عَبْدًا إِذَا صَلَّىٰٓ](https://quran.com/96/10)
 * __Surah Al-Alaq 96/11__: [أَرَءَيْتَ إِن كَانَ عَلَى ٱلْهُدَىٰٓ](https://quran.com/96/11)
 * __Surah Al-Alaq 96/12__: [أَوْ أَمَرَ بِٱلتَّقْوَىٰٓ](https://quran.com/96/12)
 * __Surah Al-Alaq 96/13__: [أَرَءَيْتَ إِن كَذَّبَ وَتَوَلَّىٰٓ](https://quran.com/96/13)
