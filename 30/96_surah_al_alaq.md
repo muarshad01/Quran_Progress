@@ -13,6 +13,7 @@
 
 ***
 
+#### [🔥 Why Does Man Become Rebellious? |Allama Talib Johari](https://www.youtube.com/watch?v=sW_ohyw4L4Y)
 * __Surah Al-Alaq 96/6__: [كَلَّآ إِنَّ ٱلْإِنسَـٰنَ لَيَطْغَىٰٓ](https://quran.com/96/6)
 * __Surah Al-Alaq 96/7__: [أَن رَّءَاهُ ٱسْتَغْنَىٰٓ](https://quran.com/96/7)
 * __Surah Al-Alaq 96/8__: [إِنَّ إِلَىٰ رَبِّكَ ٱلرُّجْعَىٰٓ](https://quran.com/96/8)
@@ -39,7 +40,5 @@
 #### [Surah Al-Alaq | Allama Talib Johri](https://www.youtube.com/watch?v=h8w_DdxaC-w)
 
 #### [Surah Al-Alaq - Pehli Wahi Part 1/6 | Allama Talib Johri](https://www.youtube.com/watch?v=3GspMwLe-xM)
-
-#### [Surah Al-Alaq Explained | Allama Talib Johari](https://www.youtube.com/watch?v=sW_ohyw4L4Y)
 
 ***
