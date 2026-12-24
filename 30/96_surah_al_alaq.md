@@ -15,7 +15,11 @@
 
 #### [Why Does Man Become Rebellious? |Allama Talib Johari](https://www.youtube.com/watch?v=sW_ohyw4L4Y)
 * __Surah Al-Alaq 96/6__: [كَلَّآ إِنَّ ٱلْإِنسَـٰنَ... لَيَطْغَىٰٓ](https://quran.com/96/6)
+  * Most certainly, one exceeds-all-bounds
 * __Surah Al-Alaq 96/7__: [أَن رَّءَاهُ ...ٱسْتَغْنَىٰٓ](https://quran.com/96/7)
+  * once they think they are self-sufficient.
+  * Wealth and Power
+  * Consider start/end of your life...you're totally dependent
 * __Surah Al-Alaq 96/8__: [إِنَّ إِلَىٰ رَبِّكَ ...ٱلرُّجْعَىٰٓ](https://quran.com/96/8)
 * __Surah Al-Alaq 96/9__: [أَرَءَيْتَ ٱلَّذِى ...يَنْهَىٰ](https://quran.com/96/9)
 * __Surah Al-Alaq 96/10__: [عَبْدًا إِذَا صَلَّىٰٓ](https://quran.com/96/10)
