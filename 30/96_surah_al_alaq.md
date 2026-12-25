@@ -9,9 +9,9 @@
 * First Wahi consists of 5 Ayats
 * Note: 5 words each came twice:
 1. Read (ٱقْرَأْ)
-2. Created (خَلَقَ)
-3. Man ( ٱلْإِنسَـٰنَ)
-4. Your Lord (رَبِّكَ)
+2. Your Lord (رَبِّكَ)
+3. Created (خَلَقَ)
+4. Man ( ٱلْإِنسَـٰنَ)
 5. Taught (عَلَّمَ)
 * __Surah Al-Alaq 96/1__: [ٱقْرَأْ... بِٱسْمِ رَبِّكَ... ٱلَّذِى خَلَقَ](https://quran.com/96/1)
 * __Surah Al-Alaq 96/2__: [خَلَقَ ٱلْإِنسَـٰنَ مِنْ ...عَلَقٍ](https://quran.com/96/2)
