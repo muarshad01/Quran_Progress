@@ -376,21 +376,13 @@
 
 ***
 
-* [105. Surah Al-Fil (The Elephant)](https://quranwbw.com/105) -- Dec 10, 2026
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/105_surah_al_fil.md) 
-
-* [106. Surah Quraysh (Quraysh)](https://quranwbw.com/106) -- Dec 25, 2026
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/106_surah_quresh.md) 
-
-***
-
-
-
-
 
 
 | Surah | Notes | Date | Status |
 |---|---|---|---|
+
+| [105. Surah Al-Fil (The Elephant)](https://quranwbw.com/105) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/105_surah_al_fil.md) | Dec 10, 2026 ||
+| [106. Surah Quraysh (Quraysh)](https://quranwbw.com/106) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/106_surah_quresh.md) | Dec 25, 2026 ||
 | [107. Surah Al-Maun (The Act of Kindness)](https://quranwbw.com/107)  | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/107_surah_al_maun.md) | Dec 09, 2026 | (Am - Ay -) |
 | [108. Surah Al-Kawthar (The Abundance)](https://quranwbw.com/108)  | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/108_surah_al_kawthar.md) | Dec 02, 2026 | (-- -Ay -) |
 | [109. Surah Al-Kafirun (The Disbelievers)](https://quranwbw.com/109) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/109_surah_kafiroon.md) | Nov 30, 2026 | (-- --)|
