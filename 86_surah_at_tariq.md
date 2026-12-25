@@ -21,17 +21,29 @@
 * __Surah At-Tariq 86/1__: [وَٱلسَّمَآءِ وَٱلطَّارِقِ](https://quran.com/86/1)
 * __Surah At-Tariq 86/2__: [وَمَآ أَدْرَىٰكَ مَا ٱلطَّارِقُ](https://quran.com/86/2)
 * __Surah At-Tariq 86/3__: [ٱلنَّجْمُ ٱلثَّاقِبُ](https://quran.com/86/3)
+
+***
+
 * __Surah At-Tariq 86/4__: [إِن كُلُّ نَفْسٍ لَّمَّا عَلَيْهَا حَافِظٌ](https://quran.com/86/4)
 * __Surah At-Tariq 86/5__: [فَلْيَنظُرِ ٱلْإِنسَـٰنُ مِمَّ خُلِقَ](https://quran.com/86/5)
 * __Surah At-Tariq 86/6__: [خُلِقَ مِن مَّآءٍ دَافِقٍ](https://quran.com/86/6)
 * __Surah At-Tariq 86/7__: [يَخْرُجُ مِنۢ بَيْنِ ٱلصُّلْبِ وَٱلتَّرَآئِبِ](https://quran.com/86/7)
+
+***
+
 * __Surah At-Tariq 86/8__: [إِنَّهُۥ عَلَىٰ رَجْعِهِۦ لَقَادِرٌ](https://quran.com/86/8)
 * __Surah At-Tariq 86/9__: [يَوْمَ تُبْلَى ٱلسَّرَآئِرُ](https://quran.com/86/9)
 * __Surah At-Tariq 86/10__: [فَمَا لَهُۥ مِن قُوَّةٍ وَلَا نَاصِرٍ](https://quran.com/86/10)
-* __Surah At-Tariq 86/11__: [وَٱلسَّمَآءِ ذَاتِ ٱلرَّجْعِ](https://quran.com/86/11)
-* __Surah At-Tariq 86/12__: [وَٱلْأَرْضِ ذَاتِ ٱلصَّدْعِ](https://quran.com/86/12)
+* __Surah At-Tariq 86/11__: [وَٱلسَّمَآءِ ذَاتِ ...ٱلرَّجْعِ](https://quran.com/86/11)
+* __Surah At-Tariq 86/12__: [وَٱلْأَرْضِ ذَاتِ ...ٱلصَّدْعِ](https://quran.com/86/12)
+
+***
+
 * __Surah At-Tariq 86/13__: [إِنَّهُۥ لَقَوْلٌ فَصْلٌ](https://quran.com/86/13)
 * __Surah At-Tariq 86/14__: [وَمَا هُوَ بِٱلْهَزْلِ](https://quran.com/86/14)
+
+***
+
 * __Surah At-Tariq 86/15__: [إِنَّهُمْ يَكِيدُونَ كَيْدًا](https://quran.com/86/15)
 * __Surah At-Tariq 86/16__: [وَأَكِيدُ كَيْدًا](https://quran.com/86/16)
 * __Surah At-Tariq 86/17__: [فَمَهِّلِ ٱلْكَـٰفِرِينَ أَمْهِلْهُمْ رُوَيْدًۢا](https://quran.com/86/17)
