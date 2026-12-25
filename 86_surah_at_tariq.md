@@ -9,8 +9,14 @@
 ***
 
 #### [The Star That Knocks | Pulsar star | Secrets of Surah At-Tariq | Part 2](https://www.youtube.com/watch?v=xNV9Vf0QMSw)
+* The **Chandrasekhar limit** is the maximum mass a stable white dwarf star can have — roughly 1.4 to 1.44 solar masses — before gravity overwhelms the quantum pressure holding it up.
+* Neutron Star (Small) - very dense and very heavy. One spoonn might be heavier the mount everst. Constantly revolves. Pulsar star is a type of Neutron star.
+* Dwarf star (If even small)
+* **Sonification** is the use of non-speech audio to convey information or represent data, acting as an alternative or complement to charts and visualizations. Instead of relying solely on your eyes, it lets you hear patterns, changes over time, or spatial relationships in numbers.
+* Bright, Piercing, Knocking
 
 ***
+
 
 * __Surah At-Tariq 86/1__: [وَٱلسَّمَآءِ وَٱلطَّارِقِ](https://quran.com/86/1)
 * __Surah At-Tariq 86/2__: [وَمَآ أَدْرَىٰكَ مَا ٱلطَّارِقُ](https://quran.com/86/2)
