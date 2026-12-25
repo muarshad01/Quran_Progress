@@ -24,7 +24,7 @@
 2. Abd Shams (عبد شمس) – secured pacts with the Negus in Abyssinia (al-Habashah). -- WEST
 3. Al-Muttalib (المطلب) – secured pacts with the rulers/tribes of Yemen. -- SOUTH
 4. Nawfal (نوفل) – secured pacts with the rulers of Persia (Fars). -- EAST
-Together, these four brothers established trade treaties and tribal safe-passage guarantees (ilaf) that allowed the Quraysh tribe to travel safely for their winter and summer caravans.
+* Together, these FOUT brothers established trade treaties and tribal safe-passage guarantees (ilaf) that allowed the Quraysh tribe to travel safely for their winter and summer caravans.
 
 ***
 
