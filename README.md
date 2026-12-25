@@ -341,7 +341,7 @@
 * [093. Surah Ad-Duha (The Morning Hours)](https://quranwbw.com/93) -- Dec 13, 2026 (Ay -)
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/93_surah_ad_duha.md)
 
-* [094. Surah Ash-Sharh (The opening up)](https://quranwbw.com/94) -- Dec XXX, 2026
+* [094. Surah Ash-Sharh (The opening up)](https://quranwbw.com/94) -- Dec 25, 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/94_surah_ash_sharh.md)
 
 * [095. Surah At-Tin (The Fig)](https://quranwbw.com/95) -- Dec 23, 2026
