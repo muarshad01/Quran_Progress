@@ -273,19 +273,19 @@
 
 ### Chapter 29 [67 - 77]
 * [67. Surah Al-Mulk (The Control)](https://quranwbw.com/67) -- June 2026
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/67_surah_al_mulk.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/67_surah_al_mulk.md)
 * [68. Surah Al Qalam (The Pen)](https://quranwbw.com/68) -- July 2024
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/68_surah_al_qalam.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/68_surah_al_qalam.md)
 * [69. Surah Al-Haqqah (The Reality)](https://quran.com/69) -- July 2024
 * [70. Surah Al Ma'arij (The Stairways to Heavens)](https://quranwbw.com/70) -- July 2024
 * [71. Surah Nuh (Noah)](https://quran.com/71) -- July 2024
 * [72. Surah Jinn (The Jinn)](https://quran.com/72) -- July 2024
 * [73. Surah Al-Muzzammil (The Wrapped Up)](https://quranwbw.com/73) -- July 2026
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/73_surah_muzzamil.md)
+    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/73_surah_muzzamil.md)
 * [74. Surat al-Muddaththir (The Cloaked One)]()
 * [75. Surat al-Qiyamah (The Day of Judgement)]()
 * [76. Surah Al-Insaan (Man)](https://quranwbw.com/76) -- July 2026
-  * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/76_surah_al_Insaan.md)
+  * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/76_surah_al_Insaan.md)
 * [77. Surat al-Mursalat (The Winds)](https://quran.com/77) -- July 2024
 
 ***
