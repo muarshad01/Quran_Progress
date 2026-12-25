@@ -407,9 +407,8 @@
 
 | Surah | Notes | Date | Status |
 |---|---|---|---|
-| [114. Surah An-Nas (The Men)](https://quranwbw.com/114) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/114_surah_an_naas.md) | Nov 26, 2026 | (Am - Ay - )|
-| [113. Surah Al-Falaq (The Dawn)](https://quranwbw.com/113)     
-| [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/113_surah_al_falaq.md) | Nov 27, 2026 | (Am - Ay - ) |
+| [114. Surah An-Nas (The Men)](https://quranwbw.com/114)    | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/114_surah_an_naas.md)  | Nov 26, 2026 | (Am - Ay - )|
+| [113. Surah Al-Falaq (The Dawn)](https://quranwbw.com/113) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/113_surah_al_falaq.md) | Nov 27, 2026 | (Am - Ay - ) |
 
 
 ***
