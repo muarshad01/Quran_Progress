@@ -403,10 +403,10 @@
 
 | Surah | Notes | Date | Status |
 |---|---|---|---|
-| [111. Surah Al-Masad (The Palm Fiber)](https://quranwbw.com/111) |[Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/111_surah_al_masad.md) | Dec 08, 2026 | (Ay -)|
+| [111. Surah Al-Masad (The Palm Fiber)](https://quranwbw.com/111) |[Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/111_surah_al_masad.md) | Dec 08, 2026 | ( -- - Ay -) |
 | [112. Surah Al-Ikhlas (The Unity)](https://quranwbw.com/112)     | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/112_surah_ikhlas.md)   | Nov 29, 2026 |  (Am - Ay -) |
 | [113. Surah Al-Falaq (The Dawn)](https://quranwbw.com/113)       | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/113_surah_al_falaq.md) | Nov 27, 2026 | (Am - Ay - ) |
-| [114. Surah An-Nas (The Men)](https://quranwbw.com/114)          | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/114_surah_an_naas.md)  | Nov 26, 2026 | (Am - Ay - )|
+| [114. Surah An-Nas (The Men)](https://quranwbw.com/114)          | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/114_surah_an_naas.md)  | Nov 26, 2026 | (Am - Ay - ) |
 
 
 
