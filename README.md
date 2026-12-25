@@ -225,13 +225,13 @@
 ### Chapter 26 [44 - 50] -- August 10, 2024
 * [46. Surah Al-Ahqaf (The Sand Dunes)](https://quranwbw.com/46) -- August 2024
 * [47. Surah Muhammad](https://quranwbw.com/47) -- August 2026
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/47_surah_muhammad.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/47_surah_muhammad.md)
 * [48. Surah Fath](https://quranwbw.com/48) -- August 2026
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/48_surah_fath.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/48_surah_fath.md)
 * [49. Surah Al-Hujuraat (The Inner Apartment)](https://quranwbw.com/49) -- August 2024
-  * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/49_surah_al_hujuraat.md)
+  * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/49_surah_al_hujuraat.md)
 * [50. Surah Qaaf](https://quranwbw.com/50) -- August 2024
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/50_surah_qaaf.md)
+    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/50_surah_qaaf.md)
 
 ***
 
@@ -240,33 +240,33 @@
    * [Why Jinn and Insaan were created](https://quran.com/51/56)
 * [52. Surah At-Tur](https://quran.com/52) -- July 2024
 * [53. Surah Najam](https://quranwbw.com/53) -- July 2024
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/53_surah_an_najam.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/53_surah_an_najam.md)
 * [54. Surah Al-Qamar](https://quran.com/54) -- July 2024
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/54_surah_al_qamar.md)
+    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/54_surah_al_qamar.md)
 * [55. Surah Ar-Rahmaan (Aroos-ul-Quran)](https://quranwbw.com/55) -- July 2024
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/55_surah_ar_rahman.md)
+    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/55_surah_ar_rahman.md)
 * [56. Surah Al-Waqia](https://quranwbw.com/56) -- July 2026
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/56_surah_al-waqia.md)
+    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/56_surah_al-waqia.md)
 * [57. Surah Hadid (The Iron)](https://quranwbw.com/57) -- August 2026
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/57_surah_al_hadid.md)
+    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/57_surah_al_hadid.md)
 
 ***
 
 ### Chapter 28 [59 - 66]
 * [58. Surah Al-Mujadila (The Woman at odds)](https://quran.com/58) -- July 2024
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/58_surah_al-mujadila.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/28/58_surah_al-mujadila.md)
 * [59. Surah Hashr (The Gathering of the Forces)](https://quranwbw.com/59) -- August 2026
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/59_surah_al_hashr.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/28/59_surah_al_hashr.md)
 * [60. Surah Al-Mumtahanah (The Woman Investigated)](https://quran.com/60) -- July 2024
 * [61. Surah As-Saf (The Rows)](https://quran.com/61) -- July 2024
 * [62. Surah Al Jumu'a (The Day of Congregation)](https://quranwbw.com/62) -- July 2026
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/62_surah_al_juma.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/28/62_surah_al_juma.md)
 * [63. Al-Munaafiqoon (The Hypocrites)](https://quranwbw.com/63) -- July 2026
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/63_surah_al_munaafiqoon.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/28/63_surah_al_munaafiqoon.md)
 * [64. Surah At-Taghaabun (The Mutual loss)](https://quranwbw.com/64)  -- June 2026
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/64_surah_at_taghabun.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/28/64_surah_at_taghabun.md)
 * [65. Surah At-Talaq (The Divorce)](https://quran.com/65) -- July 2026
-  * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/65_surah_at-talaq.md)
+  * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/28/65_surah_at-talaq.md)
 * [66. Surah At-Tahrim (The Prohibition)](https://quran.com/66) -- July 2024
 
 ***
