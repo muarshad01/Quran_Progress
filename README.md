@@ -380,7 +380,6 @@
 
 | Surah | Notes | Date | Status |
 |---|---|---|---|
-
 | [105. Surah Al-Fil (The Elephant)](https://quranwbw.com/105) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/105_surah_al_fil.md) | Dec 10, 2026 ||
 | [106. Surah Quraysh (Quraysh)](https://quranwbw.com/106) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/106_surah_quresh.md) | Dec 25, 2026 ||
 | [107. Surah Al-Maun (The Act of Kindness)](https://quranwbw.com/107)  | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/107_surah_al_maun.md) | Dec 09, 2026 | (Am - Ay -) |
