@@ -54,6 +54,7 @@
 </p>
 
 * **Al-Walid ibn al-Mughira (Father of Al-Walid ibn al-Mughira)**
-* **Captives of battle of ain ul tamr** ...
-* https://www.youtube.com/shorts/IhJgMM2Vj5s
-* Following the Battle of Ayn al-Tamr (July 633 AD), Khalid ibn al-Walid's forces captured 40 young Arab Christian boys inside a locked monastery, along with the town's garrison and non-combatants
+* [Story of Quraysh](https://www.youtube.com/shorts/IhJgMM2Vj5s)
+
+#### Captives of battle of ain ul tamr
+* Following the Battle of **Ayn al-Tamr (July 633 AD)**, Khalid ibn al-Walid's forces captured 40 young Arab Christian boys inside a locked monastery, along with the town's garrison and non-combatants
