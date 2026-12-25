@@ -6,10 +6,12 @@
 
 * __Surah Al-Ghaashiya 88/3__: [عَامِلَةٌ... نَّاصِبَةٌ](https://quranwbw.com/88/3)
 * __Surah Al-Ghaashiya 88/4__: [تَصْلَىٰ نَارًا... حَامِيَةً](https://quranwbw.com/88/4)
+    * __Surah 101/11__: []()
 
 ***
 
 * __Surah Al-Ghaashiya 88/5__: [تُسْقَىٰ مِنْ عَيْنٍ... ءَانِيَةٍ](https://quranwbw.com/88/5)
+    * __Surah 76/15__: []()
 * __Surah Al-Ghaashiya 88/6__: [لَّيْسَ لَهُمْ طَعَامٌ إِلَّا مِن ...ضَرِيعٍ](https://quranwbw.com/88/6)
 * __Surah Al-Ghaashiya 88/7__: [لَّا يُسْمِنُ وَلَا يُغْنِى مِن جُوعٍ](https://quranwbw.com/88/7)
 
