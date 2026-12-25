@@ -17,6 +17,9 @@
 
 ***
 
+* https://www.youtube.com/watch?v=uYNv5TYLudA
+
+***
 
 * __Surah At-Tariq 86/1__: [وَٱلسَّمَآءِ وَٱلطَّارِقِ](https://quran.com/86/1)
 * __Surah At-Tariq 86/2__: [وَمَآ أَدْرَىٰكَ مَا ٱلطَّارِقُ](https://quran.com/86/2)
