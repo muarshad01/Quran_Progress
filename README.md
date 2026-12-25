@@ -300,7 +300,7 @@
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/79_surah_an_naziat.md)
 
 * [080. Surah Abasa (He Frowned)](https://quranwbw.com/80) -- 2026
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/80_surah_abasa.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/80_surah_abasa.md)
 
 * [081. Surah At-Takwir (The OverThrowing)](https://quranwbw.com/81) -- 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/81_surah_at_takwir.md)
@@ -315,28 +315,28 @@
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/84_surah%20_al_Inshiqaq.md)
 
 * [085. Surah Al-Burooj (The Constellations)](https://quranwbw.com/85) -- 2026
-  * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/85_surah_al_burooj.md)
+  * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/85_surah_al_burooj.md)
 
 * [086. Surah At-Tariq (The Night Comer)](https://quranwbw.com/86) -- 2026
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/86_surah_at_tariq.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/86_surah_at_tariq.md)
 
 * [087. Surah Al-Alaa (The Most High)](https://quranwbw.com/87) -- Dec 19, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/87_suraha_al_alaa.md)
 
 * [088. Surah Al-Ghaashiyah (The Overwhelming)](https://quranwbw.com/88) -- Dec 25, 2026
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/88_surah_al_ghaashiyah.md)
+    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/88_surah_al_ghaashiyah.md)
 
 * [089. Surah Al-Fajr (The Dawn)](https://quranwbw.com/89) -- Dec 13, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/89_surah_al_fajr.md)
 
 * [090. Surah Al-Balad](https://quranwbw.com/90) -- Dec 20, 2026
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/90_surah_al_balad.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/90_surah_al_balad.md)
 
 * [091. Surah Ash-Shams (The Sun)](https://quranwbw.com/91) -- Dec 24, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/91_surah_ash_shams.md)
 
 * [092. Surah Al-Layl (The Night)](https://quranwbw.com/92) -- Dec 14, 2026
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/92_surah_al_Layl.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/92_surah_al_Layl.md)
 
 * [093. Surah Ad-Duha (The Morning Hours)](https://quranwbw.com/93) -- Dec 13, 2026 (Ay -)
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/93_surah_ad_duha.md)
@@ -345,7 +345,7 @@
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/94_surah_ash_sharh.md)
 
 * [095. Surah At-Tin (The Fig)](https://quranwbw.com/95) -- Dec 23, 2026
-  * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/95_surah_at_tin.md)
+  * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/95_surah_at_tin.md)
 
 * [096. Surah Al-Alaq (The Clot)](https://quranwbw.com/96) -- Dec 24, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/96_surah_al_alaq.md)
