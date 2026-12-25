@@ -254,7 +254,7 @@
 
 ### Chapter 28 [59 - 66]
 * [58. Surah Al-Mujadila (The Woman at odds)](https://quran.com/58) -- July 2024
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/28/58_surah_al-mujadila.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/28/58_surah_al_mujadila.md)
 * [59. Surah Hashr (The Gathering of the Forces)](https://quranwbw.com/59) -- August 2026
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/28/59_surah_al_hashr.md)
 * [60. Surah Al-Mumtahanah (The Woman Investigated)](https://quran.com/60) -- July 2024
