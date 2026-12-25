@@ -2,6 +2,7 @@
 * [Story of Quraysh](https://www.youtube.com/shorts/IhJgMM2Vj5s)
 * Ashab ul-Ilaf" (أَصْحَابُ الإِيلَاف )
 * Memorandum of understanding, agreement 
+* In Arabic, ilaf (إِيلَاف) means "familiarity," "bond of habit," "pact/covenant," or "accustomed security". It is also a popular given name (often spelled Elaf, Eilaf, or Ilaaf).
 * Gather (Ilaf)
 * For (the) familiarity (لِإِيلَافِ)
 * Their familiarity (إِيلَافِهِمْ)
@@ -66,5 +67,8 @@
 * **Al-Walid ibn al-Mughira (Father of Al-Walid ibn al-Mughira)**
 
 
-#### Captives of battle of ain ul tamr
+#### Captives of battle of Ayn ul-Tamr
 * Following the Battle of **Ayn al-Tamr (July 633 AD)**, Khalid ibn al-Walid's forces captured 40 young Arab Christian boys inside a locked monastery, along with the town's garrison and non-combatants
+
+***
+
