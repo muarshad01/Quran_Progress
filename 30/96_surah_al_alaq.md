@@ -6,12 +6,18 @@
 ***
 
 #### [Surah Al-Alaq - Pehli Wahi Part 1/6 | Allama Talib Johri](https://www.youtube.com/watch?v=3GspMwLe-xM)
-
-* __Surah Al-Alaq 96/1__: [ٱقْرَأْ بِٱسْمِ رَبِّكَ ٱلَّذِى خَلَقَ](https://quran.com/96/1)
+* First Wahi consists of 5 Ayats
+* Note: 5 words each came twice:
+1. Read (ٱقْرَأْ)
+2. Created (خَلَقَ)
+3. Man ( ٱلْإِنسَـٰنَ)
+4. Your Lord (رَبِّكَ)
+5. Taught (عَلَّمَ)
+* __Surah Al-Alaq 96/1__: [ٱقْرَأْ... بِٱسْمِ رَبِّكَ... ٱلَّذِى خَلَقَ](https://quran.com/96/1)
 * __Surah Al-Alaq 96/2__: [خَلَقَ ٱلْإِنسَـٰنَ مِنْ ...عَلَقٍ](https://quran.com/96/2)
-* __Surah Al-Alaq 96/3__: [ٱقْرَأْ وَرَبُّكَ ٱلْأَكْرَمُ](https://quran.com/96/3)
-* __Surah Al-Alaq 96/4__: [ٱلَّذِى عَلَّمَ بِٱلْقَلَمِ](https://quran.com/96/4)
-* __Surah Al-Alaq 96/5__: [عَلَّمَ ٱلْإِنسَـٰنَ مَا لَمْ يَعْلَمْ](https://quran.com/96/5)
+* __Surah Al-Alaq 96/3__: [ٱقْرَأْ... وَرَبُّكَ... ٱلْأَكْرَمُ](https://quran.com/96/3)
+* __Surah Al-Alaq 96/4__: [ٱلَّذِى عَلَّمَ... بِٱلْقَلَمِ](https://quran.com/96/4)
+* __Surah Al-Alaq 96/5__: [عَلَّمَ... ٱلْإِنسَـٰنَ مَا لَمْ يَعْلَمْ](https://quran.com/96/5)
 
 ***
 
