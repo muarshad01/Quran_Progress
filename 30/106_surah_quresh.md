@@ -1,4 +1,4 @@
-## Surah Quraysh
+## Surah Quraysh (106)
 * [Story of Quraysh](https://www.youtube.com/shorts/IhJgMM2Vj5s)
 * Memorandum of understanding, agreement 
 * Gather (Ilaf)
