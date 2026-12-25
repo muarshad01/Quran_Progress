@@ -1,5 +1,6 @@
 ## Surah Quraysh (106)
 * [Story of Quraysh](https://www.youtube.com/shorts/IhJgMM2Vj5s)
+* Ashab ul-Ilaf" (أَصْحَابُ الإِيلَاف )
 * Memorandum of understanding, agreement 
 * Gather (Ilaf)
 * For (the) familiarity (لِإِيلَافِ)
@@ -19,6 +20,13 @@
 
 #### [106-Surah Quraish Tafseer | Maulana Abul Ala Maududi](https://www.youtube.com/watch?v=jRIT485aWhk)
 
+* Historical Context
+In pre-Islamic Arabian history and Quranic exegesis (Tafsir of Surah Quraysh, 106:1–2), أصحاب الإيلاف refers to the four sons of Abd Manaf (great-grandfather of Prophet Muhammad):
+1. Hashim (هاشم) – secured trade pacts with the Byzantine rulers in Syria (al-Sham).
+2. Abd Shams (عبد شمس) – secured pacts with the Negus in Abyssinia (al-Habashah).
+3. Al-Muttalib (المطلب) – secured pacts with the rulers/tribes of Yemen.
+4. Nawfal (نوفل) – secured pacts with the rulers of Persia (Fars).
+Together, these four brothers established trade treaties and tribal safe-passage guarantees (ilaf) that allowed the Quraysh tribe to travel safely for their winter and summer caravans.
 ***
 
 #### [Surah Quraysh - Trade Routes & Gaza | Abdul Salam Arif](https://www.youtube.com/watch?v=cTbVPgVYeog)
