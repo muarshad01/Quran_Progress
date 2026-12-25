@@ -40,9 +40,9 @@
 
 #### Muqam-e-AbadiatAbad
 * Insaan-ki-keemat
-* __Surah Al-Baqarah 2/207 (Gives Nafas and takes Allah SWT Razaa)__: [وَمِنَ ٱلنَّاسِ ...مَن يَشْرِى نَفْسَهُ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ ۗ... وَٱللَّهُ رَءُوفٌۢ بِٱلْعِبَادِ](https://quran.com/2/207)
+> * __Surah Al-Baqarah 2/207 (Gives Nafas and takes Allah SWT Razaa)__: [وَمِنَ ٱلنَّاسِ ...مَن يَشْرِى نَفْسَهُ ٱبْتِغَآءَ مَرْضَاتِ ٱللَّهِ ۗ... وَٱللَّهُ رَءُوفٌۢ بِٱلْعِبَادِ](https://quran.com/2/207)
  * And there are those who would dedicate their lives to Allah’s pleasure. And Allah is Ever Gracious to ˹His˺ servants.
- * __Surah Ad-Duha 93/5 (Muqam-e-Muhammad)__: [وَلَسَوْفَ يُعْطِيكَ ...رَبُّكَ ...فَتَرْضَىٰٓ](https://quran.com/ad-duhaa)
+> * __Surah Ad-Duha 93/5 (Muqam-e-Muhammad)__: [وَلَسَوْفَ يُعْطِيكَ ...رَبُّكَ ...فَتَرْضَىٰٓ](https://quran.com/ad-duhaa)
 
 > * __Surah Yusuf 12/24__: [إِنَّهُۥ مِنْ عِبَادِنَا ٱلْمُخْلَصِينَ](https://quran.com/12/24)
 > * __Surah Yusuf 12/101__: [۞ رَبِّ قَدْ ءَاتَيْتَنِى مِنَ ٱلْمُلْكِ وَعَلَّمْتَنِى مِن تَأْوِيلِ ٱلْأَحَادِيثِ ۚ فَاطِرَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ أَنتَ وَلِىِّۦ فِى ٱلدُّنْيَا وَٱلْـَٔاخِرَةِ ۖ تَوَفَّنِى مُسْلِمًا وَأَلْحِقْنِى بِٱلصَّـٰلِحِينَ](https://quran.com/12/101)
