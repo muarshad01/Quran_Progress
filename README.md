@@ -300,10 +300,10 @@
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/79_surah_an_naziat.md)
 
 * [080. Surah Abasa (He Frowned)](https://quranwbw.com/80) -- 2026
-  * TODO
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/80_surah_abasa.md)
 
 * [081. Surah At-Takwir (The OverThrowing)](https://quranwbw.com/81) -- 2026
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/81_surah_at_takwir.md)
+   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/81_surah_at_takwir.md)
 
 * [082. Surah Al-Infitaar (The Splitting Asunder)](https://quranwbw.com/82) -- 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/82_surah_al_Infitaar.md)
