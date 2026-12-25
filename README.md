@@ -312,7 +312,7 @@
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/83_surah_al_mutaffifin.md)
 
 * [084. Surah Al-Inshiqaq (The Splitting Asunder)](https://quranwbw.com/84) -- 2026
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/84_surah%20_al_Inshiqaq.md)
+    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/84_surah_al_Inshiqaq.md)
 
 * [085. Surah Al-Burooj (The Constellations)](https://quranwbw.com/85) -- Dec 25, 2026
   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/85_surah_al_burooj.md)
@@ -395,9 +395,6 @@
 
 * [110. Surah Al-Nasar (The Divine Support)](https://quranwbw.com/110) -- Dec 09, 2026 (Ay -)
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/110_surah_an_nasr.md)
-
-
-
 
 
 
