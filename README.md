@@ -324,7 +324,7 @@
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/87_suraha_al_alaa.md)
 
 * [088. Surah Al-Ghaashiyah (The Overwhelming)](https://quranwbw.com/88) -- 2026
-    * TODO
+    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/88_surah_al_ghaashiyah.md)
 
 * [089. Surah Al-Fajr (The Dawn)](https://quranwbw.com/89) -- Dec 13, 2026
     * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/89_surah_al_fajr.md)
