@@ -21,6 +21,9 @@
 * __Surah Al-Buruj 85/14__: [وَهُوَ ٱلْغَفُورُ ٱلْوَدُودُ](https://quran.com/85/14)
 * __Surah Al-Buruj 85/15__: [ذُو ٱلْعَرْشِ ٱلْمَجِيدُ](https://quran.com/85/15)
 * __Surah Al-Buruj 85/16__: [فَعَّالٌ لِّمَا يُرِيدُ](https://quran.com/85/16)
+
+***
+
 * __Surah Al-Buruj 85/17__: [هَلْ أَتَىٰكَ حَدِيثُ ٱلْجُنُودِ](https://quran.com/85/17)
 * __Surah Al-Buruj 85/18__: [فِرْعَوْنَ وَثَمُودَ](https://quran.com/85/18)
 * __Surah Al-Buruj 85/19__: [بَلِ ٱلَّذِينَ كَفَرُوا۟ فِى تَكْذِيبٍ](https://quran.com/85/19)
