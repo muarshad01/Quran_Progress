@@ -9,17 +9,28 @@
 
 ***
 
-* __Surah At-Takwir 81/1__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/2__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/3__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/4__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/5__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/6__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/7__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/8__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/8__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/10__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/11__: [](https://quran.com/81/1)
+* __Surah At-Takwir 81/1__: [إِذَا ٱلشَّمْسُ ...كُوِّرَتْ](https://quran.com/81/1)
+  * When the sun is put out,
+* __Surah At-Takwir 81/2__: [وَإِذَا ٱلنُّجُومُ... ٱنكَدَرَتْ](https://quran.com/81/1)
+  * and when the stars fall down,
+* __Surah At-Takwir 81/3__: [وَإِذَا ٱلْجِبَالُ ...سُيِّرَتْ](https://quran.com/81/1)
+  * and when the mountains are blown away,
+* __Surah At-Takwir 81/4__: [وَإِذَا ٱلْعِشَارُ عُطِّلَتْ](https://quran.com/81/1)
+  * and when pregnant camels are left untended,
+* __Surah At-Takwir 81/5__: [وَإِذَا ٱلْوُحُوشُ... حُشِرَتْ](https://quran.com/81/1)
+  * and when wild beasts are gathered together,
+* __Surah At-Takwir 81/6__: [وَإِذَا ٱلْبِحَارُ... سُجِّرَتْ](https://quran.com/81/1)
+  * and when the seas are set on fire,
+* __Surah At-Takwir 81/7__: [وَإِذَا ٱلنُّفُوسُ زُوِّجَتْ](https://quran.com/81/1)
+  * and when the souls ˹and their bodies˺ are paired ˹once more˺,
+* __Surah At-Takwir 81/8__: [وَإِذَا ٱلْمَوْءُۥدَةُ سُئِلَتْ](https://quran.com/81/1)
+  * and when baby girls, buried alive, are asked
+* __Surah At-Takwir 81/8__: [بِأَىِّ ذَنۢبٍ قُتِلَتْ](https://quran.com/81/1)
+  * for what crime they were put to death,
+* __Surah At-Takwir 81/10__: [وَإِذَا ٱلصُّحُفُ نُشِرَتْ](https://quran.com/81/1)
+  * and when the records ˹of deeds˺ are laid open,
+* __Surah At-Takwir 81/11__: [وَإِذَا ٱلسَّمَآءُ... كُشِطَتْ](https://quran.com/81/1)
+  * and when the sky is stripped away,
 * __Surah At-Takwir 81/12__: [](https://quran.com/81/1)
 * __Surah At-Takwir 81/13__: [](https://quran.com/81/1)
 * __Surah At-Takwir 81/14__: [](https://quran.com/81/1)
