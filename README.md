@@ -272,8 +272,10 @@
 ***
 
 ### Chapter 29 [67 - 77]
-* [67. Surah Al-Mulk (The Control)](https://quranwbw.com/67) -- June 2026
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/67_surah_al_mulk.md)
+
+|||||
+|---|---|---|---|
+| [67. Surah Al-Mulk (The Control)](https://quranwbw.com/67) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/67_surah_al_mulk.md) | June 2026 ||
 * [68. Surah Al Qalam (The Pen)](https://quranwbw.com/68) -- July 2024
    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/68_surah_al_qalam.md)
 * [69. Surah Al-Haqqah (The Reality)](https://quran.com/69) -- July 2024
@@ -293,11 +295,6 @@
 #### Chapter 30 [78 - 114]
 * [Para 30 - Playlist](https://www.youtube.com/playlist?list=PLltWGYg21tg88UVDMIns5WpvcthgmI_1q)
 
-
-
-
-
-***
 
 | Surah | Notes | Date | Status |
 |---|---|---|---|
