@@ -1,3 +1,7 @@
+#### [Meezan Kia hai? (42/17) - Fehm ul Quran - Allama Talib Jauhari](https://www.youtube.com/watch?v=fceG-4k_VaQ) 
+
+***
+
 * [42/8 - He admits whom He wills to His Mercy. And the Zalimun (polytheists and wrong-doers, etc.) will have neither a Wali (protector) nor a helper](https://quranwbw.com/42#8)
 
 * [42/10 - And say O Muhammad SAW to these polytheists:) Such is Allah, my Lord in Whom I put my trust, and to Him I turn in all of my affairs and in repentance](https://quranwbw.com/42#10)
