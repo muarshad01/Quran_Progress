@@ -38,56 +38,61 @@
 
 ***
 
-* __Surah At-Takwir 81/4__: [وَإِذَا ٱلْعِشَارُ عُطِّلَتْ](https://quran.com/81/1)
+* __Surah At-Takwir 81/4__: [وَإِذَا ٱلْعِشَارُ عُطِّلَتْ](https://quran.com/81/4)
   * and when pregnant camels are left untended,
   * The word عُطِّلَتْ (ʿuṭṭilat) means "are left untended," "are abandoned," or "are neglected.
 
 ***
 
-* __Surah At-Takwir 81/5__: [وَإِذَا ٱلْوُحُوشُ... حُشِرَتْ](https://quran.com/81/1)
+* __Surah At-Takwir 81/5__: [وَإِذَا ٱلْوُحُوشُ... حُشِرَتْ](https://quran.com/81/5)
   * and when wild beasts are gathered together,
 
 ***
 
-* __Surah At-Takwir 81/6__: [وَإِذَا ٱلْبِحَارُ... سُجِّرَتْ](https://quran.com/81/1)
+* __Surah At-Takwir 81/6__: [وَإِذَا ٱلْبِحَارُ... سُجِّرَتْ](https://quran.com/81/6)
   * and when the seas are set on fire,
 
 ***
 ***
 
 #### Ayats (7-14): Yawm al-Qiyamah - Stage-2
-* __Surah At-Takwir 81/7__: [وَإِذَا ٱلنُّفُوسُ زُوِّجَتْ](https://quran.com/81/1)
+* __Surah At-Takwir 81/7__: [وَإِذَا ٱلنُّفُوسُ زُوِّجَتْ](https://quran.com/81/7)
   * and when the souls ˹and their bodies˺ are paired ˹once more˺,
 
 ***
 
-* __Surah At-Takwir 81/8__: [وَإِذَا ٱلْمَوْءُۥدَةُ سُئِلَتْ](https://quran.com/81/1)
+* __Surah At-Takwir 81/8__: [وَإِذَا ٱلْمَوْءُۥدَةُ سُئِلَتْ](https://quran.com/81/8)
   * and when baby girls, buried alive, are asked
 * __Surah At-Takwir 81/8__: [بِأَىِّ ذَنۢبٍ قُتِلَتْ](https://quran.com/81/1)
   * for what crime they were put to death,
 
 ***
 
-* __Surah At-Takwir 81/10__: [وَإِذَا ٱلصُّحُفُ نُشِرَتْ](https://quran.com/81/1)
+* __Surah At-Takwir 81/10__: [وَإِذَا ٱلصُّحُفُ نُشِرَتْ](https://quran.com/81/9)
   * and when the records ˹of deeds˺ are laid open,
-* __Surah At-Takwir 81/11__: [وَإِذَا ٱلسَّمَآءُ... كُشِطَتْ](https://quran.com/81/1)
+* __Surah At-Takwir 81/11__: [وَإِذَا ٱلسَّمَآءُ... كُشِطَتْ](https://quran.com/81/12)
   * and when the sky is stripped away,
   * Kushiṭat (كُشِطَتْ ) means "is stripped away," "is peeled off," or "is removed forcefully". 
-* __Surah At-Takwir 81/12__: [وَإِذَا ٱلْجَحِيمُ سُعِّرَتْ](https://quran.com/81/1)
+* __Surah At-Takwir 81/12__: [وَإِذَا ٱلْجَحِيمُ سُعِّرَتْ](https://quran.com/81/12)
   * and when the Hellfire is fiercely flared up,
   * __Surah Al-Qamar 54/47__: [إِنَّ ٱلْمُجْرِمِينَ فِى ضَلَـٰلٍ وَسُعُرٍ](https://quran.com/al-qamar/47)
   * [Root - س ع ر](https://corpus.quran.com/qurandictionary.jsp?q=sEr)
-* __Surah At-Takwir 81/13__: [وَإِذَا ٱلْجَنَّةُ أُزْلِفَتْ](https://quran.com/81/1)
+* __Surah At-Takwir 81/13__: [وَإِذَا ٱلْجَنَّةُ أُزْلِفَتْ](https://quran.com/81/13)
   * and when Paradise is brought near—
-* __Surah At-Takwir 81/14__: [عَلِمَتْ نَفْسٌ مَّآ أَحْضَرَتْ ](https://quran.com/81/1)
+* __Surah At-Takwir 81/14__: [عَلِمَتْ نَفْسٌ مَّآ أَحْضَرَتْ ](https://quran.com/81/14)
   * ˹on that Day˺ each soul will know what ˹deeds˺ it has brought along.
 
 ***
 
-* __Surah At-Takwir 81/15__: [فَلَآ أُقْسِمُ... بِٱلْخُنَّسِ](https://quran.com/81/1)
+* __Surah At-Takwir 81/15__: [فَلَآ أُقْسِمُ... بِٱلْخُنَّسِ](https://quran.com/81/15)
   * I do swear by the receding stars
-* __Surah At-Takwir 81/16__: [ٱلْجَوَارِ ٱلْكُنَّسِ](https://quran.com/81/1)
+* __Surah At-Takwir 81/16__: [ٱلْجَوَارِ ٱلْكُنَّسِ](https://quran.com/81/16)
   * which travel and hide,
+  * In the Quran, ٱلْجَوَارِ (al-jawāri) generally means "the running/moving ones"—most famously referring to celestial bodies (stars/planets) moving swiftly along their courses, and in related Quranic usage of the plural form (jawārin), ships sailing across the sea
+  * __Surah Ash-Shura 42/32__: [وَمِنْ آيَاتِهِ الْجَوَارِ... فِي الْبَحْرِ كَالْأَعْلَامِ]()
+  * __Surah Ar-Rahman 55/24__: [وَلَهُ الْجَوَارِ الْمُنشَآتُ ...فِي الْبَحْرِ كَالْأَعْلَامِ]()
+  * Al-kunnas (ٱلْكُنَّسِ) means "those that hide, withdraw, or disappear"
+  * Don't confuse with: ٱلْخُنَّسِ (al-khunnas, root خ ن س) in 81:15, which means "those that recede/draw back," or ٱلْخَنَّاسِ (al-khannas) in Surah An-Nas (114:4).
 
 ***
 
