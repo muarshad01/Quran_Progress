@@ -5,7 +5,11 @@
 
 ***
 
-#### [Dying Star by Sahil Adeem | Abdullah bin Abbas RA Explained this 1400y ago | #SahilAdeem](https://www.youtube.com/watch?v=RUESuf5kVQc)
+#### [Dying Star by Sahil Adeem | Abdullah bin Abbas RA Explained this 1400y ago | Sahil Adeem](https://www.youtube.com/watch?v=RUESuf5kVQc)
+* Black Hole
+* Supernova
+* Pulsar (Neutron star)
+* Death of a star
 
 ***
 
