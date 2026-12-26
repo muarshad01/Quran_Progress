@@ -223,15 +223,13 @@
 ***
 
 ### Chapter 26 [44 - 50] -- August 10, 2024
-* [46. Surah Al-Ahqaf (The Sand Dunes)](https://quranwbw.com/46) -- August 2024
-* [47. Surah Muhammad](https://quranwbw.com/47) -- August 2026
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/47_surah_muhammad.md)
-* [48. Surah Fath](https://quranwbw.com/48) -- August 2026
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/48_surah_fath.md)
-* [49. Surah Al-Hujuraat (The Inner Apartment)](https://quranwbw.com/49) -- August 2024
-  * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/49_surah_al_hujuraat.md)
-* [50. Surah Qaaf](https://quranwbw.com/50) -- August 2024
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/50_surah_qaaf.md)
+| Surah	| Notes	| Date | Status |
+|---|---|---|---|
+| [46. Surah Al-Ahqaf (The Sand Dunes)](https://quranwbw.com/46) | | August 2024 ||
+| [47. Surah Muhammad](https://quranwbw.com/47) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/47_surah_muhammad.md) | August 2026 || 
+| [48. Surah Fath](https://quranwbw.com/48) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/48_surah_fath.md) | August 2026 ||
+| [49. Surah Al-Hujuraat (The Inner Apartment)](https://quranwbw.com/49) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/49_surah_al_hujuraat.md) | August 2024 ||
+| [50. Surah Qaaf](https://quranwbw.com/50) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/50_surah_qaaf.md) |August 2024 ||
 
 ***
 
