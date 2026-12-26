@@ -1,6 +1,6 @@
 #!/bin/bash
 
-git clear
+clear
 
 git pull
 git add .
