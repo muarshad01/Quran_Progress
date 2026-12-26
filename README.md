@@ -225,11 +225,11 @@
 ### Chapter 26 [44 - 50] -- August 10, 2024
 | Surah	| Notes	| Date | Status |
 |---|---|---|---|
-| [46. Surah Al-Ahqaf (The Sand Dunes)](https://quranwbw.com/46) | | August 2024 ||
-| [47. Surah Muhammad](https://quranwbw.com/47) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/47_surah_muhammad.md) | August 2026 || 
-| [48. Surah Fath](https://quranwbw.com/48) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/48_surah_fath.md) | August 2026 ||
-| [49. Surah Al-Hujuraat (The Inner Apartment)](https://quranwbw.com/49) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/49_surah_al_hujuraat.md) | August 2024 ||
-| [50. Surah Qaaf](https://quranwbw.com/50) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/50_surah_qaaf.md) |August 2024 ||
+| [46. Surah Al-Ahqaf (The Sand Dunes)](https://quranwbw.com/46) | | August 2024 |(--; --; --)|
+| [47. Surah Muhammad](https://quranwbw.com/47) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/47_surah_muhammad.md) | August 2026 |(--; --; --)| 
+| [48. Surah Fath](https://quranwbw.com/48) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/48_surah_fath.md) | August 2026 |(--; --; --)|
+| [49. Surah Al-Hujuraat (The Inner Apartment)](https://quranwbw.com/49) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/49_surah_al_hujuraat.md) | August 2024 |(--; --; --)|
+| [50. Surah Qaaf](https://quranwbw.com/50) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/26/50_surah_qaaf.md) |August 2024 |(--; --; --)|
 
 ***
 
@@ -269,7 +269,7 @@
 | [69. Surah Al-Haqqah (The Reality)](https://quran.com/69)  | [Notes]()        | July 2024 |(--; --; --)|
 | [70. Surah Al Ma'arij (The Stairways to Heavens)](https://quranwbw.com/70) | [Notes] () | July 2024 |(--; --; --)|
 | [71. Surah Nuh (Noah)](https://quran.com/71) | [Notes]() | July 2024 |(--; --; --)|
-| [72. Surah Jinn (The Jinn)](https://quran.com/72) | [Notes]() | July 2024 |(--; --; --)|
+| [72. Surah Jinn (The Jinn)](https://quran.com/72) | [Notes]() | July 2024 | (--; --; --) |
 | [73. Surah Al-Muzzammil (The Wrapped Up)](https://quranwbw.com/73) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/73_surah_muzzamil.md) | July 2026 |(--; --; --)|
 | [74. Surat al-Muddaththir (The Cloaked One)]() | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/74_surat_al_muddathir.md)||(--; --; --)|
 | [75. Surat al-Qiyamah (The Day of Judgement)]() | [Notes] () | | (--; --; --)|
