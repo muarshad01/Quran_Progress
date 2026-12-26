@@ -4,7 +4,7 @@
 
 ***
 
-#### [Dying Star by | Sahil Adeem ](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/miscellaneous/stars.md)
+#### [Stars](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/miscellaneous/stars.md)
 
 ***
 
