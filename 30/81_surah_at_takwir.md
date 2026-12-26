@@ -97,34 +97,37 @@
 ***
 ***
 
-* __Surah At-Takwir 81/17__: [وَٱلَّيْلِ إِذَا عَسْعَسَ](https://quran.com/81/1)
+* __Surah At-Takwir 81/17__: [وَٱلَّيْلِ إِذَا عَسْعَسَ](https://quran.com/81/17)
   * and the night as it falls
-* __Surah At-Takwir 81/18__: [وَٱلصُّبْحِ إِذَا تَنَفَّسَ](https://quran.com/81/1)
+* __Surah At-Takwir 81/18__: [وَٱلصُّبْحِ إِذَا تَنَفَّسَ](https://quran.com/81/18)
   * and the day as it breaks!
 
 ***
 
-* __Surah At-Takwir 81/19__: [إِنَّهُۥ لَقَوْلُ رَسُولٍ كَرِيمٍ](https://quran.com/81/1)
+#### Risalat
+
+* __Surah At-Takwir 81/19__: [إِنَّهُۥ لَقَوْلُ رَسُولٍ كَرِيمٍ](https://quran.com/81/19)
   * Indeed, this ˹Quran˺ is the Word of ˹Allah delivered by Gabriel,˺ a noble messenger-angel,
-* __Surah At-Takwir 81/20__: [ذِى قُوَّةٍ عِندَ ذِى ٱلْعَرْشِ مَكِينٍ](https://quran.com/81/1)
+* __Surah At-Takwir 81/20__: [ذِى قُوَّةٍ... عِندَ ذِى ٱلْعَرْشِ مَكِينٍ](https://quran.com/81/20)
   * full of power, held in honour by the Lord of the Throne,
-* __Surah At-Takwir 81/21__: [مُّطَاعٍ ثَمَّ أَمِينٍ](https://quran.com/81/1)
+* __Surah At-Takwir 81/21__: [مُّطَاعٍ... ثَمَّ أَمِينٍ](https://quran.com/81/21)
   * obeyed there ˹in heaven˺, and trustworthy.
-* __Surah At-Takwir 81/22__: [وَمَا صَاحِبُكُم بِمَجْنُونٍ](https://quran.com/81/1)
+* __Surah At-Takwir 81/22__: [وَمَا صَاحِبُكُم بِمَجْنُونٍ](https://quran.com/81/22)
   * And your fellow man is not insane.
-* __Surah At-Takwir 81/23__: [وَلَقَدْ رَءَاهُ بِٱلْأُفُقِ ٱلْمُبِينِ](https://quran.com/81/1)
+* __Surah At-Takwir 81/23__: [وَلَقَدْ رَءَاهُ بِٱلْأُفُقِ ٱلْمُبِينِ](https://quran.com/81/23)
   * And he did see that ˹angel˺ on the clear horizon,
-* __Surah At-Takwir 81/24__: [وَمَا هُوَ عَلَى ٱلْغَيْبِ بِضَنِينٍ](https://quran.com/81/1)
+* __Surah At-Takwir 81/24__: [وَمَا هُوَ عَلَى ٱلْغَيْبِ بِضَنِينٍ](https://quran.com/81/24)
   * and he does not withhold ˹what is revealed to him of˺ the unseen.
-* __Surah At-Takwir 81/25__: [وَمَا هُوَ بِقَوْلِ شَيْطَـٰنٍ رَّجِيمٍ](https://quran.com/81/1)
+  * In the Quran, the word you're looking for is بِضَنِينٍ (bi-ḍanīn), meaning "stingy," "miserly," or "withholding"—specifically in the sense of someone who refuses to share something precious
+* __Surah At-Takwir 81/25__: [وَمَا هُوَ بِقَوْلِ شَيْطَـٰنٍ رَّجِيمٍ](https://quran.com/81/25)
   * And this ˹Quran˺ is not the word of an outcast devil.
-* __Surah At-Takwir 81/26__: [فَأَيْنَ تَذْهَبُونَ](https://quran.com/81/1)
+* __Surah At-Takwir 81/26__: [فَأَيْنَ تَذْهَبُونَ](https://quran.com/81/26)
   * So what ˹other˺ path would you take?
-* __Surah At-Takwir 81/27__: [إِنْ هُوَ إِلَّا ذِكْرٌ لِّلْعَـٰلَمِينَ](https://quran.com/81/1)
+* __Surah At-Takwir 81/27__: [إِنْ هُوَ إِلَّا ذِكْرٌ لِّلْعَـٰلَمِينَ](https://quran.com/81/27)
   * Surely this ˹Quran˺ is only a reminder to the whole world—
-* __Surah At-Takwir 81/28__: [لِمَن شَآءَ مِنكُمْ أَن يَسْتَقِيمَ](https://quran.com/81/1)
+* __Surah At-Takwir 81/28__: [لِمَن شَآءَ مِنكُمْ أَن يَسْتَقِيمَ](https://quran.com/81/28)
   * to whoever of you wills to take the Straight Way.
-* __Surah At-Takwir 81/29__: [وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّ ٱلْعَـٰلَمِينَ](https://quran.com/81/1)
+* __Surah At-Takwir 81/29__: [وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّ ٱلْعَـٰلَمِينَ](https://quran.com/81/29)
   * But you cannot will ˹to do so˺, except by the Will of Allah, the Lord of all worlds.
 
 ***
