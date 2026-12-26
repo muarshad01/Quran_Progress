@@ -56,14 +56,23 @@
   * and when Paradise is brought near—
 * __Surah At-Takwir 81/14__: [عَلِمَتْ نَفْسٌ مَّآ أَحْضَرَتْ ](https://quran.com/81/1)
   * ˹on that Day˺ each soul will know what ˹deeds˺ it has brought along.
+
+***
+
 * __Surah At-Takwir 81/15__: [فَلَآ أُقْسِمُ... بِٱلْخُنَّسِ](https://quran.com/81/1)
   * I do swear by the receding stars
 * __Surah At-Takwir 81/16__: [ٱلْجَوَارِ ٱلْكُنَّسِ](https://quran.com/81/1)
   * which travel and hide,
+
+***
+
 * __Surah At-Takwir 81/17__: [وَٱلَّيْلِ إِذَا عَسْعَسَ](https://quran.com/81/1)
   * and the night as it falls
 * __Surah At-Takwir 81/18__: [وَٱلصُّبْحِ إِذَا تَنَفَّسَ](https://quran.com/81/1)
   * and the day as it breaks!
+
+***
+
 * __Surah At-Takwir 81/19__: [إِنَّهُۥ لَقَوْلُ رَسُولٍ كَرِيمٍ](https://quran.com/81/1)
   * Indeed, this ˹Quran˺ is the Word of ˹Allah delivered by Gabriel,˺ a noble messenger-angel,
 * __Surah At-Takwir 81/20__: [ذِى قُوَّةٍ عِندَ ذِى ٱلْعَرْشِ مَكِينٍ](https://quran.com/81/1)
@@ -86,4 +95,5 @@
   * to whoever of you wills to take the Straight Way.
 * __Surah At-Takwir 81/29__: [وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّ ٱلْعَـٰلَمِينَ](https://quran.com/81/1)
   * But you cannot will ˹to do so˺, except by the Will of Allah, the Lord of all worlds.
+
 ***
