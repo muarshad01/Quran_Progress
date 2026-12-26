@@ -4,7 +4,9 @@
 
 ***
 
-#### [Stars](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/miscellaneous/stars.md)
+#### [Stars | Sahid Adeem](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/miscellaneous/stars.md)
+* __Surah At-Takwir 81/1__: [إِذَا ٱلشَّمْسُ ...كُوِّرَتْ](https://quran.com/81/1)
+  * When the sun is put out,
 
 ***
 
