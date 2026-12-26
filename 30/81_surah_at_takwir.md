@@ -95,6 +95,7 @@
   * Don't confuse with: ٱلْخُنَّسِ (al-khunnas, root خ ن س) in 81:15, which means "those that recede/draw back," or ٱلْخَنَّاسِ (al-khannas) in Surah An-Nas (114:4).
 
 ***
+***
 
 * __Surah At-Takwir 81/17__: [وَٱلَّيْلِ إِذَا عَسْعَسَ](https://quran.com/81/1)
   * and the night as it falls
