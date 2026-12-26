@@ -304,7 +304,7 @@
 | [078. Surah An-Naba (The News)](https://quranwbw.com/78) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/78_surah_an_naba.md) | 2026 |(--; --; --)|
 | [079. Surah An-Naziat (Those who pull out)](https://quranwbw.com/79) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/79_surah_an_naziat.md) | 2026 |(--; --; --)|
 | [080. Surah Abasa (He Frowned)](https://quranwbw.com/80) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/80_surah_abasa.md) |2026 |(--; --; --)|
-| [081. Surah At-Takwir (The Over Throwing)](https://quranwbw.com/81) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/81_surah_at_takwir.md) | 2026 |(--; --; --)|
+| [081. Surah At-Takwir (The Overthrowing)](https://quranwbw.com/81) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/81_surah_at_takwir.md) | 2026 |(--; --; --)|
 | [082. Surah Al-Infitaar (The Cleaving)](https://quranwbw.com/82) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/82_surah_al_Infitaar.md) | 2026 |(--; --; --)|
 | [083. Surah Al-Mutaffifin (Defrauding)](https://quranwbw.com/83) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/83_surah_al_mutaffifin.md) | 2026 |(--; --; --)|
 | [084. Surah Al-Inshiqaq (The Splitting Open)](https://quranwbw.com/84) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/84_surah_al_Inshiqaq.md) | 2026 |(--; --; --)|
