@@ -40,11 +40,19 @@
 
 * __Surah At-Takwir 81/4__: [وَإِذَا ٱلْعِشَارُ عُطِّلَتْ](https://quran.com/81/1)
   * and when pregnant camels are left untended,
+  * The word عُطِّلَتْ (ʿuṭṭilat) means "are left untended," "are abandoned," or "are neglected.
+
+***
+
 * __Surah At-Takwir 81/5__: [وَإِذَا ٱلْوُحُوشُ... حُشِرَتْ](https://quran.com/81/1)
   * and when wild beasts are gathered together,
+
+***
+
 * __Surah At-Takwir 81/6__: [وَإِذَا ٱلْبِحَارُ... سُجِّرَتْ](https://quran.com/81/1)
   * and when the seas are set on fire,
 
+***
 ***
 
 #### Ayats (7-14): Yawm al-Qiyamah - Stage-2
