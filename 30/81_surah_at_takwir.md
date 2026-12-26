@@ -8,6 +8,9 @@
 * __Surah At-Takwir 81/1__: [إِذَا ٱلشَّمْسُ ...كُوِّرَتْ](https://quran.com/81/1)
   * When the sun is put out
 
+***
+
+#### [081 At-Takwir Complete Tafheem-ul-Quran | Tafseer Maulana Maududi](https://www.youtube.com/watch?v=AeLUOzhfJIU)
 
 ***
 
