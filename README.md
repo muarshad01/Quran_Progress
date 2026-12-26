@@ -274,17 +274,17 @@
 ### Chapter 29 [67 - 77]
 | Surah	| Notes	| Date | Status |
 |---|---|---|---|
-| [67. Surah Al-Mulk (The Control)](https://quranwbw.com/67) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/67_surah_al_mulk.md) | June 2026 ||
-| [68. Surah Al Qalam (The Pen)](https://quranwbw.com/68) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/68_surah_al_qalam.md) | July 2024 ||
-| [69. Surah Al-Haqqah (The Reality)](https://quran.com/69) || July 2024 ||
+| [67. Surah Al-Mulk (The Control)](https://quranwbw.com/67) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/67_surah_al_mulk.md) | June 2026 |(--; --; --)|
+| [68. Surah Al Qalam (The Pen)](https://quranwbw.com/68) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/68_surah_al_qalam.md) | July 2024 |(--; --; --)|
+| [69. Surah Al-Haqqah (The Reality)](https://quran.com/69) || July 2024 |(--; --; --)|
 | [70. Surah Al Ma'arij (The Stairways to Heavens)](https://quranwbw.com/70) | | July 2024 |
-| [71. Surah Nuh (Noah)](https://quran.com/71) | | July 2024 ||
-| [72. Surah Jinn (The Jinn)](https://quran.com/72) | | July 2024 ||
-| [73. Surah Al-Muzzammil (The Wrapped Up)](https://quranwbw.com/73) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/73_surah_muzzamil.md) | July 2026 ||
-| [74. Surat al-Muddaththir (The Cloaked One)]() | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/74_surat_al_muddathir.md)|||
-| [75. Surat al-Qiyamah (The Day of Judgement)]() ||||
-| [76. Surah Al-Insaan (Man)](https://quranwbw.com/76) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/76_surah_al_Insaan.md) | July 2026 ||
-| [77. Surat al-Mursalat (The Winds)](https://quran.com/77) || July 2024 ||
+| [71. Surah Nuh (Noah)](https://quran.com/71) | | July 2024 |(--; --; --)|
+| [72. Surah Jinn (The Jinn)](https://quran.com/72) | | July 2024 |(--; --; --)|
+| [73. Surah Al-Muzzammil (The Wrapped Up)](https://quranwbw.com/73) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/73_surah_muzzamil.md) | July 2026 |(--; --; --)|
+| [74. Surat al-Muddaththir (The Cloaked One)]() | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/74_surat_al_muddathir.md)||(--; --; --)|
+| [75. Surat al-Qiyamah (The Day of Judgement)]() |||(--; --; --)|
+| [76. Surah Al-Insaan (Man)](https://quranwbw.com/76) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/76_surah_al_Insaan.md) | July 2026 |(--; --; --)|
+| [77. Surat al-Mursalat (The Winds)](https://quran.com/77) || July 2024 |(--; --; --)|
 
 ***
 
@@ -303,7 +303,7 @@
 | [084. Surah Al-Inshiqaq (The Splitting Open)](https://quranwbw.com/84) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/84_surah_al_Inshiqaq.md) | 2026 |(--; --; --)|
 | [085. Surah Al-Burooj (The Constellations)](https://quranwbw.com/85) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/85_surah_al_burooj.md) | Dec 25, 2026 |(--; --; --)|
 | [086. Surah At-Tariq (The Night Comer)](https://quranwbw.com/86) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/86_surah_at_tariq.md) | Dec 25, 2026 |(--; --; --)|
-| [087. Surah Al-Alaa (The Most High)](https://quranwbw.com/87) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/87_suraha_al_alaa.md) | Dec 19, 2026 |(--; --; --)|
+| [087. Surah Al-Alaa (The Most High)](https://quranwbw.com/87) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/87_suraha_al_alaa.md) | Dec 19, 2026 | (--; --; --) |
 | [088. Surah Al-Ghaashiyah (The Overwhelming)](https://quranwbw.com/88) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/88_surah_al_ghaashiyah.md) | Dec 25, 2026 |(--; --; --)|
 | [089. Surah Al-Fajr (The Dawn)](https://quranwbw.com/89)  | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/89_surah_al_fajr.md) | Dec 13, 2026 |(--; --; --)|
 | [090. Surah Al-Balad](https://quranwbw.com/90) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/90_surah_al_balad.md) | Dec 20, 2026 |(--; --; --)|
