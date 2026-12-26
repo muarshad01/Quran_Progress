@@ -16,11 +16,15 @@
   * Kuwwirat (كُوِّرَتْ) means "is wrapped up," "wound round," or "folded up."
   * __Surah Az-Zumar 39/5 (يُكَوِّرُ ٱلَّيْلَ عَلَى ٱلنَّهَارِ وَيُكَوِّرُ ٱلنَّهَارَ عَلَى ٱلَّيْلِ)__: [خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ بِٱلْحَقِّ ۖ... يُكَوِّرُ ٱلَّيْلَ عَلَى ٱلنَّهَارِ وَيُكَوِّرُ ٱلنَّهَارَ عَلَى ٱلَّيْلِ ۖ ...وَسَخَّرَ ٱلشَّمْسَ وَٱلْقَمَرَ ۖ كُلٌّ يَجْرِى لِأَجَلٍ مُّسَمًّى ۗ أَلَا هُوَ ٱلْعَزِيزُ ٱلْغَفَّـٰرُ ٥](https://quran.com/az-zumar/5)
 
-* __Surah At-Takwir 81/2__: [وَإِذَا ٱلنُّجُومُ... ٱنكَدَرَتْ](https://quran.com/81/1)
+***
+
+* __Surah At-Takwir 81/2__: [وَإِذَا ٱلنُّجُومُ... ٱنكَدَرَتْ](https://quran.com/81/2)
   * and when the stars fall-down
   * Inkadarat (ٱنكَدَرَتْ) means "they fell, losing their luster" or "they scattered and dimmed".
 
-* __Surah At-Takwir 81/3__: [وَإِذَا ٱلْجِبَالُ ...سُيِّرَتْ](https://quran.com/81/1)
+***
+
+* __Surah At-Takwir 81/3__: [وَإِذَا ٱلْجِبَالُ ...سُيِّرَتْ](https://quran.com/81/3)
   * and when the mountains are blown away,
   * Suyyirat (سُيِّرَتْ) means "were moved away," "were set in motion," or "could be moved"
   * __Surah An-Naba 78/20__: [وَسُيِّرَتِ الْجِبَالُ فَكَانَتْ سَرَابًا](https://quran.com/an-naba/20)
