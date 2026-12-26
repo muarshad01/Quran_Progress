@@ -6,16 +6,29 @@
 
 #### [Stars | Sahid Adeem](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/miscellaneous/stars.md)
 * __Surah At-Takwir 81/1__: [إِذَا ٱلشَّمْسُ ...كُوِّرَتْ](https://quran.com/81/1)
-  * When the sun is put out,
+  * When the sun is put out
+
 
 ***
 
 * __Surah At-Takwir 81/1__: [إِذَا ٱلشَّمْسُ ...كُوِّرَتْ](https://quran.com/81/1)
-  * When the sun is put out,
+  * When the sun is put-out
+  * Kuwwirat (كُوِّرَتْ) means "is wrapped up," "wound round," or "folded up."
+  * __Surah Az-Zumar 39/5 (يُكَوِّرُ ٱلَّيْلَ عَلَى ٱلنَّهَارِ وَيُكَوِّرُ ٱلنَّهَارَ عَلَى ٱلَّيْلِ)__: [خَلَقَ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضَ بِٱلْحَقِّ ۖ... يُكَوِّرُ ٱلَّيْلَ عَلَى ٱلنَّهَارِ وَيُكَوِّرُ ٱلنَّهَارَ عَلَى ٱلَّيْلِ ۖ ...وَسَخَّرَ ٱلشَّمْسَ وَٱلْقَمَرَ ۖ كُلٌّ يَجْرِى لِأَجَلٍ مُّسَمًّى ۗ أَلَا هُوَ ٱلْعَزِيزُ ٱلْغَفَّـٰرُ ٥](https://quran.com/az-zumar/5)
+
 * __Surah At-Takwir 81/2__: [وَإِذَا ٱلنُّجُومُ... ٱنكَدَرَتْ](https://quran.com/81/1)
-  * and when the stars fall down,
+  * and when the stars fall-down
+  * Inkadarat (ٱنكَدَرَتْ) means "they fell, losing their luster" or "they scattered and dimmed".
+
 * __Surah At-Takwir 81/3__: [وَإِذَا ٱلْجِبَالُ ...سُيِّرَتْ](https://quran.com/81/1)
   * and when the mountains are blown away,
+  * Suyyirat (سُيِّرَتْ) means "were moved away," "were set in motion," or "could be moved"
+  * __Surah An-Naba 78/20__: [وَسُيِّرَتِ الْجِبَالُ فَكَانَتْ سَرَابًا](https://quran.com/an-naba/20)
+  * — "And the mountains are set in motion and become a mirage." (Note: The final sukūn on تْ changes to a kasra تِ to connect smoothly with the following alif).
+* __Surah Ar-Rad 13/31__: [...وَلَوْ أَنَّ قُرْآنًا سُيِّرَتْ بِهِ الْجِبَالُ](https://quran.com/ar-rad/31)
+
+***
+
 * __Surah At-Takwir 81/4__: [وَإِذَا ٱلْعِشَارُ عُطِّلَتْ](https://quran.com/81/1)
   * and when pregnant camels are left untended,
 * __Surah At-Takwir 81/5__: [وَإِذَا ٱلْوُحُوشُ... حُشِرَتْ](https://quran.com/81/1)
