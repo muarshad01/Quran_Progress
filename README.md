@@ -235,7 +235,7 @@
 ### Chapter 27 [51 - 58]
 | Surah	| Notes	| Date | Status |
 |---|---|---|---|
-| [51. Surah Dhaariyat (The Winnowing Winds)](https://quranwbw.com/51) | [Why Jinn and Insaan were created](https://quran.com/51/56) | July 2024 |(--; --; --)|
+| [51. Surah Dhaariyat (The Winnowing Winds)](https://quranwbw.com/51) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/51_surah_dhaariyat.md) | July 2024 |(--; --; --)|
 | [52. Surah At-Tur](https://quran.com/52) | | July 2024 |(--; --; --)|
 | [53. Surah Najam](https://quranwbw.com/53) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/53_surah_an_najam.md)| July 2024 |(--; --; --)|
 | [54. Surah Al-Qamar](https://quran.com/54) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/54_surah_al_qamar.md) | July 2024 |(--; --; --)|
