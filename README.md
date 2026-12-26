@@ -277,7 +277,7 @@
 | [67. Surah Al-Mulk (The Control)](https://quranwbw.com/67) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/67_surah_al_mulk.md) | June 2026 |(--; --; --)|
 | [68. Surah Al Qalam (The Pen)](https://quranwbw.com/68) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/68_surah_al_qalam.md) | July 2024 |(--; --; --)|
 | [69. Surah Al-Haqqah (The Reality)](https://quran.com/69) || July 2024 |(--; --; --)|
-| [70. Surah Al Ma'arij (The Stairways to Heavens)](https://quranwbw.com/70) | | July 2024 |
+| [70. Surah Al Ma'arij (The Stairways to Heavens)](https://quranwbw.com/70) | | July 2024 |(--; --; --)|
 | [71. Surah Nuh (Noah)](https://quran.com/71) | | July 2024 |(--; --; --)|
 | [72. Surah Jinn (The Jinn)](https://quran.com/72) | | July 2024 |(--; --; --)|
 | [73. Surah Al-Muzzammil (The Wrapped Up)](https://quranwbw.com/73) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/29/73_surah_muzzamil.md) | July 2026 |(--; --; --)|
