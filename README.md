@@ -185,11 +185,11 @@
 ***
 
 ### Chapter 22 [33 - 35] -- October 27, 2024
-* [33. Surah Al-Ahzaab](https://quranwbw.com/33)
-   * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/33_surah_al_ahzab.md)
-* [34. Surah Saba](https://quranwbw.com/34) -- June 2026
-  * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/34_surah_sabah.md)
-* [35. Surah Faatir](https://quranwbw.com/35)
+| Surah | Notes | Date | Status |
+|---|---|---|---|
+| [33. Surah Al-Ahzaab](https://quranwbw.com/33) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/33_surah_al_ahzab.md) |||
+| [34. Surah Saba](https://quranwbw.com/34) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/34_surah_sabah.md) | June 2026 ||
+| [35. Surah Faatir](https://quranwbw.com/35) ||||
   
 ***
 
