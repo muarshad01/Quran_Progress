@@ -301,43 +301,43 @@
 
 | Surah | Notes | Date | Status |
 |---|---|---|---|
-| [078. Surah An-Naba (The News)](https://quranwbw.com/78) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/78_surah_an_naba.md) | 2026 ||
-| [079. Surah An-Naziat (Those who pull out)](https://quranwbw.com/79) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/79_surah_an_naziat.md) | 2026 ||
-| [080. Surah Abasa (He Frowned)](https://quranwbw.com/80) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/80_surah_abasa.md) |2026 ||
-| [081. Surah At-Takwir (The OverThrowing)](https://quranwbw.com/81) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/81_surah_at_takwir.md) | 2026 ||
-| [082. Surah Al-Infitaar (The Splitting Asunder)](https://quranwbw.com/82) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/82_surah_al_Infitaar.md) | 2026 ||
-| [083. Surah Al-Mutaffifin (Defrauding)](https://quranwbw.com/83) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/83_surah_al_mutaffifin.md) | 2026 ||
-| [084. Surah Al-Inshiqaq (The Splitting Asunder)](https://quranwbw.com/84) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/84_surah_al_Inshiqaq.md) | 2026 ||
-| [085. Surah Al-Burooj (The Constellations)](https://quranwbw.com/85) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/85_surah_al_burooj.md) | Dec 25, 2026 ||
-| [086. Surah At-Tariq (The Night Comer)](https://quranwbw.com/86) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/86_surah_at_tariq.md) | Dec 25, 2026 ||
-| [087. Surah Al-Alaa (The Most High)](https://quranwbw.com/87) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/87_suraha_al_alaa.md) | Dec 19, 2026 ||
-| [088. Surah Al-Ghaashiyah (The Overwhelming)](https://quranwbw.com/88) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/88_surah_al_ghaashiyah.md) | Dec 25, 2026 ||
-| [089. Surah Al-Fajr (The Dawn)](https://quranwbw.com/89)  | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/89_surah_al_fajr.md) | Dec 13, 2026 ||
-| [090. Surah Al-Balad](https://quranwbw.com/90) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/90_surah_al_balad.md) | Dec 20, 2026 ||
-| [091. Surah Ash-Shams (The Sun)](https://quranwbw.com/91) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/91_surah_ash_shams.md) | Dec 24, 2026 ||
-| [092. Surah Al-Layl (The Night)](https://quranwbw.com/92) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/92_surah_al_Layl.md) | Dec 14, 2026 | |
-| [093. Surah Ad-Duha (The Morning Hours)](https://quranwbw.com/93) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/93_surah_ad_duha.md) | Dec 13, 2026 | (Ay -) |
-[094. Surah Ash-Sharh (The opening up)](https://quranwbw.com/94)  | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/94_surah_ash_sharh.md) | Dec 25, 2026 ||
-| [095. Surah At-Tin (The Fig)](https://quranwbw.com/95) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/95_surah_at_tin.md) | Dec 23, 2026 ||
-| [096. Surah Al-Alaq (The Clot)](https://quranwbw.com/96) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/96_surah_al_alaq.md) | Dec 24, 2026 ||
-| [097. Surah Al-Qadr (The Power; Night of Glory)](https://quranwbw.com/97) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/97_surah_al-qadar.md) | Dec 11, 2026 | (Ay -)|
-| [098. Surah Al-Bayyina (The Clear Proof)](https://quranwbw.com/98) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/98_surah_al-bayyina.md) | Dec 22, 2026 ||
-| [099. Surah Al-Zilzal (The Shaking)](https://quranwbw.com/99) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/99_surah_az_zalzalah.md) | Dec 15, 2026 ||
-|[100. Surah Al-Aadiyaat (The Galloping Horses)](https://quranwbw.com/100) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/100_surah_al_adiyat.md) | Dec 06, 2026 | (Ay -) |
-| [101. Surah Al-Qariah (The Calamity)](https://quranwbw.com/101) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/101_surah_al_qariah.md) | Dec 23, 2026 | |
-| [102. Surah At-Takathur (The rivalry in world increase)](https://quranwbw.com/102) |[Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/102_surah_at_takathur.md) | Dec 10, 2026  | (Am -)|
-|[103. Surah Al-Asr (The Time)](https://quranwbw.com/103) |[Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/103_surah_asr.md) | Dec 05, 2026 | (Am - Ay- ) |
-| [104. Surah Al-Humaza (The Traducer; The Slanderer)](https://quranwbw.com/104) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/104_surah%20_al_lumaza.md) | Dec 22, 2026 ||
-| [105. Surah Al-Fil (The Elephant)](https://quranwbw.com/105) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/105_surah_al_fil.md) | Dec 10, 2026 ||
-| [106. Surah Quraysh (Quraysh)](https://quranwbw.com/106) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/106_surah_quresh.md) | Dec 25, 2026 ||
-| [107. Surah Al-Maun (The Act of Kindness)](https://quranwbw.com/107)  | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/107_surah_al_maun.md) | Dec 09, 2026 | (Am - Ay -) |
-| [108. Surah Al-Kawthar (The Abundance)](https://quranwbw.com/108)  | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/108_surah_al_kawthar.md) | Dec 02, 2026 | (-- -Ay -) |
-| [109. Surah Al-Kafirun (The Disbelievers)](https://quranwbw.com/109) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/109_surah_kafiroon.md) | Nov 30, 2026 | (-- --)|
-| [110. Surah Al-Nasar (The Divine Support)](https://quranwbw.com/110) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/110_surah_an_nasr.md) | Dec 09, 2026 | ( -- - Ay -) |
-| [111. Surah Al-Masad (The Palm Fiber)](https://quranwbw.com/111) |[Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/111_surah_al_masad.md) | Dec 08, 2026 | ( -- - Ay -) |
-| [112. Surah Al-Ikhlas (The Unity)](https://quranwbw.com/112)     | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/112_surah_ikhlas.md)   | Nov 29, 2026 | (Am - Ay -) |
-| [113. Surah Al-Falaq (The Dawn)](https://quranwbw.com/113)       | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/113_surah_al_falaq.md) | Nov 27, 2026 | (Am - Ay - ) |
-| [114. Surah An-Nas (The Men)](https://quranwbw.com/114)          | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/114_surah_an_naas.md)  | Nov 26, 2026 | Am; Ay; --  |
+| [078. Surah An-Naba (The News)](https://quranwbw.com/78) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/78_surah_an_naba.md) | 2026 |(--; --; --)|
+| [079. Surah An-Naziat (Those who pull out)](https://quranwbw.com/79) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/79_surah_an_naziat.md) | 2026 |(--; --; --)|
+| [080. Surah Abasa (He Frowned)](https://quranwbw.com/80) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/80_surah_abasa.md) |2026 |(--; --; --)|
+| [081. Surah At-Takwir (The OverThrowing)](https://quranwbw.com/81) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/81_surah_at_takwir.md) | 2026 |(--; --; --)|
+| [082. Surah Al-Infitaar (The Splitting Asunder)](https://quranwbw.com/82) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/82_surah_al_Infitaar.md) | 2026 |(--; --; --)|
+| [083. Surah Al-Mutaffifin (Defrauding)](https://quranwbw.com/83) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/83_surah_al_mutaffifin.md) | 2026 |(--; --; --)|
+| [084. Surah Al-Inshiqaq (The Splitting Asunder)](https://quranwbw.com/84) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/84_surah_al_Inshiqaq.md) | 2026 |(--; --; --)|
+| [085. Surah Al-Burooj (The Constellations)](https://quranwbw.com/85) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/85_surah_al_burooj.md) | Dec 25, 2026 |(--; --; --)|
+| [086. Surah At-Tariq (The Night Comer)](https://quranwbw.com/86) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/86_surah_at_tariq.md) | Dec 25, 2026 |(--; --; --)|
+| [087. Surah Al-Alaa (The Most High)](https://quranwbw.com/87) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/87_suraha_al_alaa.md) | Dec 19, 2026 |(--; --; --)|
+| [088. Surah Al-Ghaashiyah (The Overwhelming)](https://quranwbw.com/88) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/88_surah_al_ghaashiyah.md) | Dec 25, 2026 |(--; --; --)|
+| [089. Surah Al-Fajr (The Dawn)](https://quranwbw.com/89)  | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/89_surah_al_fajr.md) | Dec 13, 2026 |(--; --; --)|
+| [090. Surah Al-Balad](https://quranwbw.com/90) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/90_surah_al_balad.md) | Dec 20, 2026 |(--; --; --)|
+| [091. Surah Ash-Shams (The Sun)](https://quranwbw.com/91) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/91_surah_ash_shams.md) | Dec 24, 2026 |(--; --; --)|
+| [092. Surah Al-Layl (The Night)](https://quranwbw.com/92) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/92_surah_al_Layl.md) | Dec 14, 2026 | (--; --; --)|
+| [093. Surah Ad-Duha (The Morning Hours)](https://quranwbw.com/93) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/93_surah_ad_duha.md) | Dec 13, 2026 | (--; Ay; --) |
+[094. Surah Ash-Sharh (The opening up)](https://quranwbw.com/94)  | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/94_surah_ash_sharh.md) | Dec 25, 2026 |(--; --; --)|
+| [095. Surah At-Tin (The Fig)](https://quranwbw.com/95) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/95_surah_at_tin.md) | Dec 23, 2026 |(--; --; --)|
+| [096. Surah Al-Alaq (The Clot)](https://quranwbw.com/96) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/96_surah_al_alaq.md) | Dec 24, 2026 |(--; --; --)|
+| [097. Surah Al-Qadr (The Power; Night of Glory)](https://quranwbw.com/97) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/97_surah_al-qadar.md) | Dec 11, 2026 | (--; Ay; --)|
+| [098. Surah Al-Bayyina (The Clear Proof)](https://quranwbw.com/98) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/98_surah_al-bayyina.md) | Dec 22, 2026 |(--; --; --)|
+| [099. Surah Al-Zilzal (The Shaking)](https://quranwbw.com/99) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/99_surah_az_zalzalah.md) | Dec 15, 2026 |(--; --; --)|
+|[100. Surah Al-Aadiyaat (The Galloping Horses)](https://quranwbw.com/100) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/100_surah_al_adiyat.md) | Dec 06, 2026 | (--; Ay; --) |
+| [101. Surah Al-Qariah (The Calamity)](https://quranwbw.com/101) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/101_surah_al_qariah.md) | Dec 23, 2026 | (--; --; --)|
+| [102. Surah At-Takathur (The rivalry in world increase)](https://quranwbw.com/102) |[Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/102_surah_at_takathur.md) | Dec 10, 2026  | (Am; --; --)|
+|[103. Surah Al-Asr (The Time)](https://quranwbw.com/103) |[Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/103_surah_asr.md) | Dec 05, 2026 | (Am; Ay; --) |
+| [104. Surah Al-Humaza (The Traducer; The Slanderer)](https://quranwbw.com/104) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/104_surah%20_al_lumaza.md) | Dec 22, 2026 | (--; --; --) |
+| [105. Surah Al-Fil (The Elephant)](https://quranwbw.com/105) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/105_surah_al_fil.md) | Dec 10, 2026 | (--; --; --) |
+| [106. Surah Quraysh (Quraysh)](https://quranwbw.com/106) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/106_surah_quresh.md) | Dec 25, 2026 | (--; --; --) |
+| [107. Surah Al-Maun (The Act of Kindness)](https://quranwbw.com/107)  | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/107_surah_al_maun.md) | Dec 09, 2026 | (Am; Ay; --) |
+| [108. Surah Al-Kawthar (The Abundance)](https://quranwbw.com/108)  | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/108_surah_al_kawthar.md) | Dec 02, 2026 | (--; Ay; --) |
+| [109. Surah Al-Kafirun (The Disbelievers)](https://quranwbw.com/109) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/109_surah_kafiroon.md) | Nov 30, 2026 | (--; --; --)|
+| [110. Surah Al-Nasar (The Divine Support)](https://quranwbw.com/110) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/110_surah_an_nasr.md) | Dec 09, 2026 | (--; Ay; --) |
+| [111. Surah Al-Masad (The Palm Fiber)](https://quranwbw.com/111) |[Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/111_surah_al_masad.md) | Dec 08, 2026 | (--; Ay; --) |
+| [112. Surah Al-Ikhlas (The Unity)](https://quranwbw.com/112)     | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/112_surah_ikhlas.md)   | Nov 29, 2026 | (Am; Ay; --) |
+| [113. Surah Al-Falaq (The Dawn)](https://quranwbw.com/113)       | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/113_surah_al_falaq.md) | Nov 27, 2026 | (Am; Ay; --) |
+| [114. Surah An-Nas (The Men)](https://quranwbw.com/114)          | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/30/114_surah_an_naas.md)  | Nov 26, 2026 | (Am; Ay; --) |
 
 
 ***
