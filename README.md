@@ -216,7 +216,7 @@
 | [41. Surah Ha-Meem Sajdah (Surah Fussilat)](https://quranwbw.com/41) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/41_surah_ha_meem_sajdah.md) |||
 [42. Surah Ash Shura (Consultation)](https://quranwbw.com/) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/25/42_surah_ash_surah.md) |||
 | [43. Surah Az-Zukhruf (Ornaments of Gold)](https://quranwbw.com/43) ||||
-| [44. Surah Ad-Dukhaan (The Smoke)](https://quranwbw.com/44) | `Intiqam-e-Azam (Retribution)` (Sieze with greatest seizere . We'll take retribution) |||
+| [44. Surah Ad-Dukhaan (The Smoke)](https://quranwbw.com/44) | [](https://github.com/muarshad01/Quran_Progress/blob/main/25/44_surah_ad_dukhaan.md) |||
 | [45. Surah Al Jaathya (Crouching - Sitting Position)](https://quranwbw.com/45) ||||
 
 ***
