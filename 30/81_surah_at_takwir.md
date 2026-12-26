@@ -58,16 +58,25 @@
 #### Ayats (7-14): Yawm al-Qiyamah - Stage-2
 * __Surah At-Takwir 81/7__: [وَإِذَا ٱلنُّفُوسُ زُوِّجَتْ](https://quran.com/81/1)
   * and when the souls ˹and their bodies˺ are paired ˹once more˺,
+
+***
+
 * __Surah At-Takwir 81/8__: [وَإِذَا ٱلْمَوْءُۥدَةُ سُئِلَتْ](https://quran.com/81/1)
   * and when baby girls, buried alive, are asked
 * __Surah At-Takwir 81/8__: [بِأَىِّ ذَنۢبٍ قُتِلَتْ](https://quran.com/81/1)
   * for what crime they were put to death,
+
+***
+
 * __Surah At-Takwir 81/10__: [وَإِذَا ٱلصُّحُفُ نُشِرَتْ](https://quran.com/81/1)
   * and when the records ˹of deeds˺ are laid open,
 * __Surah At-Takwir 81/11__: [وَإِذَا ٱلسَّمَآءُ... كُشِطَتْ](https://quran.com/81/1)
   * and when the sky is stripped away,
+  * Kushiṭat (كُشِطَتْ ) means "is stripped away," "is peeled off," or "is removed forcefully". 
 * __Surah At-Takwir 81/12__: [وَإِذَا ٱلْجَحِيمُ سُعِّرَتْ](https://quran.com/81/1)
   * and when the Hellfire is fiercely flared up,
+  * __Surah Al-Qamar 54/47__: [إِنَّ ٱلْمُجْرِمِينَ فِى ضَلَـٰلٍ وَسُعُرٍ](https://quran.com/al-qamar/47)
+  * [Root - س ع ر](https://corpus.quran.com/qurandictionary.jsp?q=sEr)
 * __Surah At-Takwir 81/13__: [وَإِذَا ٱلْجَنَّةُ أُزْلِفَتْ](https://quran.com/81/1)
   * and when Paradise is brought near—
 * __Surah At-Takwir 81/14__: [عَلِمَتْ نَفْسٌ مَّآ أَحْضَرَتْ ](https://quran.com/81/1)
