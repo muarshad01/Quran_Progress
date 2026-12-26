@@ -11,7 +11,7 @@
 
 ***
 
-#### Ayats (1-6): The first stage of Yawm al-Qiyamah
+#### Ayats (1-6): Yawm al-Qiyamah - Stage-1
 * __Surah At-Takwir 81/1__: [إِذَا ٱلشَّمْسُ ...كُوِّرَتْ](https://quran.com/81/1)
   * When the sun is put-out
   * Kuwwirat (كُوِّرَتْ) means "is wrapped up," "wound round," or "folded up."
@@ -41,8 +41,10 @@
   * and when wild beasts are gathered together,
 * __Surah At-Takwir 81/6__: [وَإِذَا ٱلْبِحَارُ... سُجِّرَتْ](https://quran.com/81/1)
   * and when the seas are set on fire,
+
 ***
 
+#### Ayats (7-14): Yawm al-Qiyamah - Stage-2
 * __Surah At-Takwir 81/7__: [وَإِذَا ٱلنُّفُوسُ زُوِّجَتْ](https://quran.com/81/1)
   * and when the souls ˹and their bodies˺ are paired ˹once more˺,
 * __Surah At-Takwir 81/8__: [وَإِذَا ٱلْمَوْءُۥدَةُ سُئِلَتْ](https://quran.com/81/1)
