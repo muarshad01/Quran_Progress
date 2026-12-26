@@ -53,12 +53,18 @@
   * obeyed there ˹in heaven˺, and trustworthy.
 * __Surah At-Takwir 81/22__: [وَمَا صَاحِبُكُم بِمَجْنُونٍ](https://quran.com/81/1)
   * And your fellow man is not insane.
-* __Surah At-Takwir 81/23__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/23__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/25__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/26__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/27__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/28__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/29__: [](https://quran.com/81/1)
-
+* __Surah At-Takwir 81/23__: [وَلَقَدْ رَءَاهُ بِٱلْأُفُقِ ٱلْمُبِينِ](https://quran.com/81/1)
+  * And he did see that ˹angel˺ on the clear horizon,
+* __Surah At-Takwir 81/24__: [وَمَا هُوَ عَلَى ٱلْغَيْبِ بِضَنِينٍ](https://quran.com/81/1)
+  * and he does not withhold ˹what is revealed to him of˺ the unseen.
+* __Surah At-Takwir 81/25__: [وَمَا هُوَ بِقَوْلِ شَيْطَـٰنٍ رَّجِيمٍ](https://quran.com/81/1)
+  * And this ˹Quran˺ is not the word of an outcast devil.
+* __Surah At-Takwir 81/26__: [فَأَيْنَ تَذْهَبُونَ](https://quran.com/81/1)
+  * So what ˹other˺ path would you take?
+* __Surah At-Takwir 81/27__: [إِنْ هُوَ إِلَّا ذِكْرٌ لِّلْعَـٰلَمِينَ](https://quran.com/81/1)
+  * Surely this ˹Quran˺ is only a reminder to the whole world—
+* __Surah At-Takwir 81/28__: [لِمَن شَآءَ مِنكُمْ أَن يَسْتَقِيمَ](https://quran.com/81/1)
+  * to whoever of you wills to take the Straight Way.
+* __Surah At-Takwir 81/29__: [وَمَا تَشَآءُونَ إِلَّآ أَن يَشَآءَ ٱللَّهُ رَبُّ ٱلْعَـٰلَمِينَ](https://quran.com/81/1)
+  * But you cannot will ˹to do so˺, except by the Will of Allah, the Lord of all worlds.
 ***
