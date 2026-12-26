@@ -242,14 +242,10 @@
 | [52. Surah At-Tur](https://quran.com/52) | | July 2024 ||
 | [53. Surah Najam](https://quranwbw.com/53) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/53_surah_an_najam.md)
 | July 2024 ||
-* [54. Surah Al-Qamar](https://quran.com/54) -- July 2024
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/54_surah_al_qamar.md)
-* [55. Surah Ar-Rahmaan (Aroos-ul-Quran)](https://quranwbw.com/55) -- July 2024
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/55_surah_ar_rahman.md)
-* [56. Surah Al-Waqia](https://quranwbw.com/56) -- July 2026
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/56_surah_al-waqia.md)
-* [57. Surah Hadid (The Iron)](https://quranwbw.com/57) -- August 2026
-    * [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/57_surah_al_hadid.md)
+| [54. Surah Al-Qamar](https://quran.com/54) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/54_surah_al_qamar.md) | July 2024 ||
+| [55. Surah Ar-Rahmaan (Aroos-ul-Quran)](https://quranwbw.com/55) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/55_surah_ar_rahman.md) | July 2024 ||
+| [56. Surah Al-Waqia](https://quranwbw.com/56) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/56_surah_al-waqia.md) | July 2026 ||
+| [57. Surah Hadid (The Iron)](https://quranwbw.com/57) | [Notes](https://github.com/muarshad01/Quran_Progress/blob/main/27/57_surah_al_hadid.md) | August 2026 ||
 
 ***
 
