@@ -31,17 +31,28 @@
   * and when the records ˹of deeds˺ are laid open,
 * __Surah At-Takwir 81/11__: [وَإِذَا ٱلسَّمَآءُ... كُشِطَتْ](https://quran.com/81/1)
   * and when the sky is stripped away,
-* __Surah At-Takwir 81/12__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/13__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/14__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/15__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/16__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/17__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/18__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/19__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/20__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/21__: [](https://quran.com/81/1)
-* __Surah At-Takwir 81/22__: [](https://quran.com/81/1)
+* __Surah At-Takwir 81/12__: [وَإِذَا ٱلْجَحِيمُ سُعِّرَتْ](https://quran.com/81/1)
+  * and when the Hellfire is fiercely flared up,
+* __Surah At-Takwir 81/13__: [وَإِذَا ٱلْجَنَّةُ أُزْلِفَتْ](https://quran.com/81/1)
+  * and when Paradise is brought near—
+* __Surah At-Takwir 81/14__: [عَلِمَتْ نَفْسٌ مَّآ أَحْضَرَتْ ](https://quran.com/81/1)
+  * ˹on that Day˺ each soul will know what ˹deeds˺ it has brought along.
+* __Surah At-Takwir 81/15__: [فَلَآ أُقْسِمُ... بِٱلْخُنَّسِ](https://quran.com/81/1)
+  * I do swear by the receding stars
+* __Surah At-Takwir 81/16__: [ٱلْجَوَارِ ٱلْكُنَّسِ](https://quran.com/81/1)
+  * which travel and hide,
+* __Surah At-Takwir 81/17__: [وَٱلَّيْلِ إِذَا عَسْعَسَ](https://quran.com/81/1)
+  * and the night as it falls
+* __Surah At-Takwir 81/18__: [وَٱلصُّبْحِ إِذَا تَنَفَّسَ](https://quran.com/81/1)
+  * and the day as it breaks!
+* __Surah At-Takwir 81/19__: [إِنَّهُۥ لَقَوْلُ رَسُولٍ كَرِيمٍ](https://quran.com/81/1)
+  * Indeed, this ˹Quran˺ is the Word of ˹Allah delivered by Gabriel,˺ a noble messenger-angel,
+* __Surah At-Takwir 81/20__: [ذِى قُوَّةٍ عِندَ ذِى ٱلْعَرْشِ مَكِينٍ](https://quran.com/81/1)
+  * full of power, held in honour by the Lord of the Throne,
+* __Surah At-Takwir 81/21__: [مُّطَاعٍ ثَمَّ أَمِينٍ](https://quran.com/81/1)
+  * obeyed there ˹in heaven˺, and trustworthy.
+* __Surah At-Takwir 81/22__: [وَمَا صَاحِبُكُم بِمَجْنُونٍ](https://quran.com/81/1)
+  * And your fellow man is not insane.
 * __Surah At-Takwir 81/23__: [](https://quran.com/81/1)
 * __Surah At-Takwir 81/23__: [](https://quran.com/81/1)
 * __Surah At-Takwir 81/25__: [](https://quran.com/81/1)
