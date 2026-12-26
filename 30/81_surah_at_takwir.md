@@ -2,14 +2,9 @@
 * Hidden Jadu is revealed: 21-times for 7-days and then sleep
 * Court: 
 
-
 ***
 
-#### [Dying Star by Sahil Adeem | Abdullah bin Abbas RA Explained this 1400y ago | Sahil Adeem](https://www.youtube.com/watch?v=RUESuf5kVQc)
-* Black Hole
-* Supernova
-* Pulsar (Neutron star)
-* Death of a star
+#### [Dying Star by | Sahil Adeem ](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/miscellaneous/stars.md)
 
 ***
 
