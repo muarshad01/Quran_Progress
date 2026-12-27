@@ -10,14 +10,16 @@
 #### [Court-Me-Case-Jitne ka Wazifa | Dr. Mufti Muneer Ahmed Akhoon](https://www.youtube.com/watch?v=RecTScUcTjY)
 * 105 Number
 * 100 times Surah Al-fil
-* keep reciting Surah Al-fil in court room
 * Ya Allah Hu, Ya Azizu, Ya Nasiru, Ya Samadu
+* keep reciting Surah Al-fil in court room
 
 ***
 
-* __Surah Al-Fil 105/1__: [](https://quran.com/105/1)
-* __Surah Al-Fil 105/2__: [](https://quran.com/105/2)
-* __Surah Al-Fil 105/3__: [](https://quran.com/105/3)
-* __Surah Al-Fil 105/4__: [](https://quran.com/105/4)
+* __Surah Al-Fil 105/1__: [أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَـٰبِ ٱلْفِيلِ](https://quran.com/105/1)
+* __Surah Al-Fil 105/2__: [أَلَمْ يَجْعَلْ كَيْدَهُمْ فِى تَضْلِيلٍ](https://quran.com/105/2)
+* __Surah Al-Fil 105/3__: [وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ](https://quran.com/105/3)
+* __Surah Al-Fil 105/4__: [تَرْمِيهِم... بِحِجَارَةٍ مِّن سِجِّيلٍ](https://quran.com/105/4)
+  * Tarmīhim (تَرْمِيهِم) means "pelting them," "striking them," or "throwing at them."
+  * Sijjīl (سِجِّيلٍ) means baked clay or hardened stones of clay.
 
 ***
