@@ -22,5 +22,7 @@
 * __Surah Al-Fil 105/4__: [تَرْمِيهِم... بِحِجَارَةٍ مِّن سِجِّيلٍ](https://quran.com/105/4)
   * Tarmīhim (تَرْمِيهِم) means "pelting them," "striking them," or "throwing at them."
   * Sijjīl (سِجِّيلٍ) means baked clay or hardened stones of clay.
+* __Surah Al-Fil 105/4__: [فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍۭ](https://quran.com/105/5)
+  * __Surah Ar-Rahman 55/12__: [وَٱلْحَبُّ ذُو ٱلْعَصْفِ وَٱلرَّيْحَانُ](https://quran.com/ar-rahman/12)
 
 ***
