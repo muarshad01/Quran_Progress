@@ -92,7 +92,7 @@
 
 ***
 
-#### [Meezan Kia hai? (42/17)| Allama Talib Jauhari](https://www.youtube.com/watch?v=fceG-4k_VaQ)
+#### [Meezan Kia hai? | Fehm-ul-Quran | Allama Talib Jauhari](https://www.youtube.com/watch?v=fceG-4k_VaQ)
 
 ***
 
