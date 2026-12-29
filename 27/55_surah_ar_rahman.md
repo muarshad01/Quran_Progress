@@ -122,9 +122,9 @@
 ***
 
 ### [Number 31](https://www.youtube.com/shorts/IBDYlJfvNnY)
-* __Surah Al-Hajr 15/43-44 (7 Gates of Hell)__: [وَإِنَّ جَهَنَّمَ لَمَوْعِدُهُمْ أَجْمَعِينَ...لَهَا سَبْعَةُ أَبْوَٰبٍۢ لِّكُلِّ بَابٍۢ مِّنْهُمْ جُزْءٌۭ مَّقْسُومٌ](https://quran.com/15/43-44)
+* __Surah Al-Hajr 15/43-44 (7 Gates of Hell)__: [وَإِنَّ جَهَنَّمَ لَمَوْعِدُهُمْ أَجْمَعِينَ...لَهَا سَبْعَةُ أَبْوَٰبٍۢ... لِّكُلِّ بَابٍۢ مِّنْهُمْ جُزْءٌۭ مَّقْسُومٌ](https://quran.com/15/43-44)
 * __Levels__: These gates correspond to seven distinct levels or layers, each more severe, with varying punishments. 
-* __Three Doors__: Chapter 16 describes lust (kama), anger (krodh), and greed (lobh) as the three destructive doors leading to hell.
+~~* __Three Doors__: Chapter 16 describes lust (kama), anger (krodh), and greed (lobh) as the three destructive doors leading to hell.~~
 
 * __Gates of Jannah__:
 1. __Baab As-Salaat__: For Muslims who are punctual and focused on prayer.
