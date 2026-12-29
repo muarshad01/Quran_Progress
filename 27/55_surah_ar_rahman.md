@@ -213,7 +213,8 @@
 ***
 
 #### Insaan and Jinn
-* __Surah Ar-Rahman 55/14__: [خَلَقَ ٱلْإِنسَـٰنَ مِن صَلْصَـٰلٍ كَٱلْفَخَّارِ](https://quran.com/55/14)
+* __Surah Ar-Rahman 55/14__: [خَلَقَ ٱلْإِنسَـٰنَ مِن... صَلْصَـٰلٍ كَٱلْفَخَّارِ](https://quran.com/55/14)
+  * Salṣālin  ka-l-fakhkhār (صَلْصَـٰلٍ كَٱلْفَخَّارِ) "sounding clay like pottery"
 * __Surah Ar-Rahman 55/15__: [وَخَلَقَ ٱلْجَآنَّ مِن مَّارِجٍ مِّن نَّارٍ](https://quran.com/55/15)
 * __Surah Ar-Rahman 55/16__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/16)
 
