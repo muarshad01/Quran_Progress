@@ -24,7 +24,7 @@
   * O humanity! What has emboldened you against your Lord, the Most Generous,
 * __Surah Al-Infitaar 82/7__: [ٱلَّذِى خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ](https://quranwbw.com/82/7)
   * Who created you, fashioned you, and perfected your design,
-* __Surah Al-Infitaar 82/8__: [فِىٓ أَىِّ صُورَةٍ مَّا شَآءَ رَكَّبَكَ](https://quranwbw.com/82/8)
+* __Surah Al-Infitaar 82/8__: [فِىٓ أَىِّ صُورَةٍ مَّا شَآءَ... رَكَّبَكَ](https://quranwbw.com/82/8)
 * [Root - ر ك ب](https://corpus.quran.com/qurandictionary.jsp?q=rkb)
 * moulding you in whatever form He willed?
 * __Surah Al-Infitaar 82/9__: [كَلَّا بَلْ تُكَذِّبُونَ بِٱلدِّينِ](https://quranwbw.com/82/9)
