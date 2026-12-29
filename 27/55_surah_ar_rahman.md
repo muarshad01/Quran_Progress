@@ -30,14 +30,6 @@
 
 ***
 
-#### [The Beauty of Surah Rahman – Recitation and Deep Urdu Explanation part 1 | Nouman Ali Khan](https://www.youtube.com/watch?v=xmJHj1VgBLA)
-
-***
-
-* __Surah Al-Hajj 22/47__: [وَيَسْتَعْجِلُونَكَ بِٱلْعَذَابِ وَلَن يُخْلِفَ ٱللَّهُ وَعْدَهُۥ ۚ وَإِنَّ يَوْمًا عِندَ رَبِّكَ كَأَلْفِ سَنَةٍۢ مِّمَّا تَعُدُّونَ](https://quran.com/22/47)
-
-***
-
 #### [Fa Bi Ayyi Ala i Rabbikuma Tukazziban? | SSA Shah](https://www.youtube.com/shorts/nYKaNmK_228)
 
 1. 13 
