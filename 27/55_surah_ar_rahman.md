@@ -186,39 +186,81 @@
 * __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
 * __Surah Ar-Rahman 55/2__: [](https://quran.com/55/2)
 * __Surah Ar-Rahman 55/3__: [](https://quran.com/55/3)
+
+***
+
 * __Surah Ar-Rahman 55/4__: [](https://quran.com/55/4)
 * __Surah Ar-Rahman 55/5__: [](https://quran.com/55/5)
 * __Surah Ar-Rahman 55/6__: [](https://quran.com/55/6)
-* __Surah Ar-Rahman 55/7__: [](https://quran.com/55/7)
-* __Surah Ar-Rahman 55/8__: [](https://quran.com/55/8)
-* __Surah Ar-Rahman 55/9__: [](https://quran.com/55/9)
+
+***
+
+* __Surah Ar-Rahman 55/7__: [وَٱلسَّمَآءَ رَفَعَهَا وَوَضَعَ ٱلْمِيزَانَ](https://quran.com/55/7)
+* __Surah Ar-Rahman 55/8__: [أَلَّا تَطْغَوْا۟ فِى ٱلْمِيزَانِ](https://quran.com/55/8)
+* __Surah Ar-Rahman 55/9__: [وَأَقِيمُوا۟ ٱلْوَزْنَ بِٱلْقِسْطِ وَلَا تُخْسِرُوا۟ ٱلْمِيزَانَ](https://quran.com/55/9)
+
+*** 
+
 * __Surah Ar-Rahman 55/10__: [](https://quran.com/55/10)
 * __Surah Ar-Rahman 55/11__: [](https://quran.com/55/11)
 * __Surah Ar-Rahman 55/12__: [](https://quran.com/55/12)
 * __Surah Ar-Rahman 55/13__: [](https://quran.com/55/13)
+
+***
+
 * __Surah Ar-Rahman 55/14__: [](https://quran.com/55/14)
 * __Surah Ar-Rahman 55/15__: [](https://quran.com/55/15)
+* __Surah Ar-Rahman 55/16__: [](https://quran.com/55/16)
 
-*** 
+***
 
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
+* __Surah Ar-Rahman 55/17__: [](https://quran.com/55/17)
+* __Surah Ar-Rahman 55/18__: [](https://quran.com/55/18)
+
+***
+
+* __Surah Ar-Rahman 55/19__: [](https://quran.com/55/19)
+* __Surah Ar-Rahman 55/20__: [](https://quran.com/55/20)
+* __Surah Ar-Rahman 55/21__: [](https://quran.com/55/21)
+* __Surah Ar-Rahman 55/22__: [](https://quran.com/55/22)
+* __Surah Ar-Rahman 55/23__: [](https://quran.com/55/23)
+
+***
+
+* __Surah Ar-Rahman 55/24__: [](https://quran.com/55/24)
+* __Surah Ar-Rahman 55/25__: [](https://quran.com/55/25)
+
+***
+
+* __Surah Ar-Rahman 55/26__: [](https://quran.com/55/26)
+* __Surah Ar-Rahman 55/27__: [](https://quran.com/55/27)
+* __Surah Ar-Rahman 55/28__: [](https://quran.com/55/28)
+
+***
+
+* __Surah Ar-Rahman 55/29__: [](https://quran.com/55/29)
+* __Surah Ar-Rahman 55/30__: [](https://quran.com/55/30)
+
+***
+
+* __Surah Ar-Rahman 55/31__: [](https://quran.com/55/31)
+* __Surah Ar-Rahman 55/32__: [](https://quran.com/55/32)
+
+***
+
+* __Surah Ar-Rahman 55/33__: [](https://quran.com/55/33)
+* __Surah Ar-Rahman 55/34__: [](https://quran.com/55/34)
+* __Surah Ar-Rahman 55/35__: [](https://quran.com/55/35)
+* __Surah Ar-Rahman 55/36__: [](https://quran.com/55/36)
+
+***
+
+* __Surah Ar-Rahman 55/37__: [](https://quran.com/55/37)
+* __Surah Ar-Rahman 55/38__: [](https://quran.com/55/38)
+* __Surah Ar-Rahman 55/39__: [](https://quran.com/55/39)
+* __Surah Ar-Rahman 55/40__: [](https://quran.com/55/40)
+
+***
+
+
+
