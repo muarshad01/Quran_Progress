@@ -32,8 +32,11 @@
 ***
 
 * __Surah Al-Infitaar 82/10__: [وَإِنَّ عَلَيْكُمْ لَحَـٰفِظِينَ](https://quranwbw.com/82/10)
+  * __Surah 12/12__: []()
 * __Surah Al-Infitaar 82/11__: [كِرَامًا كَـٰتِبِينَ](https://quranwbw.com/82/11)
+  * honourable angels, recording ˹everything˺.
 * __Surah Al-Infitaar 82/12__: [يَعْلَمُونَ مَا تَفْعَلُونَ](https://quranwbw.com/82/12)
+  * They know whatever you do.
 
 ***
 
