@@ -178,23 +178,33 @@
 * __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
 * __Surah Ar-Rahman 55/2__: [](https://quran.com/55/2)
 * __Surah Ar-Rahman 55/3__: [](https://quran.com/55/3)
-
-***
-
 * __Surah Ar-Rahman 55/4__: [](https://quran.com/55/4)
-* __Surah Ar-Rahman 55/5__: [](https://quran.com/55/5)
-* __Surah Ar-Rahman 55/6__: [](https://quran.com/55/6)
 
 ***
 
-* __Surah Ar-Rahman 55/7__: [وَٱلسَّمَآءَ رَفَعَهَا وَوَضَعَ ٱلْمِيزَانَ](https://quran.com/55/7)
-* __Surah Ar-Rahman 55/8__: [أَلَّا تَطْغَوْا۟ فِى ٱلْمِيزَانِ](https://quran.com/55/8)
-* __Surah Ar-Rahman 55/9__: [وَأَقِيمُوا۟ ٱلْوَزْنَ بِٱلْقِسْطِ وَلَا تُخْسِرُوا۟ ٱلْمِيزَانَ](https://quran.com/55/9)
+* __Surah Ar-Rahman 55/5__: [ٱلشَّمْسُ وَٱلْقَمَرُ بِحُسْبَانٍ](https://quran.com/55/5)
+  * [Root - ح س ب](https://corpus.quran.com/qurandictionary.jsp?q=Hsb)
+* __Surah Ar-Rahman 55/6__: [وَٱلنَّجْمُ وَٱلشَّجَرُ يَسْجُدَانِ](https://quran.com/55/6)
+
+***
+
+#### The 
+* __Surah Ar-Rahman 55/7__: [وَٱلسَّمَآءَ رَفَعَهَا وَوَضَعَ... ٱلْمِيزَانَ](https://quran.com/55/7)
+* __Surah Ar-Rahman 55/8__: [أَلَّا تَطْغَوْا۟ فِى... ٱلْمِيزَانِ](https://quran.com/55/8)
+  * Tatghaw (تَطْغَوْا۟) means "you transgress," "you exceed the limits," or "you act wrongfully/excessively"
+  * so that you do not defraud the scales.
+* __Surah Ar-Rahman 55/9__: [وَأَقِيمُوا۟ ٱلْوَزْنَ... بِٱلْقِسْطِ ...وَلَا تُخْسِرُوا۟ ٱلْمِيزَانَ](https://quran.com/55/9)
+  * __Surah AL-Maida 5/8__: [يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِ ۖ ...وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا تَعْدِلُوا۟ ۚ... ٱعْدِلُوا۟ هُوَ أَقْرَبُ لِلتَّقْوَىٰ ۖ ...وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ ٨]()
 
 *** 
 
 * __Surah Ar-Rahman 55/10__: [](https://quran.com/55/10)
+  * __Surah 3/26__: []()
+  * __Surah 7/157__: []()
+  * __Surah 94/2__: []()
 * __Surah Ar-Rahman 55/11__: [](https://quran.com/55/11)
+  * Al-akmām (ٱلْأَكْمَامِ) means "sheaths" or "coverings"—specifically the protective husks, pods, or envelopes that enclose flowers, buds, or developing fruit (especially date palm blossoms/clusters).
+  * __Surah 41/47__: [۞ إِلَيْهِ يُرَدُّ عِلْمُ ٱلسَّاعَةِ ۚ وَمَا تَخْرُجُ مِن ثَمَرَٰتٍ مِّنْ أَكْمَامِهَا وَمَا تَحْمِلُ مِنْ أُنثَىٰ وَلَا تَضَعُ إِلَّا بِعِلْمِهِۦ ۚ وَيَوْمَ يُنَادِيهِمْ أَيْنَ شُرَكَآءِى قَالُوٓا۟ ءَاذَنَّـٰكَ مَا مِنَّا مِن شَهِيدٍ]()
 * __Surah Ar-Rahman 55/12__: [](https://quran.com/55/12)
 * __Surah Ar-Rahman 55/13__: [](https://quran.com/55/13)
 
