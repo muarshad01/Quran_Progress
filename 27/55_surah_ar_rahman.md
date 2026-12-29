@@ -46,7 +46,6 @@
   * __Surah Al-Hijr 15/27 (نَّارِ ٱلسَّمُومِ)__: [وَٱلْجَآنَّ خَلَقْنَـٰهُ مِن قَبْلُ مِن ...نَّارِ ٱلسَّمُومِ](https://quran.com/15/27)
 * __Surah Ar-Rahman 55/16__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/16)
 
-
 ***
 
 #### East & West
@@ -56,46 +55,49 @@
 
 ***
 
-* __Surah Ar-Rahman 55/19__: [](https://quran.com/55/19)
-* __Surah Ar-Rahman 55/20__: [](https://quran.com/55/20)
-* __Surah Ar-Rahman 55/21__: [](https://quran.com/55/21)
-* __Surah Ar-Rahman 55/22__: [](https://quran.com/55/22)
-* __Surah Ar-Rahman 55/23__: [](https://quran.com/55/23)
+#### Seas; Pearls
+* __Surah Ar-Rahman 55/19__: [مَرَجَ ٱلْبَحْرَيْنِ يَلْتَقِيَانِ](https://quran.com/55/19)
+* __Surah Ar-Rahman 55/20__: [بَيْنَهُمَا بَرْزَخٌ لَّا يَبْغِيَانِ](https://quran.com/55/20)
+* __Surah Ar-Rahman 55/21__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/21)
+* __Surah Ar-Rahman 55/22__: [يَخْرُجُ مِنْهُمَا ...ٱللُّؤْلُؤُ وَٱلْمَرْجَانُ](https://quran.com/55/22)
+* __Surah Ar-Rahman 55/23__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ ](https://quran.com/55/23)
 
 ***
 
-* __Surah Ar-Rahman 55/24__: [](https://quran.com/55/24)
-* __Surah Ar-Rahman 55/25__: [](https://quran.com/55/25)
+#### Ships
+* __Surah Ar-Rahman 55/24__: [وَلَهُ ٱلْجَوَارِ ٱلْمُنشَـَٔاتُ فِى ٱلْبَحْرِ كَٱلْأَعْلَـٰمِ](https://quran.com/55/24)
+* __Surah Ar-Rahman 55/25__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ ](https://quran.com/55/25)
 
 ***
 
-* __Surah Ar-Rahman 55/26__: [](https://quran.com/55/26)
-* __Surah Ar-Rahman 55/27__: [](https://quran.com/55/27)
-* __Surah Ar-Rahman 55/28__: [](https://quran.com/55/28)
+* __Surah Ar-Rahman 55/26__: [كُلُّ مَنْ عَلَيْهَا فَانٍ](https://quran.com/55/26)
+* __Surah Ar-Rahman 55/27__: [وَيَبْقَىٰ وَجْهُ رَبِّكَ ذُو ٱلْجَلَـٰلِ وَٱلْإِكْرَامِ](https://quran.com/55/27)
+* __Surah Ar-Rahman 55/28__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/28)
 
 ***
 
-* __Surah Ar-Rahman 55/29__: [](https://quran.com/55/29)
-* __Surah Ar-Rahman 55/30__: [](https://quran.com/55/30)
+* __Surah Ar-Rahman 55/29__: [يَسْـَٔلُهُۥ مَن فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ كُلَّ يَوْمٍ هُوَ فِى شَأْنٍ](https://quran.com/55/29)
+* __Surah Ar-Rahman 55/30__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/30)
 
 ***
 
-* __Surah Ar-Rahman 55/31__: [](https://quran.com/55/31)
-* __Surah Ar-Rahman 55/32__: [](https://quran.com/55/32)
+#### Insaan & Jinn
+* __Surah Ar-Rahman 55/31__: [سَنَفْرُغُ لَكُمْ أَيُّهَ ٱلثَّقَلَانِ](https://quran.com/55/31)
+* __Surah Ar-Rahman 55/32__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/32)
 
 ***
 
-* __Surah Ar-Rahman 55/33__: [](https://quran.com/55/33)
-* __Surah Ar-Rahman 55/34__: [](https://quran.com/55/34)
-* __Surah Ar-Rahman 55/35__: [](https://quran.com/55/35)
-* __Surah Ar-Rahman 55/36__: [](https://quran.com/55/36)
+* __Surah Ar-Rahman 55/33__: [يَـٰمَعْشَرَ ٱلْجِنِّ وَٱلْإِنسِ إِنِ ٱسْتَطَعْتُمْ أَن تَنفُذُوا۟ مِنْ أَقْطَارِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ فَٱنفُذُوا۟ ۚ لَا تَنفُذُونَ إِلَّا بِسُلْطَـٰنٍ](https://quran.com/55/33)
+* __Surah Ar-Rahman 55/34__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/34)
+* __Surah Ar-Rahman 55/35__: [يُرْسَلُ عَلَيْكُمَا شُوَاظٌ مِّن نَّارٍ وَنُحَاسٌ فَلَا تَنتَصِرَانِ](https://quran.com/55/35)
+* __Surah Ar-Rahman 55/36__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ ٣٦](https://quran.com/55/36)
 
 ***
 
-* __Surah Ar-Rahman 55/37__: [](https://quran.com/55/37)
-* __Surah Ar-Rahman 55/38__: [](https://quran.com/55/38)
-* __Surah Ar-Rahman 55/39__: [](https://quran.com/55/39)
-* __Surah Ar-Rahman 55/40__: [](https://quran.com/55/40)
+* __Surah Ar-Rahman 55/37__: [فَإِذَا ٱنشَقَّتِ ٱلسَّمَآءُ فَكَانَتْ وَرْدَةً كَٱلدِّهَانِ](https://quran.com/55/37)
+* __Surah Ar-Rahman 55/38__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/38)
+* __Surah Ar-Rahman 55/39__: [فَيَوْمَئِذٍ لَّا يُسْـَٔلُ عَن ذَنۢبِهِۦٓ إِنسٌ وَلَا جَآنٌّ](https://quran.com/55/39)
+* __Surah Ar-Rahman 55/40__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/40)
 
 ***
 
