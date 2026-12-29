@@ -51,9 +51,8 @@
 
 #### East & West
 * __Surah Ar-Rahman 55/17__: [رَبُّ ٱلْمَشْرِقَيْنِ وَرَبُّ ٱلْمَغْرِبَيْنِ](https://quran.com/55/17)
+  * [East & West](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/quran_topics/east_and_west.md)
 * __Surah Ar-Rahman 55/18__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/18)
-
-* [East & West](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/quran_topics/east_and_west.md)
 
 ***
 
