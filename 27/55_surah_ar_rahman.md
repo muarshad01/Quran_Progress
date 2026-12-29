@@ -206,13 +206,18 @@
   * Al-akmām (ٱلْأَكْمَامِ) means "sheaths" or "coverings"—specifically the protective husks, pods, or envelopes that enclose flowers, buds, or developing fruit (especially date palm blossoms/clusters).
   * __Surah 41/47__: [۞ إِلَيْهِ يُرَدُّ عِلْمُ ٱلسَّاعَةِ ۚ وَمَا تَخْرُجُ مِن ثَمَرَٰتٍ مِّنْ أَكْمَامِهَا وَمَا تَحْمِلُ مِنْ أُنثَىٰ وَلَا تَضَعُ إِلَّا بِعِلْمِهِۦ ۚ وَيَوْمَ يُنَادِيهِمْ أَيْنَ شُرَكَآءِى قَالُوٓا۟ ءَاذَنَّـٰكَ مَا مِنَّا مِن شَهِيدٍ]()
 * __Surah Ar-Rahman 55/12__: [](https://quran.com/55/12)
+  * __Surah 56/89__: []()
+  * and grain with husks, and aromatic plants.
 * __Surah Ar-Rahman 55/13__: [](https://quran.com/55/13)
 
 ***
 
+#### Insaan and Jinn
 * __Surah Ar-Rahman 55/14__: [](https://quran.com/55/14)
 * __Surah Ar-Rahman 55/15__: [](https://quran.com/55/15)
 * __Surah Ar-Rahman 55/16__: [](https://quran.com/55/16)
+
+* [Types of Clay](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/quran_topics/teen_turab_salsal.md)
 
 ***
 
