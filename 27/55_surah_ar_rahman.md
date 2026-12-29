@@ -213,9 +213,9 @@
 ***
 
 #### Insaan and Jinn
-* __Surah Ar-Rahman 55/14__: [](https://quran.com/55/14)
-* __Surah Ar-Rahman 55/15__: [](https://quran.com/55/15)
-* __Surah Ar-Rahman 55/16__: [](https://quran.com/55/16)
+* __Surah Ar-Rahman 55/14__: [خَلَقَ ٱلْإِنسَـٰنَ مِن صَلْصَـٰلٍ كَٱلْفَخَّارِ](https://quran.com/55/14)
+* __Surah Ar-Rahman 55/15__: [وَخَلَقَ ٱلْجَآنَّ مِن مَّارِجٍ مِّن نَّارٍ](https://quran.com/55/15)
+* __Surah Ar-Rahman 55/16__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/16)
 
 * [Types of Clay](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/quran_topics/teen_turab_salsal.md)
 
