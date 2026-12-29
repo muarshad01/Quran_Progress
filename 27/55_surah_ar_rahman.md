@@ -23,17 +23,17 @@
 
 *** 
 
-* __Surah Ar-Rahman 55/10__: [](https://quran.com/55/10)
+* __Surah Ar-Rahman 55/10__: [وَٱلْأَرْضَ وَضَعَهَا لِلْأَنَامِ](https://quran.com/55/10)
   * __Surah 3/26__: []()
   * __Surah 7/157__: []()
   * __Surah 94/2__: []()
-* __Surah Ar-Rahman 55/11__: [](https://quran.com/55/11)
+* __Surah Ar-Rahman 55/11__: [فِيهَا فَـٰكِهَةٌ وَٱلنَّخْلُ ذَاتُ ٱلْأَكْمَامِ](https://quran.com/55/11)
   * Al-akmām (ٱلْأَكْمَامِ) means "sheaths" or "coverings"—specifically the protective husks, pods, or envelopes that enclose flowers, buds, or developing fruit (especially date palm blossoms/clusters).
   * __Surah 41/47__: [۞ إِلَيْهِ يُرَدُّ عِلْمُ ٱلسَّاعَةِ ۚ وَمَا تَخْرُجُ مِن ثَمَرَٰتٍ مِّنْ أَكْمَامِهَا وَمَا تَحْمِلُ مِنْ أُنثَىٰ وَلَا تَضَعُ إِلَّا بِعِلْمِهِۦ ۚ وَيَوْمَ يُنَادِيهِمْ أَيْنَ شُرَكَآءِى قَالُوٓا۟ ءَاذَنَّـٰكَ مَا مِنَّا مِن شَهِيدٍ]()
-* __Surah Ar-Rahman 55/12__: [](https://quran.com/55/12)
+* __Surah Ar-Rahman 55/12__: [وَٱلْحَبُّ ذُو ٱلْعَصْفِ وَٱلرَّيْحَانُ](https://quran.com/55/12)
   * __Surah 56/89__: []()
   * and grain with husks, and aromatic plants.
-* __Surah Ar-Rahman 55/13__: [](https://quran.com/55/13)
+* __Surah Ar-Rahman 55/13__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/13)
 
 ***
 
