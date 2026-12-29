@@ -155,8 +155,7 @@
 
 ***
 
-#### [[URDU] Must Understand Surah Ar-Rahman This Ramadan: The Secret You Need to Know | Nouman Ali Khan
-](https://www.youtube.com/watch?v=8vcEJM8l6Ak)
+#### [Must Understand Surah Ar-Rahman This Ramadan: The Secret You Need to Know | Nouman Ali Khan](https://www.youtube.com/watch?v=8vcEJM8l6Ak)
 
 ***
 
