@@ -217,14 +217,18 @@
   * Salṣālin  ka-l-fakhkhār (صَلْصَـٰلٍ كَٱلْفَخَّارِ) "sounding clay like pottery"
   * [Types of Clay](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/quran_topics/teen_turab_salsal.md)
 * __Surah Ar-Rahman 55/15__: [وَخَلَقَ ٱلْجَآنَّ مِن... مَّارِجٍ مِّن نَّارٍ](https://quran.com/55/15)
+  * Mārijin (مَّارِجٍ) most commonly means a smokeless flame
   * __Surah Al-Hijr 15/27 (نَّارِ ٱلسَّمُومِ)__: [وَٱلْجَآنَّ خَلَقْنَـٰهُ مِن قَبْلُ مِن ...نَّارِ ٱلسَّمُومِ](https://quran.com/15/27)
 * __Surah Ar-Rahman 55/16__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/16)
 
 
 ***
 
-* __Surah Ar-Rahman 55/17__: [](https://quran.com/55/17)
-* __Surah Ar-Rahman 55/18__: [](https://quran.com/55/18)
+#### East & West
+* __Surah Ar-Rahman 55/17__: [رَبُّ ٱلْمَشْرِقَيْنِ وَرَبُّ ٱلْمَغْرِبَيْنِ](https://quran.com/55/17)
+* __Surah Ar-Rahman 55/18__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/18)
+
+* [East & West](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/quran_topics/east_and_west.md)
 
 ***
 
