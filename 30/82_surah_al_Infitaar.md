@@ -8,14 +8,25 @@
 
 ***
 
-* __Surah Al-Infitaar 82/1__: [إِذَا ٱلسَّمَآءُ ٱنفَطَرَتْ](https://quranwbw.com/82/1)
-* __Surah Al-Infitaar 82/2__: [وَإِذَا ٱلْكَوَاكِبُ ٱنتَثَرَتْ](https://quranwbw.com/82/2)
-* __Surah Al-Infitaar 82/3__: [وَإِذَا ٱلْبِحَارُ فُجِّرَتْ](https://quranwbw.com/82/3)
-* __Surah Al-Infitaar 82/4__: [وَإِذَا ٱلْقُبُورُ بُعْثِرَتْ](https://quranwbw.com/82/4)
+* __Surah Al-Infitaar 82/1__: [إِذَا ٱلسَّمَآءُ ... ٱنفَطَرَتْ](https://quranwbw.com/82/1)
+  * Infaṭarat (ٱنفَطَرَتْ) means "it split open," "was cleft asunder," or "was torn apart"
+* __Surah Al-Infitaar 82/2__: [وَإِذَا ٱلْكَوَاكِبُ... ٱنتَثَرَتْ](https://quranwbw.com/82/2)
+  * [Root - ن ث ر](https://corpus.quran.com/qurandictionary.jsp?q=nvr)
+  * Intatharat (ٱنتَثَرَتْ) means "scattered," "dispersed," or "fell away/disintegrated"
+* __Surah Al-Infitaar 82/3__: [وَإِذَا ٱلْبِحَارُ... فُجِّرَتْ](https://quranwbw.com/82/3)
+  * [Root - ف ج ر](https://corpus.quran.com/qurandictionary.jsp?q=fjr)
+  * Fujjirat (فُجِّرَتْ) means "are burst open," "are erupted," or "are made to gush forth."
+* __Surah Al-Infitaar 82/4__: [وَإِذَا ٱلْقُبُورُ... بُعْثِرَتْ](https://quranwbw.com/82/4)
+  * [Root - ب ع ث ر](https://corpus.quran.com/qurandictionary.jsp?q=bEvr)
+  * Buʿthirat (بُعْثِرَتْ) means "are overturned," "are scattered," or "are turned upside down and brought forth."
 * __Surah Al-Infitaar 82/5__: [عَلِمَتْ نَفْسٌ مَّا قَدَّمَتْ وَأَخَّرَتْ](https://quranwbw.com/82/5)
 * __Surah Al-Infitaar 82/6__: [يَـٰٓأَيُّهَا ٱلْإِنسَـٰنُ مَا غَرَّكَ بِرَبِّكَ ٱلْكَرِيمِ](https://quranwbw.com/82/6)
+  * O humanity! What has emboldened you against your Lord, the Most Generous,
 * __Surah Al-Infitaar 82/7__: [ٱلَّذِى خَلَقَكَ فَسَوَّىٰكَ فَعَدَلَكَ](https://quranwbw.com/82/7)
+  * Who created you, fashioned you, and perfected your design,
 * __Surah Al-Infitaar 82/8__: [فِىٓ أَىِّ صُورَةٍ مَّا شَآءَ رَكَّبَكَ](https://quranwbw.com/82/8)
+* [Root - ر ك ب](https://corpus.quran.com/qurandictionary.jsp?q=rkb)
+* moulding you in whatever form He willed?
 * __Surah Al-Infitaar 82/9__: [كَلَّا بَلْ تُكَذِّبُونَ بِٱلدِّينِ](https://quranwbw.com/82/9)
 
 ***
