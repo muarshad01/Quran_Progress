@@ -159,13 +159,13 @@
 
 ***
 
-#### [Surah Ar-Rahman: The Healing Miracle You Need! (Surah Ikhlas)| SSA Shah](https://www.youtube.com/watch?v=iyP8OLvybNw)
+#### [Surah Ar-Rahman: The Healing Miracle You Need! | SSA Shah](https://www.youtube.com/watch?v=iyP8OLvybNw)
 * Surah Ikhlas: Rabb ka Jalal
 * Baad-Roohayn / Ghayr-maryai-quwateen bhaag-jaati-hayn
 
 ***
 
-#### [ Surah Rahman Mein Allah Ki Aisi Misaal Jo Hairan Kar De! | Mufti Muneer Akhoon | Raham TV](https://www.youtube.com/watch?v=M_Bb0W3Mh8M)
+#### [ Surah Ar-Rahman Mein Allah Ki Aisi Misaal Jo Hairan Kar De! | Mufti Muneer Akhoon](https://www.youtube.com/watch?v=M_Bb0W3Mh8M)
 
 ***
 
