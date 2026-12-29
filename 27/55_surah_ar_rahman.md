@@ -92,10 +92,6 @@
 
 ***
 
-#### [Meezan Kia hai? | Fehm-ul-Quran | Allama Talib Jauhari](https://www.youtube.com/watch?v=fceG-4k_VaQ)
-
-***
-
 #### [Chapter: No One Will Enter Paradise By Virtue Of His Deeds, Rather By The Mercy Of Allah, Exalted Is He](https://sunnah.com/muslim:2818a) -- Sahih Muslim 2818a
 
 ***
@@ -172,6 +168,12 @@
 #### [ Surah Rahman Mein Allah Ki Aisi Misaal Jo Hairan Kar De! | Mufti Muneer Akhoon | Raham TV](https://www.youtube.com/watch?v=M_Bb0W3Mh8M)
 
 ***
+
+#### [Meezan Kia hai? | Fehm-ul-Quran | Allama Talib Jauhari](https://www.youtube.com/watch?v=fceG-4k_VaQ)
+* __Surah Al-Hadid 57/25__: [لَقَدْ أَرْسَلْنَا رُسُلَنَا بِٱلْبَيِّنَـٰتِ ...وَأَنزَلْنَا مَعَهُمُ ٱلْكِتَـٰبَ وَٱلْمِيزَانَ لِيَقُومَ ٱلنَّاسُ بِٱلْقِسْطِ ۖ ...وَأَنزَلْنَا ٱلْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَـٰفِعُ لِلنَّاسِ وَلِيَعْلَمَ ٱللَّهُ مَن يَنصُرُهُۥ وَرُسُلَهُۥ بِٱلْغَيْبِ ۚ إِنَّ ٱللَّهَ قَوِىٌّ عَزِيزٌ](https://quran.com/57/25)
+
+***
+
 
 * __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
 * __Surah Ar-Rahman 55/2__: [](https://quran.com/55/2)
