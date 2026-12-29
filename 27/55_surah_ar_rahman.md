@@ -1,3 +1,109 @@
+## Surah Ar-Rahman
+* __Surah Ar-Rahman 55/1__: [ٱلرَّحْمَـٰنُ](https://quran.com/55/1)
+* __Surah Ar-Rahman 55/2__: [عَلَّمَ ...ٱلْقُرْءَانَ](https://quran.com/55/2)
+  * NOTE: First three words are Ar-Rehman, Ilm, and Al-Quran
+* __Surah Ar-Rahman 55/3__: [خَلَقَ ٱلْإِنسَـٰنَ](https://quran.com/55/3)
+* __Surah Ar-Rahman 55/4__: [عَلَّمَهُ ٱلْبَيَانَ](https://quran.com/55/4)
+
+***
+
+* __Surah Ar-Rahman 55/5__: [ٱلشَّمْسُ وَٱلْقَمَرُ بِحُسْبَانٍ](https://quran.com/55/5)
+  * [Root - ح س ب](https://corpus.quran.com/qurandictionary.jsp?q=Hsb)
+* __Surah Ar-Rahman 55/6__: [وَٱلنَّجْمُ وَٱلشَّجَرُ يَسْجُدَانِ](https://quran.com/55/6)
+
+***
+
+#### The Meezan (Balance)
+* __Surah Ar-Rahman 55/7__: [وَٱلسَّمَآءَ رَفَعَهَا وَوَضَعَ... ٱلْمِيزَانَ](https://quran.com/55/7)
+* __Surah Ar-Rahman 55/8__: [أَلَّا تَطْغَوْا۟ فِى... ٱلْمِيزَانِ](https://quran.com/55/8)
+  * Tatghaw (تَطْغَوْا۟) means "you transgress," "you exceed the limits," or "you act wrongfully/excessively"
+  * so that you do not defraud the scales.
+* __Surah Ar-Rahman 55/9__: [وَأَقِيمُوا۟ ٱلْوَزْنَ... بِٱلْقِسْطِ ...وَلَا تُخْسِرُوا۟ ٱلْمِيزَانَ](https://quran.com/55/9)
+  * __Surah AL-Maida 5/8__: [يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِ ۖ ...وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا تَعْدِلُوا۟ ۚ... ٱعْدِلُوا۟ هُوَ أَقْرَبُ لِلتَّقْوَىٰ ۖ ...وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ ٨]()
+
+*** 
+
+* __Surah Ar-Rahman 55/10__: [](https://quran.com/55/10)
+  * __Surah 3/26__: []()
+  * __Surah 7/157__: []()
+  * __Surah 94/2__: []()
+* __Surah Ar-Rahman 55/11__: [](https://quran.com/55/11)
+  * Al-akmām (ٱلْأَكْمَامِ) means "sheaths" or "coverings"—specifically the protective husks, pods, or envelopes that enclose flowers, buds, or developing fruit (especially date palm blossoms/clusters).
+  * __Surah 41/47__: [۞ إِلَيْهِ يُرَدُّ عِلْمُ ٱلسَّاعَةِ ۚ وَمَا تَخْرُجُ مِن ثَمَرَٰتٍ مِّنْ أَكْمَامِهَا وَمَا تَحْمِلُ مِنْ أُنثَىٰ وَلَا تَضَعُ إِلَّا بِعِلْمِهِۦ ۚ وَيَوْمَ يُنَادِيهِمْ أَيْنَ شُرَكَآءِى قَالُوٓا۟ ءَاذَنَّـٰكَ مَا مِنَّا مِن شَهِيدٍ]()
+* __Surah Ar-Rahman 55/12__: [](https://quran.com/55/12)
+  * __Surah 56/89__: []()
+  * and grain with husks, and aromatic plants.
+* __Surah Ar-Rahman 55/13__: [](https://quran.com/55/13)
+
+***
+
+#### Insaan and Jinn
+* __Surah Ar-Rahman 55/14__: [خَلَقَ ٱلْإِنسَـٰنَ مِن... صَلْصَـٰلٍ كَٱلْفَخَّارِ](https://quran.com/55/14)
+  * Salṣālin  ka-l-fakhkhār (صَلْصَـٰلٍ كَٱلْفَخَّارِ) "sounding clay like pottery"
+  * [Types of Clay](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/quran_topics/teen_turab_salsal.md)
+* __Surah Ar-Rahman 55/15__: [وَخَلَقَ ٱلْجَآنَّ مِن... مَّارِجٍ مِّن نَّارٍ](https://quran.com/55/15)
+  * Mārijin (مَّارِجٍ) most commonly means a smokeless flame
+  * __Surah Al-Hijr 15/27 (نَّارِ ٱلسَّمُومِ)__: [وَٱلْجَآنَّ خَلَقْنَـٰهُ مِن قَبْلُ مِن ...نَّارِ ٱلسَّمُومِ](https://quran.com/15/27)
+* __Surah Ar-Rahman 55/16__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/16)
+
+
+***
+
+#### East & West
+* __Surah Ar-Rahman 55/17__: [رَبُّ ٱلْمَشْرِقَيْنِ وَرَبُّ ٱلْمَغْرِبَيْنِ](https://quran.com/55/17)
+* __Surah Ar-Rahman 55/18__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/18)
+
+* [East & West](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/quran_topics/east_and_west.md)
+
+***
+
+* __Surah Ar-Rahman 55/19__: [](https://quran.com/55/19)
+* __Surah Ar-Rahman 55/20__: [](https://quran.com/55/20)
+* __Surah Ar-Rahman 55/21__: [](https://quran.com/55/21)
+* __Surah Ar-Rahman 55/22__: [](https://quran.com/55/22)
+* __Surah Ar-Rahman 55/23__: [](https://quran.com/55/23)
+
+***
+
+* __Surah Ar-Rahman 55/24__: [](https://quran.com/55/24)
+* __Surah Ar-Rahman 55/25__: [](https://quran.com/55/25)
+
+***
+
+* __Surah Ar-Rahman 55/26__: [](https://quran.com/55/26)
+* __Surah Ar-Rahman 55/27__: [](https://quran.com/55/27)
+* __Surah Ar-Rahman 55/28__: [](https://quran.com/55/28)
+
+***
+
+* __Surah Ar-Rahman 55/29__: [](https://quran.com/55/29)
+* __Surah Ar-Rahman 55/30__: [](https://quran.com/55/30)
+
+***
+
+* __Surah Ar-Rahman 55/31__: [](https://quran.com/55/31)
+* __Surah Ar-Rahman 55/32__: [](https://quran.com/55/32)
+
+***
+
+* __Surah Ar-Rahman 55/33__: [](https://quran.com/55/33)
+* __Surah Ar-Rahman 55/34__: [](https://quran.com/55/34)
+* __Surah Ar-Rahman 55/35__: [](https://quran.com/55/35)
+* __Surah Ar-Rahman 55/36__: [](https://quran.com/55/36)
+
+***
+
+* __Surah Ar-Rahman 55/37__: [](https://quran.com/55/37)
+* __Surah Ar-Rahman 55/38__: [](https://quran.com/55/38)
+* __Surah Ar-Rahman 55/39__: [](https://quran.com/55/39)
+* __Surah Ar-Rahman 55/40__: [](https://quran.com/55/40)
+
+***
+
+
+
+
+
 #### [Surah Rahman | Rukhsar Latif (Number)](https://www.youtube.com/shorts/xiIUK5r2W2Q)
 
 ***
@@ -174,106 +280,4 @@
 > * Sirat-e-Mustaqeem
 
 ***
-
-* __Surah Ar-Rahman 55/1__: [](https://quran.com/55/1)
-* __Surah Ar-Rahman 55/2__: [](https://quran.com/55/2)
-* __Surah Ar-Rahman 55/3__: [](https://quran.com/55/3)
-* __Surah Ar-Rahman 55/4__: [](https://quran.com/55/4)
-
-***
-
-* __Surah Ar-Rahman 55/5__: [ٱلشَّمْسُ وَٱلْقَمَرُ بِحُسْبَانٍ](https://quran.com/55/5)
-  * [Root - ح س ب](https://corpus.quran.com/qurandictionary.jsp?q=Hsb)
-* __Surah Ar-Rahman 55/6__: [وَٱلنَّجْمُ وَٱلشَّجَرُ يَسْجُدَانِ](https://quran.com/55/6)
-
-***
-
-#### The 
-* __Surah Ar-Rahman 55/7__: [وَٱلسَّمَآءَ رَفَعَهَا وَوَضَعَ... ٱلْمِيزَانَ](https://quran.com/55/7)
-* __Surah Ar-Rahman 55/8__: [أَلَّا تَطْغَوْا۟ فِى... ٱلْمِيزَانِ](https://quran.com/55/8)
-  * Tatghaw (تَطْغَوْا۟) means "you transgress," "you exceed the limits," or "you act wrongfully/excessively"
-  * so that you do not defraud the scales.
-* __Surah Ar-Rahman 55/9__: [وَأَقِيمُوا۟ ٱلْوَزْنَ... بِٱلْقِسْطِ ...وَلَا تُخْسِرُوا۟ ٱلْمِيزَانَ](https://quran.com/55/9)
-  * __Surah AL-Maida 5/8__: [يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ كُونُوا۟ قَوَّٰمِينَ لِلَّهِ شُهَدَآءَ بِٱلْقِسْطِ ۖ ...وَلَا يَجْرِمَنَّكُمْ شَنَـَٔانُ قَوْمٍ عَلَىٰٓ أَلَّا تَعْدِلُوا۟ ۚ... ٱعْدِلُوا۟ هُوَ أَقْرَبُ لِلتَّقْوَىٰ ۖ ...وَٱتَّقُوا۟ ٱللَّهَ ۚ إِنَّ ٱللَّهَ خَبِيرٌۢ بِمَا تَعْمَلُونَ ٨]()
-
-*** 
-
-* __Surah Ar-Rahman 55/10__: [](https://quran.com/55/10)
-  * __Surah 3/26__: []()
-  * __Surah 7/157__: []()
-  * __Surah 94/2__: []()
-* __Surah Ar-Rahman 55/11__: [](https://quran.com/55/11)
-  * Al-akmām (ٱلْأَكْمَامِ) means "sheaths" or "coverings"—specifically the protective husks, pods, or envelopes that enclose flowers, buds, or developing fruit (especially date palm blossoms/clusters).
-  * __Surah 41/47__: [۞ إِلَيْهِ يُرَدُّ عِلْمُ ٱلسَّاعَةِ ۚ وَمَا تَخْرُجُ مِن ثَمَرَٰتٍ مِّنْ أَكْمَامِهَا وَمَا تَحْمِلُ مِنْ أُنثَىٰ وَلَا تَضَعُ إِلَّا بِعِلْمِهِۦ ۚ وَيَوْمَ يُنَادِيهِمْ أَيْنَ شُرَكَآءِى قَالُوٓا۟ ءَاذَنَّـٰكَ مَا مِنَّا مِن شَهِيدٍ]()
-* __Surah Ar-Rahman 55/12__: [](https://quran.com/55/12)
-  * __Surah 56/89__: []()
-  * and grain with husks, and aromatic plants.
-* __Surah Ar-Rahman 55/13__: [](https://quran.com/55/13)
-
-***
-
-#### Insaan and Jinn
-* __Surah Ar-Rahman 55/14__: [خَلَقَ ٱلْإِنسَـٰنَ مِن... صَلْصَـٰلٍ كَٱلْفَخَّارِ](https://quran.com/55/14)
-  * Salṣālin  ka-l-fakhkhār (صَلْصَـٰلٍ كَٱلْفَخَّارِ) "sounding clay like pottery"
-  * [Types of Clay](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/quran_topics/teen_turab_salsal.md)
-* __Surah Ar-Rahman 55/15__: [وَخَلَقَ ٱلْجَآنَّ مِن... مَّارِجٍ مِّن نَّارٍ](https://quran.com/55/15)
-  * Mārijin (مَّارِجٍ) most commonly means a smokeless flame
-  * __Surah Al-Hijr 15/27 (نَّارِ ٱلسَّمُومِ)__: [وَٱلْجَآنَّ خَلَقْنَـٰهُ مِن قَبْلُ مِن ...نَّارِ ٱلسَّمُومِ](https://quran.com/15/27)
-* __Surah Ar-Rahman 55/16__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/16)
-
-
-***
-
-#### East & West
-* __Surah Ar-Rahman 55/17__: [رَبُّ ٱلْمَشْرِقَيْنِ وَرَبُّ ٱلْمَغْرِبَيْنِ](https://quran.com/55/17)
-* __Surah Ar-Rahman 55/18__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/18)
-
-* [East & West](https://github.com/muarshad01/Quran_Topics/blob/main/Quran_Topics/quran_topics/east_and_west.md)
-
-***
-
-* __Surah Ar-Rahman 55/19__: [](https://quran.com/55/19)
-* __Surah Ar-Rahman 55/20__: [](https://quran.com/55/20)
-* __Surah Ar-Rahman 55/21__: [](https://quran.com/55/21)
-* __Surah Ar-Rahman 55/22__: [](https://quran.com/55/22)
-* __Surah Ar-Rahman 55/23__: [](https://quran.com/55/23)
-
-***
-
-* __Surah Ar-Rahman 55/24__: [](https://quran.com/55/24)
-* __Surah Ar-Rahman 55/25__: [](https://quran.com/55/25)
-
-***
-
-* __Surah Ar-Rahman 55/26__: [](https://quran.com/55/26)
-* __Surah Ar-Rahman 55/27__: [](https://quran.com/55/27)
-* __Surah Ar-Rahman 55/28__: [](https://quran.com/55/28)
-
-***
-
-* __Surah Ar-Rahman 55/29__: [](https://quran.com/55/29)
-* __Surah Ar-Rahman 55/30__: [](https://quran.com/55/30)
-
-***
-
-* __Surah Ar-Rahman 55/31__: [](https://quran.com/55/31)
-* __Surah Ar-Rahman 55/32__: [](https://quran.com/55/32)
-
-***
-
-* __Surah Ar-Rahman 55/33__: [](https://quran.com/55/33)
-* __Surah Ar-Rahman 55/34__: [](https://quran.com/55/34)
-* __Surah Ar-Rahman 55/35__: [](https://quran.com/55/35)
-* __Surah Ar-Rahman 55/36__: [](https://quran.com/55/36)
-
-***
-
-* __Surah Ar-Rahman 55/37__: [](https://quran.com/55/37)
-* __Surah Ar-Rahman 55/38__: [](https://quran.com/55/38)
-* __Surah Ar-Rahman 55/39__: [](https://quran.com/55/39)
-* __Surah Ar-Rahman 55/40__: [](https://quran.com/55/40)
-
-***
-
-
 
