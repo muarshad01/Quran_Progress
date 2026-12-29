@@ -169,6 +169,10 @@
 
 ***
 
-* Surah Rahman Mein Allah Ki Aisi Misaal Jo Hairan Kar De! | Mufti Muneer Akhoon | Raham TV
+#### [ Surah Rahman Mein Allah Ki Aisi Misaal Jo Hairan Kar De! | Mufti Muneer Akhoon | Raham TV](https://www.youtube.com/watch?v=M_Bb0W3Mh8M)
+
+***
+
+
 
 
