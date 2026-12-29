@@ -1,6 +1,6 @@
 
 * __Surah Al-Humaza 104/1__: [وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍ](https://quranwbw.com/104/1)
-  * __Surah Al-Qalam 68/11__: [هَمَّازٍ مَّشَّآءٍۭ بِنَمِيمٍ]()
+  * __Surah Al-Qalam 68/11__: [هَمَّازٍ مَّشَّآءٍۭ بِنَمِيمٍ](https://quran.com/al-qalam/11)
   * [Root - ه م ز](https://corpus.quran.com/qurandictionary.jsp?q=hmz)
   * Speech / Behind the back: Backbiting, verbal slander, and speaking ill of people when they are absent.
   * [Root - ل م ز](https://corpus.quran.com/qurandictionary.jsp?q=lmz)
@@ -9,12 +9,12 @@
 ***
 
 * __Surah Al-Humaza 104/2__: [ٱلَّذِى جَمَعَ مَالًا وَعَدَّدَهُۥ](https://quranwbw.com/104/2)
-  * __Surah 70/18__: [وَجَمَعَ فَأَوْعَىٰٓ]()
+  * __Surah Al-Maarij 70/18__: [وَجَمَعَ فَأَوْعَىٰٓ](https://quran.com/al-maarij/18)
+* __Surah Al-Humaza 104/3__: [يَحْسَبُ... أَنَّ مَالَهُۥٓ أَخْلَدَهُۥ](https://quranwbw.com/104/3)
 
 ***
 
-* __Surah Al-Humaza 104/3__: [يَحْسَبُ... أَنَّ مَالَهُۥٓ أَخْلَدَهُۥ](https://quranwbw.com/104/3)
-* __Surah Al-Humaza 104/4__: [كَلَّا ۖ لَيُنۢبَذَنَّ فِى ٱلْحُطَمَةِ](https://quranwbw.com/104/4)
+* __Surah Al-Humaza 104/4__: [كَلَّا ۖ ...لَيُنۢبَذَنَّ... فِى ٱلْحُطَمَةِ](https://quranwbw.com/104/4)
   * Layunbadhanna (لَيُنۢبَذَنَّ) means "he will surely be thrown (away)" or "he will certainly be flung".
   * [Root - ح ط م](https://corpus.quran.com/qurandictionary.jsp?q=HTm)
   * Al-ḥuṭamati (ٱلْحُطَمَةِ) means "the Crusher" or "the Shattering Fire," serving as a proper name for Hellfire that breaks and pulverizes everything thrown into it.
@@ -27,6 +27,6 @@
   * [Root - و ص د](https://corpus.quran.com/qurandictionary.jsp?q=wSd)
   * Muʾṣadah (مُّؤۡصَدَةٞ) means "closed in," "closed over," or "shut/padlocked"—describing something sealed tight with no way out
   * __Surah Al-Balad 90/20__: [عَلَيْهِمْ نَارٌ مُّؤْصَدَةٌۢ]()
-* __Surah Al-Humaza 104/9__: [فِى عَمَدٍ مُّمَدَّدَةٍۭ](https://quranwbw.com/104/9)
+  * __Surah Al-Humaza 104/9__: [فِى عَمَدٍ مُّمَدَّدَةٍۭ](https://quranwbw.com/104/9)
 
 ***
