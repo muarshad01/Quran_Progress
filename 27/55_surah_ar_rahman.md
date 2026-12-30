@@ -7,9 +7,9 @@
 
 ***
 
-* __Surah Ar-Rahman 55/5__: [ٱلشَّمْسُ وَٱلْقَمَرُ بِحُسْبَانٍ](https://quran.com/55/5)
+* __Surah Ar-Rahman 55/5__: [ٱلشَّمْسُ وَٱلْقَمَرُ... بِحُسْبَانٍ](https://quran.com/55/5)
   * [Root - ح س ب](https://corpus.quran.com/qurandictionary.jsp?q=Hsb)
-* __Surah Ar-Rahman 55/6__: [وَٱلنَّجْمُ وَٱلشَّجَرُ يَسْجُدَانِ](https://quran.com/55/6)
+* __Surah Ar-Rahman 55/6__: [وَٱلنَّجْمُ وَٱلشَّجَرُ... يَسْجُدَانِ](https://quran.com/55/6)
 
 ***
 
