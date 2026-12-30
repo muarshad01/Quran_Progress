@@ -57,16 +57,20 @@
 ***
 
 #### Seas; Pearls
-* __Surah Ar-Rahman 55/19__: [مَرَجَ ٱلْبَحْرَيْنِ يَلْتَقِيَانِ](https://quran.com/55/19)
-* __Surah Ar-Rahman 55/20__: [بَيْنَهُمَا بَرْزَخٌ لَّا يَبْغِيَانِ](https://quran.com/55/20)
+* __Surah Ar-Rahman 55/19__: [مَرَجَ ...ٱلْبَحْرَيْنِ... يَلْتَقِيَانِ](https://quran.com/55/19)
+* __Surah Ar-Rahman 55/20__: [بَيْنَهُمَا... بَرْزَخٌ ...لَّا يَبْغِيَانِ](https://quran.com/55/20)
 * __Surah Ar-Rahman 55/21__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/21)
 * __Surah Ar-Rahman 55/22__: [يَخْرُجُ مِنْهُمَا ...ٱللُّؤْلُؤُ وَٱلْمَرْجَانُ](https://quran.com/55/22)
+  * Out of both ˹waters˺ come forth pearls and coral.
+  * __Surah Ar-Rahman 55/58__: [كَأَنَّهُنَّ ...ٱلْيَاقُوتُ وَٱلْمَرْجَانُ](https://quran.com/ar-rahman/58)
+    * Those ˹maidens˺ will be ˹as elegant˺ as rubies and coral.
 * __Surah Ar-Rahman 55/23__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ ](https://quran.com/55/23)
 
 ***
 
 #### Ships
 * __Surah Ar-Rahman 55/24__: [وَلَهُ ٱلْجَوَارِ ٱلْمُنشَـَٔاتُ فِى ٱلْبَحْرِ كَٱلْأَعْلَـٰمِ](https://quran.com/55/24)
+  * To Him belong the ships with raised sails, sailing through the seas like mountains.
 * __Surah Ar-Rahman 55/25__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ ](https://quran.com/55/25)
 
 ***
@@ -77,25 +81,32 @@
 
 ***
 
-* __Surah Ar-Rahman 55/29__: [يَسْـَٔلُهُۥ مَن فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ كُلَّ يَوْمٍ هُوَ فِى شَأْنٍ](https://quran.com/55/29)
+* __Surah Ar-Rahman 55/29__: [يَسْـَٔلُهُۥ مَن فِى ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ ۚ... كُلَّ يَوْمٍ هُوَ فِى شَأْنٍ](https://quran.com/55/29)
+  * All those in the heavens and the earth are dependent on Him. Day in and day out He has something to bring about.
 * __Surah Ar-Rahman 55/30__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/30)
 
 ***
 
 #### Insaan & Jinn
-* __Surah Ar-Rahman 55/31__: [سَنَفْرُغُ لَكُمْ أَيُّهَ ٱلثَّقَلَانِ](https://quran.com/55/31)
+* __Surah Ar-Rahman 55/31__: [سَنَفْرُغُ... لَكُمْ أَيُّهَ ٱلثَّقَلَانِ](https://quran.com/55/31)
+  * We will soon attend to you ˹for judgment˺, O two multitudes ˹of jinn and humans˺!
+  * Sanafrughu (سَنَفْرُغُ) means "Soon We will attend" 
+  * Ayyuha ath-thaqalān (أَيُّهَ ٱلثَّقَلَانِ) translates to "O you two weighty ones"
 * __Surah Ar-Rahman 55/32__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/32)
 
 ***
 
 * __Surah Ar-Rahman 55/33__: [يَـٰمَعْشَرَ ٱلْجِنِّ وَٱلْإِنسِ إِنِ ٱسْتَطَعْتُمْ أَن تَنفُذُوا۟ مِنْ أَقْطَارِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ فَٱنفُذُوا۟ ۚ لَا تَنفُذُونَ إِلَّا بِسُلْطَـٰنٍ](https://quran.com/55/33)
+  * O assembly of jinn and humans! If you can penetrate beyond the realms of the heavens and the earth, then do so. ˹But˺ you cannot do that without ˹Our˺ authority.
 * __Surah Ar-Rahman 55/34__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/34)
-* __Surah Ar-Rahman 55/35__: [يُرْسَلُ عَلَيْكُمَا شُوَاظٌ مِّن نَّارٍ وَنُحَاسٌ فَلَا تَنتَصِرَانِ](https://quran.com/55/35)
+* __Surah Ar-Rahman 55/35__: [يُرْسَلُ عَلَيْكُمَا... شُوَاظٌ مِّن نَّارٍ ...وَنُحَاسٌ ...فَلَا تَنتَصِرَانِ](https://quran.com/55/35)
+  * Flames of fire and ˹molten˺ copper will be sent against you, and you will not be able to defend one another.
 * __Surah Ar-Rahman 55/36__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ ٣٦](https://quran.com/55/36)
 
 ***
 
 * __Surah Ar-Rahman 55/37__: [فَإِذَا ٱنشَقَّتِ ٱلسَّمَآءُ فَكَانَتْ وَرْدَةً كَٱلدِّهَانِ](https://quran.com/55/37)
+  * ˹How horrible will it be˺ when the heavens will split apart, becoming rose-red like ˹burnt˺ oil!
 * __Surah Ar-Rahman 55/38__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/38)
 * __Surah Ar-Rahman 55/39__: [فَيَوْمَئِذٍ لَّا يُسْـَٔلُ عَن ذَنۢبِهِۦٓ إِنسٌ وَلَا جَآنٌّ](https://quran.com/55/39)
 * __Surah Ar-Rahman 55/40__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/40)
