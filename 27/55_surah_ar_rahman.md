@@ -23,7 +23,7 @@
 
 *** 
 
-* __Surah Ar-Rahman 55/10__: [وَٱلْأَرْضَ وَضَعَهَا لِلْأَنَامِ](https://quran.com/55/10)
+* __Surah Ar-Rahman 55/10__: [وَٱلْأَرْضَ ...وَضَعَهَا... لِلْأَنَامِ](https://quran.com/55/10)
   * He laid out the earth for all beings.
   * __Surah 3/26__: []()
   * __Surah 7/157__: []()
