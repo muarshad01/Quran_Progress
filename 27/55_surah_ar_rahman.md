@@ -88,6 +88,10 @@
 ***
 ***
 
+
+#### Ayats [31-45]
+* [32, 34, 36, 38, 40, 42, 45]
+
 #### Insaan & Jinn
 * __Surah Ar-Rahman 55/31__: [سَنَفْرُغُ... لَكُمْ أَيُّهَ ٱلثَّقَلَانِ](https://quran.com/55/31)
   * We will soon attend to you ˹for judgment˺, O two multitudes ˹of jinn and humans˺!
@@ -125,6 +129,23 @@
 * __Surah Ar-Rahman 55/43__: [هَـٰذِهِۦ جَهَنَّمُ ٱلَّتِى يُكَذِّبُ بِهَا ٱلْمُجْرِمُونَ](https://quran.com/55/43)
 * __Surah Ar-Rahman 55/44__: [يَطُوفُونَ بَيْنَهَا وَبَيْنَ حَمِيمٍ ءَانٍ](https://quran.com/55/44)
 * __Surah Ar-Rahman 55/45__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/45)
+
+***
+
+#### Ayats [46-78]
+* [47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77]
+|   |   |   |   |
+|---|---|---|---|
+|Jannat          |[46](https://quran.com/55/46)|[62](https://quran.com/55/62)|Jannat|
+|Having Branches |[48](https://quran.com/55/49)|[64](https://quran.com/55/64)|Dark Green|
+|2 Springs       |[50](https://quran.com/55/51)|[66](https://quran.com/55/66)|2 Springs|
+|ALL Fruits      |[52](https://quran.com/55/53)|[68](https://quran.com/55/68)|Fruits|
+|Muttaqi         |[54](https://quran.com/55/55)|[70](https://quran.com/55/70)|Hoor|
+|Hoor            |[56](https://quran.com/55/57)|[72](https://quran.com/55/72)|Tents|
+|Ruby and Coral  |[58](https://quran.com/55/57)|[74](https://quran.com/55/74)|Not touched|
+|Ihsan and Ihsan |[60](https://quran.com/55/57)|[76](https://quran.com/55/76)|Muttaqi|
+
+
 * __Surah Ar-Rahman 55/46__: [وَلِمَنْ خَافَ مَقَامَ رَبِّهِۦ جَنَّتَانِ](https://quran.com/55/46)
 * __Surah Ar-Rahman 55/47__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/47)
 * __Surah Ar-Rahman 55/48__: [ذَوَاتَآ أَفْنَانٍ](https://quran.com/55/48)
@@ -196,21 +217,6 @@
 #### [Fa Bi Ayyi Ala i Rabbikuma Tukazziban? | SSA Shah](https://www.youtube.com/shorts/nYKaNmK_228)
 * [1-30]
   * [13, 16, 18, 21, 23, 25, 28, 30]
-* Ayats [31-45]
-  * [32, 34, 36, 38, 40, 42, 45]
-* Ayats [46-78]
-  * [47, 49, 51, 53, 55, 57, 59, 61, 63, 65, 67, 69, 71, 73, 75, 77]
-
-|   |   |   |   |
-|---|---|---|---|
-|Jannat          |[46](https://quran.com/55/46)|[62](https://quran.com/55/62)|Jannat|
-|Having Branches |[48](https://quran.com/55/49)|[64](https://quran.com/55/64)|Dark Green|
-|2 Springs       |[50](https://quran.com/55/51)|[66](https://quran.com/55/66)|2 Springs|
-|ALL Fruits      |[52](https://quran.com/55/53)|[68](https://quran.com/55/68)|Fruits|
-|Muttaqi         |[54](https://quran.com/55/55)|[70](https://quran.com/55/70)|Hoor|
-|Hoor            |[56](https://quran.com/55/57)|[72](https://quran.com/55/72)|Tents|
-|Ruby and Coral  |[58](https://quran.com/55/57)|[74](https://quran.com/55/74)|Not touched|
-|Ihsan and Ihsan |[60](https://quran.com/55/57)|[76](https://quran.com/55/76)|Muttaqi|
 
 ***
 
