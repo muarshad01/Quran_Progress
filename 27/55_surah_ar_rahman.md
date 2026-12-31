@@ -69,7 +69,7 @@
 ***
 
 #### Ships
-* __Surah Ar-Rahman 55/24__: [وَلَهُ ٱلْجَوَارِ ٱلْمُنشَـَٔاتُ فِى ٱلْبَحْرِ كَٱلْأَعْلَـٰمِ](https://quran.com/55/24)
+* __Surah Ar-Rahman 55/24__: [وَلَهُ... ٱلْجَوَارِ ٱلْمُنشَـَٔاتُ... فِى ٱلْبَحْرِ كَٱلْأَعْلَـٰمِ](https://quran.com/55/24)
   * To Him belong the ships with raised sails, sailing through the seas like mountains.
 * __Surah Ar-Rahman 55/25__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ ](https://quran.com/55/25)
 
@@ -96,26 +96,28 @@
 
 ***
 
-* __Surah Ar-Rahman 55/33__: [يَـٰمَعْشَرَ ٱلْجِنِّ وَٱلْإِنسِ إِنِ ٱسْتَطَعْتُمْ أَن تَنفُذُوا۟ مِنْ أَقْطَارِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ فَٱنفُذُوا۟ ۚ لَا تَنفُذُونَ إِلَّا بِسُلْطَـٰنٍ](https://quran.com/55/33)
+* __Surah Ar-Rahman 55/33__: [يَـٰمَعْشَرَ ٱلْجِنِّ وَٱلْإِنسِ ...إِنِ ٱسْتَطَعْتُمْ أَن تَنفُذُوا۟ مِنْ أَقْطَارِ ٱلسَّمَـٰوَٰتِ وَٱلْأَرْضِ... فَٱنفُذُوا۟ ۚ لَا تَنفُذُونَ إِلَّا بِسُلْطَـٰنٍ](https://quran.com/55/33)
   * O assembly of jinn and humans! If you can penetrate beyond the realms of the heavens and the earth, then do so. ˹But˺ you cannot do that without ˹Our˺ authority.
 * __Surah Ar-Rahman 55/34__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/34)
 * __Surah Ar-Rahman 55/35__: [يُرْسَلُ عَلَيْكُمَا... شُوَاظٌ مِّن نَّارٍ ...وَنُحَاسٌ ...فَلَا تَنتَصِرَانِ](https://quran.com/55/35)
   * Flames of fire and ˹molten˺ copper will be sent against you, and you will not be able to defend one another.
+  * Shuwāẓun (شُوَاظٌ) means a pure, smokeless flame of fire
+  * Wa-nuḥāsun (وَنُحَاسٌ) means "and smoke"or "and molten copper/brass"
 * __Surah Ar-Rahman 55/36__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ ٣٦](https://quran.com/55/36)
 
 ***
 
-* __Surah Ar-Rahman 55/37__: [فَإِذَا ٱنشَقَّتِ ٱلسَّمَآءُ فَكَانَتْ وَرْدَةً كَٱلدِّهَانِ](https://quran.com/55/37)
+* __Surah Ar-Rahman 55/37__: [فَإِذَا ٱنشَقَّتِ ٱلسَّمَآءُ... فَكَانَتْ ...وَرْدَةً كَٱلدِّهَانِ](https://quran.com/55/37)
   * ˹How horrible will it be˺ when the heavens will split apart, becoming rose-red like ˹burnt˺ oil!
+  * Wardatan (وَرْدَةً) means "rose-colored" (or "like a crimson rose")
+  * kal-dihāni (كَٱلدِّهَانِ) translates to "like murky oil" or "like red leather". 
+  * __Surah Al-Haqqah 69/16__: [وَٱنشَقَّتِ ٱلسَّمَآءُ فَهِىَ يَوْمَئِذٍ وَاهِيَةٌ](https://quran.com/al-haqqah/16)
+  * __Surah Al-Inshiqaq 84/1__: [إِذَا ٱلسَّمَآءُ ٱنشَقَّتْ](https://quran.com/al-inshiqaq/1)
 * __Surah Ar-Rahman 55/38__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/38)
 * __Surah Ar-Rahman 55/39__: [فَيَوْمَئِذٍ لَّا يُسْـَٔلُ عَن ذَنۢبِهِۦٓ إِنسٌ وَلَا جَآنٌّ](https://quran.com/55/39)
 * __Surah Ar-Rahman 55/40__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/40)
 
 ***
-
-
-
-
 
 #### [Surah Rahman | Rukhsar Latif (Number)](https://www.youtube.com/shorts/xiIUK5r2W2Q)
 
