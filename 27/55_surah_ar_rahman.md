@@ -324,10 +324,6 @@
 
 ***
 
-#### [ Surah Ar-Rahman Mein Allah Ki Aisi Misaal Jo Hairan Kar De! | Mufti Muneer Akhoon](https://www.youtube.com/watch?v=M_Bb0W3Mh8M)
-
-***
-
 #### [Meezan Kia hai? | Fehm-ul-Quran | Allama Talib Jauhari](https://www.youtube.com/watch?v=fceG-4k_VaQ)
 * __Surah Al-Hadid 57/25 (وَأَنزَلْنَا مَعَهُمُ ٱلْكِتَـٰبَ وَٱلْمِيزَانَ ...لِيَقُومَ ٱلنَّاسُ بِٱلْقِسْطِ ۖ)__: [لَقَدْ أَرْسَلْنَا رُسُلَنَا بِٱلْبَيِّنَـٰتِ ...وَأَنزَلْنَا مَعَهُمُ ٱلْكِتَـٰبَ وَٱلْمِيزَانَ لِيَقُومَ ٱلنَّاسُ بِٱلْقِسْطِ ۖ ...وَأَنزَلْنَا ٱلْحَدِيدَ فِيهِ بَأْسٌ شَدِيدٌ وَمَنَـٰفِعُ لِلنَّاسِ وَلِيَعْلَمَ ٱللَّهُ مَن يَنصُرُهُۥ وَرُسُلَهُۥ بِٱلْغَيْبِ ۚ إِنَّ ٱللَّهَ قَوِىٌّ عَزِيزٌ](https://quran.com/57/25)
 
@@ -344,16 +340,16 @@
 
 #### [Must Understand Surah Ar-Rahman This Ramadan: The Secret You Need to Know | Nouman Ali Khan](https://www.youtube.com/watch?v=8vcEJM8l6Ak)
 * __Surah Qaf 50/__:  [قٓ ۚ وَٱلْقُرْءَانِ ٱلْمَجِيدِ]()
-* __Surah Surah Adh-Dhariyat 51/23__:  [فَوَرَبِّ ٱلسَّمَآءِ وَٱلْأَرْضِ إِنَّهُۥ لَحَقٌّ مِّثْلَ مَآ أَنَّكُمْ تَنطِقُونَ]()
+* __Surah Surah Adh-Dhariyat 51/23__:  [فَوَرَبِّ ٱلسَّمَآءِ وَٱلْأَرْضِ إِنَّهُۥ لَحَقٌّ مِّثْلَ مَآ أَنَّكُمْ تَنطِقُونَ](https://quran.com/adh-dhariyat/23)
 
 ***
 
-* __Surah At-Tur 52/29__: [فَذَكِّرْ فَمَآ أَنتَ بِنِعْمَتِ رَبِّكَ بِكَاهِنٍ وَلَا مَجْنُونٍ]()
-* __Surah At-Tur 52/30__:  [أَمْ يَقُولُونَ شَاعِرٌ نَّتَرَبَّصُ بِهِۦ رَيْبَ ٱلْمَنُونِ]() - Accusation against quran
-* __Surah At-Tur 52/31__:  []()
-* __Surah At-Tur 52/32__:  []()
-* __Surah At-Tur 52/33__: [أَمْ يَقُولُونَ تَقَوَّلَهُۥ ۚ بَل لَّا يُؤْمِنُونَ]
-* __Surah At-Tur 52/34__: [فَلْيَأْتُوا۟ بِحَدِيثٍ مِّثْلِهِۦٓ إِن كَانُوا۟ صَـٰدِقِينَ]
+* __Surah At-Tur 52/29__: [فَذَكِّرْ فَمَآ أَنتَ بِنِعْمَتِ رَبِّكَ بِكَاهِنٍ وَلَا مَجْنُونٍ](https://quran.com/at-tur/29)
+* __Surah At-Tur 52/30__: [أَمْ يَقُولُونَ شَاعِرٌ نَّتَرَبَّصُ بِهِۦ رَيْبَ ٱلْمَنُونِ](https://quran.com/at-tur/30)
+* __Surah At-Tur 52/31__: [قُلْ تَرَبَّصُوا۟ فَإِنِّى مَعَكُم مِّنَ ٱلْمُتَرَبِّصِينَ](https://quran.com/at-tur/31)
+* __Surah At-Tur 52/32__: [أَمْ تَأْمُرُهُمْ أَحْلَـٰمُهُم بِهَـٰذَآ ۚ أَمْ هُمْ قَوْمٌ طَاغُونَ](https://quran.com/at-tur/32)
+* __Surah At-Tur 52/33__: [أَمْ يَقُولُونَ تَقَوَّلَهُۥ ۚ بَل لَّا يُؤْمِنُونَ](https://quran.com/at-tur/33)
+* __Surah At-Tur 52/34__: [فَلْيَأْتُوا۟ بِحَدِيثٍ مِّثْلِهِۦٓ إِن كَانُوا۟ صَـٰدِقِينَ](https://quran.com/at-tur/34)
 
 ***
 
@@ -370,3 +366,8 @@
 * __Surah Al-Waqi'ah 56/79__: [لَّا يَمَسُّهُۥٓ إِلَّا ٱلْمُطَهَّرُونَ]() 
 
 ***
+
+#### [ Surah Ar-Rahman Mein Allah Ki Aisi Misaal Jo Hairan Kar De! | Mufti Muneer Akhoon](https://www.youtube.com/watch?v=M_Bb0W3Mh8M)
+
+***
+
