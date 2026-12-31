@@ -1,7 +1,8 @@
 ## Surah Ar-Rahman
 * __Surah Ar-Rahman 55/1__: [ٱلرَّحْمَـٰنُ](https://quran.com/55/1)
 * __Surah Ar-Rahman 55/2__: [عَلَّمَ ...ٱلْقُرْءَانَ](https://quran.com/55/2)
-  * NOTE: First three words are Ar-Rehman, Ilm, and Al-Quran
+  * **NOTE**: First three words are Ar-Rehman, Ilm, and Al-Quran
+  * [Surah Ar-Rahman Mein Allah Ki Aisi Misaal Jo Hairan Kar De! | Mufti Muneer Akhoon](https://www.youtube.com/watch?v=M_Bb0W3Mh8M)
 * __Surah Ar-Rahman 55/3__: [خَلَقَ ٱلْإِنسَـٰنَ](https://quran.com/55/3)
 * __Surah Ar-Rahman 55/4__: [عَلَّمَهُ ٱلْبَيَانَ](https://quran.com/55/4)
 
@@ -364,10 +365,6 @@
 * __Surah Al-Waqi'ah 56/77__: [إِنَّهُۥ لَقُرْءَانٌ كَرِيمٌ]() 
 * __Surah Al-Waqi'ah 56/78__: [فِى كِتَـٰبٍ مَّكْنُونٍ]() 
 * __Surah Al-Waqi'ah 56/79__: [لَّا يَمَسُّهُۥٓ إِلَّا ٱلْمُطَهَّرُونَ]() 
-
-***
-
-#### [ Surah Ar-Rahman Mein Allah Ki Aisi Misaal Jo Hairan Kar De! | Mufti Muneer Akhoon](https://www.youtube.com/watch?v=M_Bb0W3Mh8M)
 
 ***
 
