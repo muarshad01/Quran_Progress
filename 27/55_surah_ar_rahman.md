@@ -65,7 +65,7 @@
   * __Surah Ar-Rahman 55/58__: [كَأَنَّهُنَّ ...ٱلْيَاقُوتُ وَٱلْمَرْجَانُ](https://quran.com/ar-rahman/58)
     * Those ˹maidens˺ will be ˹as elegant˺ as rubies and coral.
 * __Surah Ar-Rahman 55/23__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ ](https://quran.com/55/23)
-
+  * [wo Oceans Meets Toghater In Quran Surah AR Rahman](https://www.google.com/search?sca_esv=e1d1e18a51a04974&rlz=1C5GCCM_en&sxsrf=AKL5yDi6y81jd0CiWOyrck3eNe4l6mW53g:1798738339374&udm=vids&fbs=ACAhTvwdifjn2dKXmjtOfBxVFl_koHVe5RLSnJlTH2QYaq_YVSZ0SclCv1C3Nkltzojnu-Mia1o3rIu_YGUAiwe7TtlVRjWwQPeB1uy9Or20mSlf_X5jFhCe6CnwB2S69STrAO8uwGdhQsguWN4SeV-W1ZmSWLoAB8TC5v1gBAagnENqYv19Za2H8cbfDQvkBu5neBCAPTySWPBk0vkq-M8_Vb00K3TJvA&q=surah+rahman+maraj+bahraini+yaltaqiyaan+%2B+where+are+two+seas+located+in+world&sa=X&ved=2ahUKEwj39Yu-lv6YAxWmKVkFHaVKJmQQtKgLegQIGhAB&biw=1032&bih=546&dpr=3#sv=CAUSGQoIOWNhNTgxNGUSC2RaTDBteWFUbHlNGAAgybnS8glSAggB)
 ***
 
 #### Ships
