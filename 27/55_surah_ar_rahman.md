@@ -304,17 +304,13 @@
 * __Surah Al-Qamar 54/22__: [وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ... فَهَلْ مِن مُّدَّكِرٍۢ](https://quran.com/54/22)
 * __Surah Al-Qamar 54/32__: [وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ... فَهَلْ مِن مُّدَّكِرٍۢ](https://quran.com/54/22)
 * __Surah Al-Qamar 54/42__: [وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ... فَهَلْ مِن مُّدَّكِرٍۢ](https://quran.com/54/22)
-* Surah Al-Qamar mentions __punishment (22,32,42)__
+* Surah Al-Qamar mentions __punishment (17,22,32,42)__
 * Surah Al-Rehman mentions __blessings__
 * __Surah Al-Anam 6/160 (10x reward)__: [مَن جَآءَ بِٱلْحَسَنَةِ فَلَهُۥ عَشْرُ أَمْثَالِهَا ۖ وَمَن جَآءَ بِٱلسَّيِّئَةِ فَلَا يُجْزَىٰٓ إِلَّا مِثْلَهَا وَهُمْ لَا يُظْلَمُونَ](https://quran.com/6/160)
 * 3 x 10 = 30
 * 7 doors of Hell
 * 8 gates of Heaven
 * (7 + 8) x 2 = 30
-
-***
-
-#### [Must Understand Surah Ar-Rahman This Ramadan: The Secret You Need to Know | Nouman Ali Khan](https://www.youtube.com/watch?v=8vcEJM8l6Ak)
 
 ***
 
@@ -346,3 +342,13 @@
 
 ***
 
+#### [Must Understand Surah Ar-Rahman This Ramadan: The Secret You Need to Know | Nouman Ali Khan](https://www.youtube.com/watch?v=8vcEJM8l6Ak)
+* __Surah Qaf 50/__:  []()
+* __Surah Surah Adh-Dhariyat 51/__:  []()
+* __Surah Surah At-Tur 52/__:  []() - Accusation against quran
+* __Surah An-Najm 53/__:  []()
+* __Surah Al-Qamar 54/(17,22,32,42)__:  [وَلَقَدْ يَسَّرْنَا ٱلْقُرْءَانَ لِلذِّكْرِ... فَهَلْ مِن مُّدَّكِرٍۢ]()
+* __Surah Ar-Rahman 55/__:  []()
+* __Surah Al-Waqi'ah 56__: []() 
+
+***
