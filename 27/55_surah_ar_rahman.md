@@ -155,14 +155,19 @@
 * __Surah Ar-Rahman 55/46__: [وَلِمَنْ خَافَ مَقَامَ رَبِّهِۦ جَنَّتَانِ](https://quran.com/55/46)
 * __Surah Ar-Rahman 55/47__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/47)
 * __Surah Ar-Rahman 55/48__: [ذَوَاتَآ أَفْنَانٍ](https://quran.com/55/48)
+  * Shawātā (ذَوَاتَا) means "both possessing" or "both having," 
+  * Afnān (أَفْنَانٍ), the plural of fanan (فَنَن), which primarily means a tender, freshly grown tree branch
 * __Surah Ar-Rahman 55/49__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/49)
-* __Surah Ar-Rahman 55/50__: [فِيهِمَا عَيْنَانِ تَجْرِيَانِ](https://quran.com/55/50)
+* __Surah Ar-Rahman 55/50__: [فِيهِمَا... عَيْنَانِ تَجْرِيَانِ](https://quran.com/55/50)
 * __Surah Ar-Rahman 55/51__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/51)
-* __Surah Ar-Rahman 55/52__: [فِيهِمَا مِن كُلِّ فَـٰكِهَةٍ زَوْجَانِ](https://quran.com/55/52)
+* __Surah Ar-Rahman 55/52__: [فِيهِمَا... مِن كُلِّ فَـٰكِهَةٍ زَوْجَانِ](https://quran.com/55/52)
 * __Surah Ar-Rahman 55/53__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/53)
-* __Surah Ar-Rahman 55/54__: [مُتَّكِـِٔينَ عَلَىٰ فُرُشٍۭ بَطَآئِنُهَا مِنْ إِسْتَبْرَقٍ ۚ وَجَنَى ٱلْجَنَّتَيْنِ دَانٍ](https://quran.com/55/54)
+* __Surah Ar-Rahman 55/54__: [مُتَّكِـِٔينَ ...عَلَىٰ فُرُشٍۭ بَطَآئِنُهَا مِنْ إِسْتَبْرَقٍ ۚ... وَجَنَى ٱلْجَنَّتَيْنِ دَانٍ](https://quran.com/55/54)
+  * Jana (جَنَى) "The fruit"
+  * Dan (دَانٍ) "Near," "close," or "within easy reach."
 * __Surah Ar-Rahman 55/55__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/55)
-* __Surah Ar-Rahman 55/56__: [فِيهِنَّ قَـٰصِرَٰتُ ٱلطَّرْفِ لَمْ يَطْمِثْهُنَّ إِنسٌ قَبْلَهُمْ وَلَا جَآنٌّ](https://quran.com/55/56)
+* __Surah Ar-Rahman 55/56__: [فِيهِنَّ ...قَـٰصِرَٰتُ ٱلطَّرْفِ... لَمْ يَطْمِثْهُنَّ إِنسٌ قَبْلَهُمْ وَلَا جَآنٌّ](https://quran.com/55/56)
+  * Qāṣirātu (قَـٰصِرَٰتُ). Derived from the root ق-ص-ر (q-ṣ-r), meaning "to shorten," "limit," or "restrict". 
 * __Surah Ar-Rahman 55/57__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/57)
 * __Surah Ar-Rahman 55/58__: [كَأَنَّهُنَّ ٱلْيَاقُوتُ وَٱلْمَرْجَانُ](https://quran.com/55/58)
 * __Surah Ar-Rahman 55/59__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/59)
@@ -170,6 +175,7 @@
 * __Surah Ar-Rahman 55/61__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/61)
 * __Surah Ar-Rahman 55/62__: [وَمِن دُونِهِمَا جَنَّتَانِ](https://quran.com/55/62)
 * __Surah Ar-Rahman 55/63__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/63)
+***
 * __Surah Ar-Rahman 55/64__: [مُدْهَآمَّتَانِ](https://quran.com/55/64)
 * __Surah Ar-Rahman 55/65__: [فَبِأَىِّ ءَالَآءِ رَبِّكُمَا تُكَذِّبَانِ](https://quran.com/55/65)
 * __Surah Ar-Rahman 55/66__: [فِيهِمَا عَيْنَانِ نَضَّاخَتَانِ](https://quran.com/55/66)
