@@ -1,5 +1,4 @@
 #### [Introduction of Surah Al-Inshiqaq | Mufti Muneer Ahmad Akhoon](https://www.youtube.com/watch?v=2xni6_4XlDU)
-
 * Nazool - 83
 * Tadween - 84
 #### Laqai-e-Azam
@@ -8,7 +7,6 @@
 ***
 
 #### [Benefits of Surah Al-Inshiqaq | Mufti Muneer Ahmad Akhoon](https://www.youtube.com/watch?v=G7Wjddew0Ek)
-
 
 ***
 
